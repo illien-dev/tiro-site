@@ -1,0 +1,52 @@
+{
+  "queries": {
+    "en-voice-typing-for-windows": {
+      "q": "voice typing for windows",
+      "lang": "en",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=voice+typing+for+windows&setlang=en&count=10"
+    },
+    "en-dictation-software-for-windows": {
+      "q": "dictation software for windows",
+      "lang": "en",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=dictation+software+for+windows&setlang=en&count=10"
+    },
+    "en-dictation-software-for-mac": {
+      "q": "dictation software for mac",
+      "lang": "en",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=dictation+software+for+mac&setlang=en&count=10"
+    },
+    "en-free-dictation-software": {
+      "q": "free dictation software",
+      "lang": "en",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=free+dictation+software&setlang=en&count=10"
+    },
+    "es-dictado-por-voz-para-windows": {
+      "q": "dictado por voz para windows",
+      "lang": "es",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=dictado+por+voz+para+windows&setlang=es&count=10"
+    },
+    "es-dictado-por-voz-para-pc": {
+      "q": "dictado por voz para pc",
+      "lang": "es",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=dictado+por+voz+para+pc&setlang=es&count=10"
+    },
+    "es-programa-de-dictado-por-voz": {
+      "q": "programa de dictado por voz",
+      "lang": "es",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=programa+de+dictado+por+voz&setlang=es&count=10"
+    },
+    "es-dictado-por-voz-gratis": {
+      "q": "dictado por voz gratis",
+      "lang": "es",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=dictado+por+voz+gratis&setlang=es&count=10"
+    }
+  }
+}

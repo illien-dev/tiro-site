@@ -1,0 +1,1836 @@
+{
+  "queries": [
+    {
+      "q": "voice typing not working",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing not working",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+not+working"
+    },
+    {
+      "q": "how to voice typing not working",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing not working",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+voice+typing+not+working"
+    },
+    {
+      "q": "voice typing not working for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing not working",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+not+working+for"
+    },
+    {
+      "q": "type with voice",
+      "lang": "en",
+      "engine": "google",
+      "seed": "type with voice",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=type+with+voice"
+    },
+    {
+      "q": "how to type with voice",
+      "lang": "en",
+      "engine": "google",
+      "seed": "type with voice",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+type+with+voice"
+    },
+    {
+      "q": "type with voice for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "type with voice",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=type+with+voice+for"
+    },
+    {
+      "q": "talk to type",
+      "lang": "en",
+      "engine": "google",
+      "seed": "talk to type",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=talk+to+type"
+    },
+    {
+      "q": "how to talk to type",
+      "lang": "en",
+      "engine": "google",
+      "seed": "talk to type",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+talk+to+type"
+    },
+    {
+      "q": "talk to type for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "talk to type",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=talk+to+type+for"
+    },
+    {
+      "q": "dictation not working",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation not working",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+not+working"
+    },
+    {
+      "q": "how to dictation not working",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation not working",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+dictation+not+working"
+    },
+    {
+      "q": "dictation not working for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation not working",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+not+working+for"
+    },
+    {
+      "q": "voice typing",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing"
+    },
+    {
+      "q": "how to voice typing",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+voice+typing"
+    },
+    {
+      "q": "voice typing for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+for"
+    },
+    {
+      "q": "speech to text",
+      "lang": "en",
+      "engine": "google",
+      "seed": "speech to text",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=speech+to+text"
+    },
+    {
+      "q": "how to speech to text",
+      "lang": "en",
+      "engine": "google",
+      "seed": "speech to text",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+speech+to+text"
+    },
+    {
+      "q": "speech to text for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "speech to text",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=speech+to+text+for"
+    },
+    {
+      "q": "voice to text",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice to text",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+to+text"
+    },
+    {
+      "q": "how to voice to text",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice to text",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+voice+to+text"
+    },
+    {
+      "q": "voice to text for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice to text",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+to+text+for"
+    },
+    {
+      "q": "dictation software",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software"
+    },
+    {
+      "q": "dictation software for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+for"
+    },
+    {
+      "q": "dictation software vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+vs"
+    },
+    {
+      "q": "dictation app",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation app",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+app"
+    },
+    {
+      "q": "dictation app for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation app",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+app+for"
+    },
+    {
+      "q": "dictation app vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation app",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+app+vs"
+    },
+    {
+      "q": "ai dictation",
+      "lang": "en",
+      "engine": "google",
+      "seed": "ai dictation",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=ai+dictation"
+    },
+    {
+      "q": "ai dictation for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "ai dictation",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=ai+dictation+for"
+    },
+    {
+      "q": "ai dictation vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "ai dictation",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=ai+dictation+vs"
+    },
+    {
+      "q": "wispr flow alternative",
+      "lang": "en",
+      "engine": "google",
+      "seed": "wispr flow alternative",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=wispr+flow+alternative"
+    },
+    {
+      "q": "wispr flow alternative for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "wispr flow alternative",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=wispr+flow+alternative+for"
+    },
+    {
+      "q": "wispr flow alternative vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "wispr flow alternative",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=wispr+flow+alternative+vs"
+    },
+    {
+      "q": "superwhisper alternative",
+      "lang": "en",
+      "engine": "google",
+      "seed": "superwhisper alternative",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=superwhisper+alternative"
+    },
+    {
+      "q": "superwhisper alternative for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "superwhisper alternative",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=superwhisper+alternative+for"
+    },
+    {
+      "q": "superwhisper alternative vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "superwhisper alternative",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=superwhisper+alternative+vs"
+    },
+    {
+      "q": "dragon naturallyspeaking alternative",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dragon naturallyspeaking alternative",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking+alternative"
+    },
+    {
+      "q": "dragon naturallyspeaking alternative for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dragon naturallyspeaking alternative",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking+alternative+for"
+    },
+    {
+      "q": "dragon naturallyspeaking alternative vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dragon naturallyspeaking alternative",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking+alternative+vs"
+    },
+    {
+      "q": "voice typing windows",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+windows"
+    },
+    {
+      "q": "voice typing windows for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+windows+for"
+    },
+    {
+      "q": "voice typing windows vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+windows+vs"
+    },
+    {
+      "q": "voice typing mac",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+mac"
+    },
+    {
+      "q": "voice typing mac for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+mac+for"
+    },
+    {
+      "q": "voice typing mac vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice typing mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+mac+vs"
+    },
+    {
+      "q": "dictation windows",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+windows"
+    },
+    {
+      "q": "dictation windows for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+windows+for"
+    },
+    {
+      "q": "dictation windows vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+windows+vs"
+    },
+    {
+      "q": "dictation mac",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+mac"
+    },
+    {
+      "q": "dictation mac for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+mac+for"
+    },
+    {
+      "q": "dictation mac vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+mac+vs"
+    },
+    {
+      "q": "dictation software alternative",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+alternative"
+    },
+    {
+      "q": "dictation software a",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+a"
+    },
+    {
+      "q": "dictation software b",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+b"
+    },
+    {
+      "q": "dictation software c",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+c"
+    },
+    {
+      "q": "dictation software d",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+d"
+    },
+    {
+      "q": "dictation software e",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+e"
+    },
+    {
+      "q": "dictation software f",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+f"
+    },
+    {
+      "q": "dictation software g",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+g"
+    },
+    {
+      "q": "dictation software h",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+h"
+    },
+    {
+      "q": "dictation software i",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+i"
+    },
+    {
+      "q": "dictation software j",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+j"
+    },
+    {
+      "q": "dictation software k",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+k"
+    },
+    {
+      "q": "dictation software l",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+l"
+    },
+    {
+      "q": "dictation software m",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+m"
+    },
+    {
+      "q": "dictation software n",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+n"
+    },
+    {
+      "q": "dictation software o",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+o"
+    },
+    {
+      "q": "dictation software p",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+p"
+    },
+    {
+      "q": "dictation software q",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+q"
+    },
+    {
+      "q": "dictation software r",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+r"
+    },
+    {
+      "q": "dictation software s",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+s"
+    },
+    {
+      "q": "dictation software t",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+t"
+    },
+    {
+      "q": "dictation software u",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+u"
+    },
+    {
+      "q": "dictation software v",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+v"
+    },
+    {
+      "q": "dictation software w",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+w"
+    },
+    {
+      "q": "dictation software x",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+x"
+    },
+    {
+      "q": "dictation software y",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+y"
+    },
+    {
+      "q": "dictation software z",
+      "lang": "en",
+      "engine": "google",
+      "seed": "dictation software",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+z"
+    },
+    {
+      "q": "voice dictation",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation"
+    },
+    {
+      "q": "how to voice dictation",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+voice+dictation"
+    },
+    {
+      "q": "voice dictation for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+for"
+    },
+    {
+      "q": "best voice dictation",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=best+voice+dictation"
+    },
+    {
+      "q": "free voice dictation",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=free+voice+dictation"
+    },
+    {
+      "q": "voice dictation vs",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+vs"
+    },
+    {
+      "q": "voice dictation alternative",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+alternative"
+    },
+    {
+      "q": "voice dictation a",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+a"
+    },
+    {
+      "q": "voice dictation b",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+b"
+    },
+    {
+      "q": "voice dictation c",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+c"
+    },
+    {
+      "q": "voice dictation d",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+d"
+    },
+    {
+      "q": "voice dictation e",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+e"
+    },
+    {
+      "q": "voice dictation f",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+f"
+    },
+    {
+      "q": "voice dictation g",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+g"
+    },
+    {
+      "q": "voice dictation h",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+h"
+    },
+    {
+      "q": "voice dictation i",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+i"
+    },
+    {
+      "q": "voice dictation j",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+j"
+    },
+    {
+      "q": "voice dictation k",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+k"
+    },
+    {
+      "q": "voice dictation l",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+l"
+    },
+    {
+      "q": "voice dictation m",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+m"
+    },
+    {
+      "q": "voice dictation n",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+n"
+    },
+    {
+      "q": "voice dictation o",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+o"
+    },
+    {
+      "q": "voice dictation p",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+p"
+    },
+    {
+      "q": "voice dictation q",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+q"
+    },
+    {
+      "q": "voice dictation r",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+r"
+    },
+    {
+      "q": "voice dictation s",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+s"
+    },
+    {
+      "q": "voice dictation t",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+t"
+    },
+    {
+      "q": "voice dictation u",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+u"
+    },
+    {
+      "q": "voice dictation v",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+v"
+    },
+    {
+      "q": "voice dictation w",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+w"
+    },
+    {
+      "q": "voice dictation x",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+x"
+    },
+    {
+      "q": "voice dictation y",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+y"
+    },
+    {
+      "q": "voice dictation z",
+      "lang": "en",
+      "engine": "google",
+      "seed": "voice dictation",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+z"
+    },
+    {
+      "q": "free dictation software",
+      "lang": "en",
+      "engine": "google",
+      "seed": "free dictation software",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=free+dictation+software"
+    },
+    {
+      "q": "free dictation software for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "free dictation software",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=free+dictation+software+for"
+    },
+    {
+      "q": "offline speech to text",
+      "lang": "en",
+      "engine": "google",
+      "seed": "offline speech to text",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=offline+speech+to+text"
+    },
+    {
+      "q": "how to offline speech to text",
+      "lang": "en",
+      "engine": "google",
+      "seed": "offline speech to text",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+offline+speech+to+text"
+    },
+    {
+      "q": "offline speech to text for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "offline speech to text",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=offline+speech+to+text+for"
+    },
+    {
+      "q": "speech to text app",
+      "lang": "en",
+      "engine": "google",
+      "seed": "speech to text app",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=speech+to+text+app"
+    },
+    {
+      "q": "how to speech to text app",
+      "lang": "en",
+      "engine": "google",
+      "seed": "speech to text app",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+speech+to+text+app"
+    },
+    {
+      "q": "speech to text app for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "speech to text app",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=speech+to+text+app+for"
+    },
+    {
+      "q": "windows voice typing",
+      "lang": "en",
+      "engine": "google",
+      "seed": "windows voice typing",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=windows+voice+typing"
+    },
+    {
+      "q": "how to windows voice typing",
+      "lang": "en",
+      "engine": "google",
+      "seed": "windows voice typing",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+windows+voice+typing"
+    },
+    {
+      "q": "windows voice typing for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "windows voice typing",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=windows+voice+typing+for"
+    },
+    {
+      "q": "mac dictation",
+      "lang": "en",
+      "engine": "google",
+      "seed": "mac dictation",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=mac+dictation"
+    },
+    {
+      "q": "how to mac dictation",
+      "lang": "en",
+      "engine": "google",
+      "seed": "mac dictation",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+mac+dictation"
+    },
+    {
+      "q": "mac dictation for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "mac dictation",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=mac+dictation+for"
+    },
+    {
+      "q": "typing hurts",
+      "lang": "en",
+      "engine": "google",
+      "seed": "typing hurts",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=typing+hurts"
+    },
+    {
+      "q": "how to typing hurts",
+      "lang": "en",
+      "engine": "google",
+      "seed": "typing hurts",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+typing+hurts"
+    },
+    {
+      "q": "typing hurts for",
+      "lang": "en",
+      "engine": "google",
+      "seed": "typing hurts",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=typing+hurts+for"
+    },
+    {
+      "q": "dictado por voz no funciona",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz no funciona",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+no+funciona"
+    },
+    {
+      "q": "cómo dictado por voz no funciona",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz no funciona",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+dictado+por+voz+no+funciona"
+    },
+    {
+      "q": "dictado por voz no funciona para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz no funciona",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+no+funciona+para"
+    },
+    {
+      "q": "escribir hablando",
+      "lang": "es",
+      "engine": "google",
+      "seed": "escribir hablando",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+hablando"
+    },
+    {
+      "q": "cómo escribir hablando",
+      "lang": "es",
+      "engine": "google",
+      "seed": "escribir hablando",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+escribir+hablando"
+    },
+    {
+      "q": "escribir hablando para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "escribir hablando",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+hablando+para"
+    },
+    {
+      "q": "escribir con la voz",
+      "lang": "es",
+      "engine": "google",
+      "seed": "escribir con la voz",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+con+la+voz"
+    },
+    {
+      "q": "cómo escribir con la voz",
+      "lang": "es",
+      "engine": "google",
+      "seed": "escribir con la voz",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+escribir+con+la+voz"
+    },
+    {
+      "q": "escribir con la voz para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "escribir con la voz",
+      "family": "problem",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+con+la+voz+para"
+    },
+    {
+      "q": "voz a texto",
+      "lang": "es",
+      "engine": "google",
+      "seed": "voz a texto",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto"
+    },
+    {
+      "q": "cómo voz a texto",
+      "lang": "es",
+      "engine": "google",
+      "seed": "voz a texto",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+voz+a+texto"
+    },
+    {
+      "q": "voz a texto para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "voz a texto",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto+para"
+    },
+    {
+      "q": "dictar texto",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictar texto",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictar+texto"
+    },
+    {
+      "q": "cómo dictar texto",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictar texto",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+dictar+texto"
+    },
+    {
+      "q": "dictar texto para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictar texto",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictar+texto+para"
+    },
+    {
+      "q": "transcribir voz a texto",
+      "lang": "es",
+      "engine": "google",
+      "seed": "transcribir voz a texto",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=transcribir+voz+a+texto"
+    },
+    {
+      "q": "cómo transcribir voz a texto",
+      "lang": "es",
+      "engine": "google",
+      "seed": "transcribir voz a texto",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+transcribir+voz+a+texto"
+    },
+    {
+      "q": "transcribir voz a texto para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "transcribir voz a texto",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=transcribir+voz+a+texto+para"
+    },
+    {
+      "q": "programa para dictar",
+      "lang": "es",
+      "engine": "google",
+      "seed": "programa para dictar",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+dictar"
+    },
+    {
+      "q": "programa para dictar para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "programa para dictar",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+dictar+para"
+    },
+    {
+      "q": "programa para dictar vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "programa para dictar",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+dictar+vs"
+    },
+    {
+      "q": "programa de dictado",
+      "lang": "es",
+      "engine": "google",
+      "seed": "programa de dictado",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+de+dictado"
+    },
+    {
+      "q": "programa de dictado para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "programa de dictado",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+de+dictado+para"
+    },
+    {
+      "q": "programa de dictado vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "programa de dictado",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+de+dictado+vs"
+    },
+    {
+      "q": "app para dictar",
+      "lang": "es",
+      "engine": "google",
+      "seed": "app para dictar",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=app+para+dictar"
+    },
+    {
+      "q": "app para dictar para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "app para dictar",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=app+para+dictar+para"
+    },
+    {
+      "q": "app para dictar vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "app para dictar",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=app+para+dictar+vs"
+    },
+    {
+      "q": "alternativa a wispr flow",
+      "lang": "es",
+      "engine": "google",
+      "seed": "alternativa a wispr flow",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=alternativa+a+wispr+flow"
+    },
+    {
+      "q": "alternativa a wispr flow para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "alternativa a wispr flow",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=alternativa+a+wispr+flow+para"
+    },
+    {
+      "q": "alternativa a wispr flow vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "alternativa a wispr flow",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=alternativa+a+wispr+flow+vs"
+    },
+    {
+      "q": "wispr flow",
+      "lang": "es",
+      "engine": "google",
+      "seed": "wispr flow",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=wispr+flow"
+    },
+    {
+      "q": "wispr flow para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "wispr flow",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=wispr+flow+para"
+    },
+    {
+      "q": "wispr flow vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "wispr flow",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=wispr+flow+vs"
+    },
+    {
+      "q": "dragon naturallyspeaking",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dragon naturallyspeaking",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking"
+    },
+    {
+      "q": "dragon naturallyspeaking para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dragon naturallyspeaking",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking+para"
+    },
+    {
+      "q": "dragon naturallyspeaking vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dragon naturallyspeaking",
+      "family": "alternative",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking+vs"
+    },
+    {
+      "q": "dictado por voz windows",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+windows"
+    },
+    {
+      "q": "dictado por voz windows para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+windows+para"
+    },
+    {
+      "q": "dictado por voz windows vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+windows+vs"
+    },
+    {
+      "q": "dictado por voz mac",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+mac"
+    },
+    {
+      "q": "dictado por voz mac para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+mac+para"
+    },
+    {
+      "q": "dictado por voz mac vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+mac+vs"
+    },
+    {
+      "q": "voz a texto pc",
+      "lang": "es",
+      "engine": "google",
+      "seed": "voz a texto pc",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto+pc"
+    },
+    {
+      "q": "voz a texto pc para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "voz a texto pc",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto+pc+para"
+    },
+    {
+      "q": "voz a texto pc vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "voz a texto pc",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto+pc+vs"
+    },
+    {
+      "q": "dictado windows",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+windows"
+    },
+    {
+      "q": "dictado windows para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+windows+para"
+    },
+    {
+      "q": "dictado windows vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado windows",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+windows+vs"
+    },
+    {
+      "q": "dictado por voz",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz"
+    },
+    {
+      "q": "cómo dictado por voz",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+dictado+por+voz"
+    },
+    {
+      "q": "dictado por voz para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+para"
+    },
+    {
+      "q": "mejor dictado por voz",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=mejor+dictado+por+voz"
+    },
+    {
+      "q": "gratis dictado por voz",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=gratis+dictado+por+voz"
+    },
+    {
+      "q": "dictado por voz vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+vs"
+    },
+    {
+      "q": "dictado por voz alternativa",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+alternativa"
+    },
+    {
+      "q": "dictado por voz a",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+a"
+    },
+    {
+      "q": "dictado por voz b",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+b"
+    },
+    {
+      "q": "dictado por voz c",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+c"
+    },
+    {
+      "q": "dictado por voz d",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+d"
+    },
+    {
+      "q": "dictado por voz e",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+e"
+    },
+    {
+      "q": "dictado por voz f",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+f"
+    },
+    {
+      "q": "dictado por voz g",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+g"
+    },
+    {
+      "q": "dictado por voz h",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+h"
+    },
+    {
+      "q": "dictado por voz i",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+i"
+    },
+    {
+      "q": "dictado por voz j",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+j"
+    },
+    {
+      "q": "dictado por voz k",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+k"
+    },
+    {
+      "q": "dictado por voz l",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+l"
+    },
+    {
+      "q": "dictado por voz m",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+m"
+    },
+    {
+      "q": "dictado por voz n",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+n"
+    },
+    {
+      "q": "dictado por voz o",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+o"
+    },
+    {
+      "q": "dictado por voz p",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+p"
+    },
+    {
+      "q": "dictado por voz q",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+q"
+    },
+    {
+      "q": "dictado por voz r",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+r"
+    },
+    {
+      "q": "dictado por voz s",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+s"
+    },
+    {
+      "q": "dictado por voz t",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+t"
+    },
+    {
+      "q": "dictado por voz u",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+u"
+    },
+    {
+      "q": "dictado por voz v",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+v"
+    },
+    {
+      "q": "dictado por voz w",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+w"
+    },
+    {
+      "q": "dictado por voz x",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+x"
+    },
+    {
+      "q": "dictado por voz y",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+y"
+    },
+    {
+      "q": "dictado por voz z",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+z"
+    },
+    {
+      "q": "programa para escribir con la voz",
+      "lang": "es",
+      "engine": "google",
+      "seed": "programa para escribir con la voz",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+escribir+con+la+voz"
+    },
+    {
+      "q": "programa para escribir con la voz para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "programa para escribir con la voz",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+escribir+con+la+voz+para"
+    },
+    {
+      "q": "programa para escribir con la voz vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "programa para escribir con la voz",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+escribir+con+la+voz+vs"
+    },
+    {
+      "q": "software de dictado",
+      "lang": "es",
+      "engine": "google",
+      "seed": "software de dictado",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=software+de+dictado"
+    },
+    {
+      "q": "software de dictado para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "software de dictado",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=software+de+dictado+para"
+    },
+    {
+      "q": "software de dictado vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "software de dictado",
+      "family": "category",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=software+de+dictado+vs"
+    },
+    {
+      "q": "dictado por voz pc",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz pc",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+pc"
+    },
+    {
+      "q": "dictado por voz pc para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz pc",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+pc+para"
+    },
+    {
+      "q": "dictado por voz pc vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz pc",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+pc+vs"
+    },
+    {
+      "q": "dictado por voz para mac",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz para mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+para+mac"
+    },
+    {
+      "q": "dictado por voz para mac para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz para mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+para+mac+para"
+    },
+    {
+      "q": "dictado por voz para mac vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz para mac",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+para+mac+vs"
+    },
+    {
+      "q": "escribir con la voz en pc",
+      "lang": "es",
+      "engine": "google",
+      "seed": "escribir con la voz en pc",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+con+la+voz+en+pc"
+    },
+    {
+      "q": "escribir con la voz en pc para",
+      "lang": "es",
+      "engine": "google",
+      "seed": "escribir con la voz en pc",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+con+la+voz+en+pc+para"
+    },
+    {
+      "q": "escribir con la voz en pc vs",
+      "lang": "es",
+      "engine": "google",
+      "seed": "escribir con la voz en pc",
+      "family": "platform",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+con+la+voz+en+pc+vs"
+    },
+    {
+      "q": "dictado por voz gratis",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz gratis",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+gratis"
+    },
+    {
+      "q": "dictado por voz sin internet",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz sin internet",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+sin+internet"
+    },
+    {
+      "q": "dictado por voz sin conexion",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado por voz sin conexion",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+sin+conexion"
+    },
+    {
+      "q": "voz a texto sin internet",
+      "lang": "es",
+      "engine": "google",
+      "seed": "voz a texto sin internet",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto+sin+internet"
+    },
+    {
+      "q": "dictado con ia",
+      "lang": "es",
+      "engine": "google",
+      "seed": "dictado con ia",
+      "family": "result",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+con+ia"
+    }
+  ]
+}

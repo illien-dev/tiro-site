@@ -1,0 +1,261 @@
+{
+  "corroboration": {
+    "independent": 18,
+    "largest_group": 1
+  },
+  "count": 18,
+  "results": [
+    {
+      "attempts": [
+        "http: 200 (47ms) OK"
+      ],
+      "chars": 340,
+      "content": "[\"voice typing\",[\"voice typing\",\"voice typing sinhala\",\"voice typing in word\",\"voice typing keyboard\",\"voice typing google docs\",\"voice typing tamil\",\"voice typing in whatsapp\",\"voice typing online\",\"voice typing in windows 11\",\"voice typing app\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 85,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing"
+    },
+    {
+      "attempts": [
+        "http: 200 (60ms) OK"
+      ],
+      "chars": 453,
+      "content": "[\"how to voice typing\",[\"how to voice typing in whatsapp\",\"how to voice typing in ms word\",\"how to voice typing in google docs\",\"how to voice typing in excel\",\"how to voice typing in word\",\"how to voice typing in laptop\",\"how to voice typing\",\"how to voice typing in samsung\",\"how to voice typing in mobile\",\"how to voice typing in pc\"],[],{\"google:suggestsubtypes\":[[512,948],[512,948],[512,948],[512,948],[512,948],[512],[512],[512,948],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 114,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+voice+typing"
+    },
+    {
+      "attempts": [
+        "http: 200 (61ms) OK"
+      ],
+      "chars": 379,
+      "content": "[\"voice typing for\",[\"voice typing for windows\",\"voice typing for pc\",\"voice typing for laptop\",\"voice typing for windows 11\",\"voice typing for mac\",\"voice typing for android\",\"voice typing for windows 10\",\"voice typing for whatsapp\",\"voice typing for iphone\",\"voice typing for free\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 95,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (50ms) OK"
+      ],
+      "chars": 346,
+      "content": "[\"speech to text\",[\"speech to text\",\"speech to text free\",\"speech to text google\",\"speech to text online\",\"speech to text app\",\"speech to text samsung\",\"speech to text converter\",\"speech to text ai\",\"speech to text android\",\"speech to text google docs\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 87,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=speech+to+text"
+    },
+    {
+      "attempts": [
+        "http: 200 (49ms) OK"
+      ],
+      "chars": 501,
+      "content": "[\"how to speech to text\",[\"how to speech to text on mac\",\"how to speech to text in word\",\"how to speech to text on iphone\",\"how to speech to text on windows\",\"how to speech to text google docs\",\"how to speech to text in whatsapp\",\"how to speech to text on samsung\",\"how to speech to text on chromebook\",\"how to speech to text on android\",\"how to speech to text in capcut\"],[],{\"google:suggestsubtypes\":[[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512],[512,948]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 126,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+speech+to+text"
+    },
+    {
+      "attempts": [
+        "http: 200 (46ms) OK"
+      ],
+      "chars": 465,
+      "content": "[\"speech to text for\",[\"speech to text for windows 11\",\"speech to text for writing a book\",\"speech to text for free\",\"speech to text for microsoft word\",\"speech to text for hard of hearing\",\"speech to text for windows\",\"speech to text for deaf people\",\"speech to text for whatsapp\",\"speech to text for premiere pro\",\"speech to text for windows 10\"],[],{\"google:suggestsubtypes\":[[512,948],[512,948],[512],[512,948],[512,948],[512],[512],[512],[512,948],[512,948]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 117,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=speech+to+text+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (49ms) OK"
+      ],
+      "chars": 367,
+      "content": "[\"voice to text\",[\"voice to text\",\"voice to text free\",\"voice to text converter online free\",\"voice to text iphone\",\"voice to text converter\",\"voice to text not working iphone\",\"voice to text app\",\"voice to text translator\",\"voice to text online\",\"voice to text bangla\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512,948],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 92,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+to+text"
+    },
+    {
+      "attempts": [
+        "http: 200 (48ms) OK"
+      ],
+      "chars": 494,
+      "content": "[\"how to voice to text\",[\"how to voice to text on mac\",\"how to voice to text on samsung\",\"how to voice to text on iphone\",\"how to voice to text on word\",\"how to voice to text in google docs\",\"how to voice to text on whatsapp\",\"how to voice to text on google messages\",\"how to voice to text on macbook\",\"how to voice to text on android\",\"how to voice to text on pc\"],[],{\"google:suggestsubtypes\":[[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512],[512,948]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 124,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+voice+to+text"
+    },
+    {
+      "attempts": [
+        "http: 200 (48ms) OK"
+      ],
+      "chars": 437,
+      "content": "[\"voice to text for\",[\"voice to text for windows 11\",\"voice to text for google docs\",\"voice to text for microsoft word\",\"voice to text for free\",\"voice to text for hearing impaired\",\"voice to text for pc\",\"voice to text for windows\",\"voice to text for word document\",\"voice to text for deaf people\",\"voice to text for computer\"],[],{\"google:suggestsubtypes\":[[512,948],[512,948],[512,948],[512],[512],[512],[512],[512,948],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 110,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+to+text+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (49ms) OK"
+      ],
+      "chars": 416,
+      "content": "[\"dictation software\",[\"dictation software\",\"dictation software for windows\",\"dictation software for mac\",\"dictation software free\",\"dictation software for writers\",\"dictation software for word\",\"dictation software for lawyers\",\"dictation software dragon\",\"dictation software for windows 11\",\"dictation software for linux\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 104,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software"
+    },
+    {
+      "attempts": [
+        "http: 200 (51ms) OK"
+      ],
+      "chars": 445,
+      "content": "[\"dictation software for\",[\"dictation software for windows\",\"dictation software for mac\",\"dictation software for writers\",\"dictation software for word\",\"dictation software for lawyers\",\"dictation software for windows 11\",\"dictation software for pc\",\"dictation software for writing a book\",\"dictation software for iphone\",\"dictation software for linux\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 112,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 28,
+      "content": "[\"dictation software vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 7,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (47ms) OK"
+      ],
+      "chars": 347,
+      "content": "[\"dictation app\",[\"dictation app\",\"dictation app for iphone\",\"dictation app android\",\"dictation app for windows\",\"dictation app for mac\",\"dictation app free\",\"dictation apple\",\"dictation apps for writers\",\"dictation apple watch\",\"dictation app for ipad\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 87,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+app"
+    },
+    {
+      "attempts": [
+        "http: 200 (51ms) OK"
+      ],
+      "chars": 395,
+      "content": "[\"dictation app for\",[\"dictation app for iphone\",\"dictation app for windows\",\"dictation app for android\",\"dictation app for mac\",\"dictation app for writers\",\"dictation app for ipad\",\"dictation app for writing a book\",\"dictation app for epic\",\"dictation app for macbook\",\"dictation app for apple watch\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 99,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+app+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 23,
+      "content": "[\"dictation app vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 6,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+app+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (48ms) OK"
+      ],
+      "chars": 335,
+      "content": "[\"ai dictation\",[\"ai dictation tool\",\"ai dictation\",\"ai dictation app\",\"ai dictation device\",\"ai dictation software\",\"ai dictation tool free\",\"ai dictation free\",\"ai dictation text to speech\",\"ai dictation microphone\",\"ai dictation app free\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 84,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=ai+dictation"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 407,
+      "content": "[\"ai dictation for\",[\"ai dictation for doctors\",\"ai dictation for lawyers\",\"ai dictation for meetings\",\"ai dictation for windows\",\"ai dictation for mac\",\"ai dictation for writing\",\"ai dictation for medical notes\",\"ai dictation for meeting minutes\",\"ai dictation for linux\",\"ai dictation for teams\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 102,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=ai+dictation+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (71ms) OK"
+      ],
+      "chars": 211,
+      "content": "[\"ai dictation vs\",[\"ai dictation and transcription\",\"ai dictation and summary\",\"ai scribe vs dictation\",\"most accurate dictation software\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 53,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=ai+dictation+vs"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "project": {
+    "name": "Tiro",
+    "what": "Web del producto Tiro, una app de escritorio gratuita y de código abierto para Windows y Mac que escribe lo que dictas en la aplicación donde estabas escribiendo, sin muletillas, con todo funcionando en tu equipo.",
+    "problem": "Escribir con el teclado es lento y cansa; el dictado que traen Windows y macOS deja las muletillas y se equivoca, y las apps de dictado con IA cobran una suscripción y envían la voz a la nube."
+  },
+  "read": [
+    "site/PRODUCT.md",
+    "site/AGENTS.md",
+    "site/astro.config.mjs",
+    "site/package.json",
+    "site/src/i18n/en.ts",
+    "site/src/i18n/es.ts",
+    "site/dist/index.html",
+    "site/dist/es/index.html",
+    "site/dist/robots.txt",
+    "site/dist/llms.txt",
+    "README.md",
+    "README.es.md",
+    "CLAUDE.md",
+    "CONTRIBUTING.md",
+    ".eco/readme/brief.json",
+    ".eco/readme/keywords.json",
+    ".eco/readme/competitors.json"
+  ],
+  "audience": {
+    "primary": "Personas que escriben todo el día y preferirían hablar (oficina, soporte, ventas, escritores, desarrolladores), muchas no técnicas, que quieren escribir con la voz en cualquier programa de su PC con Windows o de su Mac.",
+    "niche": false,
+    "adjacent": [],
+    "how_they_search": "Buscan el resultado con su plataforma, o la herramienta que ya conocen. En inglés: 'voice typing windows', 'voice typing for mac', 'dictation software for windows', 'dictation app for mac', 'speech to text for pc', 'free dictation software', 'offline speech to text', 'wispr flow alternative', 'superwhisper for windows', 'windows voice typing not working', 'mac dictation not working'. En español: 'dictado por voz windows', 'dictado por voz mac', 'escribir con la voz en pc', 'programa para dictar por voz', 'voz a texto para pc', 'dictado por voz gratis', 'alternativa a wispr flow', 'dictado por voz no funciona'."
+  },
+  "languages": ["en", "es"],
+  "surfaces": [
+    {"path": "dist/index.html", "kind": "html", "lang": "en"},
+    {"path": "dist/es/index.html", "kind": "html", "lang": "es"}
+  ],
+  "site_url": "https://tiro.illien.dev",
+  "build_dir": "dist",
+  "ai_crawlers_blocked": [],
+  "rules": [
+    "Las páginas en inglés (src/i18n/en.ts) y en español (src/i18n/es.ts) son traducciones emparejadas: un cambio en una va también a la otra, con las frases investigadas de cada idioma.",
+    "El repositorio de la web (site/) no tiene remoto todavía: no se publica ni se empuja nada; tiro.illien.dev aún no resuelve, así que todo se mide sobre el build local.",
+    "El producto solo hace dictado en vivo (escribir por voz en cualquier app): nunca graba reuniones, no transcribe archivos de audio o vídeo y no es un asistente que responde. Esas búsquedas solo pueden aparecer como negación.",
+    "El diseño visual de la web está aprobado: cualquier cambio de aspecto o de movimiento (animaciones, colores, fuentes, tamaños, maquetación) es decisión del dueño y se pregunta antes.",
+    "No se editan a mano los archivos generados en dist/ (sitemap, HTML): se cambian las fuentes en src/ o la configuración y se reconstruye con npm run build.",
+    "No hay testimonios, cifras de usuarios ni benchmarks: no se inventan (PRODUCT.md).",
+    "El repositorio de la web está en main, su rama por defecto; el repositorio de la app (padre) está en la rama feat/voice-review-controls."
+  ]
+}

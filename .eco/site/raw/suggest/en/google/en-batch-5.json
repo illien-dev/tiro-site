@@ -1,0 +1,440 @@
+{
+  "corroboration": {
+    "independent": 27,
+    "largest_group": 1
+  },
+  "count": 27,
+  "results": [
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 447,
+      "content": "[\"dictation software g\",[\"dictation software google docs\",\"dictation software google\",\"transcription software google\",\"transcription software github\",\"transcription software greek\",\"transcription software gdpr\",\"voice recognition software github\",\"transcription software german\",\"dictation software for gmail\",\"good dictation software\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 112,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+g"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 519,
+      "content": "[\"dictation software h\",[\"dictation software hipaa compliant\",\"transcription software hipaa compliant\",\"transcription software hindi\",\"voice recognition software history\",\"voice recognition software how does it work\",\"transcription software heidi\",\"speech recognition software health and social care\",\"dictation software for healthcare\",\"dragon dictation software home\",\"dragon dictation software history\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 130,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+h"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 509,
+      "content": "[\"dictation software i\",[\"dictation software iphone\",\"dictation software ipad\",\"dictation software in word\",\"voice recognition software is an example of an assistive technology\",\"speech recognition software is a blank technology\",\"transcription software interviews\",\"iphone transcription software\",\"voice recognition software in healthcare\",\"transcription software ipad\",\"dictate it software\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30,10],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 128,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+i"
+    },
+    {
+      "attempts": [
+        "http: 200 (66ms) OK"
+      ],
+      "chars": 250,
+      "content": "[\"dictation software j\",[\"transcription software japanese\",\"jaws dictation software\",\"speech to text dictation software for windows\",\"what's the best dictation software\"],[],{\"google:suggestsubtypes\":[[22,30,10],[22,30],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 63,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+j"
+    },
+    {
+      "attempts": [
+        "http: 200 (70ms) OK"
+      ],
+      "chars": 333,
+      "content": "[\"dictation software k\",[\"speech recognition software kya hai\",\"dictation software for kids\",\"kannada dictation software\",\"transcription software kostenlos\",\"speech to text dictation software for windows\",\"voice to text dictation software\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 84,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+k"
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 458,
+      "content": "[\"dictation software l\",[\"dictation software linux\",\"dictation software lsat\",\"dictation software legal\",\"dictation software like dragon\",\"transcription software local\",\"transcription software like express scribe\",\"transcription software linux\",\"voice recognition software linux\",\"transcription software live\",\"transcription software linguistics\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 115,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+l"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 428,
+      "content": "[\"dictation software m\",[\"dictation software mac\",\"dictation software medical\",\"dictation software meaning\",\"dictation software microsoft\",\"dictation software mac free\",\"dictation software macos\",\"dictation software macbook\",\"dictation software microsoft word\",\"dictation software mmodal\",\"dictation module software\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 107,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+m"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 424,
+      "content": "[\"dictation software n\",[\"dictation software no ai\",\"dictation software\",\"dictation software for windows\",\"dictation software for mac\",\"dictation software free\",\"dictation software for writers\",\"dictation software for word\",\"dictation software for lawyers\",\"dictation software for pc\",\"dictation software dragon\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 106,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+n"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 443,
+      "content": "[\"dictation software o\",[\"dictation software open source\",\"dictation software online\",\"dictation software on mac\",\"dictation software on iphone\",\"dictation software offline\",\"dictation software online free\",\"dictation software on windows\",\"dictation software options\",\"dictation software office 365\",\"transcription software online\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 111,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+o"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 450,
+      "content": "[\"dictation software p\",[\"dictation software pc\",\"dictation software philips\",\"transcription software price\",\"transcription software pc\",\"voice recognition software python\",\"transcription software privacy\",\"voice recognition software price\",\"transcription software pedal\",\"dragon dictation software price\",\"dictation software for phone\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 113,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+p"
+    },
+    {
+      "attempts": [
+        "http: 200 (74ms) OK"
+      ],
+      "chars": 270,
+      "content": "[\"dictation software q\",[\"transcription software qualitative research\",\"voice recognition software quizlet\",\"speech to text dictation software for windows\",\"what's the best dictation software\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 68,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+q"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 461,
+      "content": "[\"dictation software r\",[\"dictation software reddit\",\"dictation software radiology\",\"dictation software reviews\",\"dictation recording software\",\"transcription software reddit\",\"transcription software rev\",\"transcription software research\",\"transcription software reviews\",\"voice recognition software radiology\",\"voice recognition software reviews\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 116,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+r"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 482,
+      "content": "[\"dictation software s\",[\"dictation software speech to text\",\"transcription software speech to text\",\"transcription software secure\",\"transcription software scribe\",\"transcription software spanish\",\"transcription software sonix\",\"dictation software open source\",\"olympus dictation software support\",\"dragon dictation software support\",\"dictation software for students\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 121,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+s",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 514,
+      "content": "[\"dictation software t\",[\"dictation software that transcribes\",\"dictation software to write a book\",\"dictation typing software\",\"voice recognition software to identify person\",\"transcription software tools\",\"transcription software that identifies speakers\",\"transcription software teams\",\"transcription software trint\",\"transcription software that does not use ai\",\"dictation software for therapists\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 129,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+t",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 487,
+      "content": "[\"dictation software u\",[\"dictation software uk\",\"dictation software ubuntu\",\"speech recognition software uses which of the following characteristics\",\"transcription software uk\",\"transcription software university\",\"dragon dictation software uk\",\"medical dictation software uk\",\"best dictation software uk\",\"digital dictation software uk\",\"dragon dictation software update\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 122,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+u",
+      "visit_budget": {
+        "left": 0,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (61ms) OK"
+      ],
+      "chars": 511,
+      "content": "[\"dictation software v\",[\"transcription software video to text\",\"transcription software voice to text\",\"transcription software video\",\"dictation software for veterinarians\",\"dictation software for visually impaired\",\"voice dictation software\",\"voice dictation software for windows 11\",\"voice recognition dictation software\",\"voice dictation software for windows\",\"voice dictation software for mac\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 128,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+v",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      },
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 1s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 1
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 440,
+      "content": "[\"dictation software w\",[\"dictation software windows\",\"dictation software windows 11\",\"dictation software without ai\",\"dictation software what is it\",\"dictation software word\",\"dictation software whisper\",\"dictation software with ai\",\"dictation software windows 10\",\"dictation software windows free\",\"dictation writing software\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 110,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+w"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 27,
+      "content": "[\"dictation software x\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 7,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+x"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 439,
+      "content": "[\"dictation software y\",[\"dictation software\",\"dictation software for windows\",\"dictation software for mac\",\"dictation software free\",\"dictation software for writers\",\"dictation software for word\",\"dictation software for lawyers\",\"dictation software for pc\",\"dictation software dragon\",\"dictation software for writing a book\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 110,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+y"
+    },
+    {
+      "attempts": [
+        "http: 200 (66ms) OK"
+      ],
+      "chars": 241,
+      "content": "[\"dictation software z\",[\"transcription software zoom\",\"zoom dictation software\",\"voice to text dictation software\",\"speech to text dictation software for windows\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 61,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+z"
+    },
+    {
+      "attempts": [
+        "http: 200 (49ms) OK"
+      ],
+      "chars": 388,
+      "content": "[\"voice dictation\",[\"voice dictation\",\"voice dictation on mac\",\"voice dictation not working on iphone\",\"voice dictation app\",\"voice dictation on windows\",\"voice dictation iphone\",\"voice dictation software\",\"voice dictation windows 11\",\"voice dictation google docs\",\"voice dictation in word\"],[],{\"google:suggestsubtypes\":[[512],[512],[512,948],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 97,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation"
+    },
+    {
+      "attempts": [
+        "http: 200 (74ms) OK"
+      ],
+      "chars": 494,
+      "content": "[\"how to voice dictation\",[\"how to voice dictation on mac\",\"how to voice dictation on iphone\",\"how to voice dictate\",\"how to use voice dictation on mac\",\"how to use voice dictation on ipad with keyboard\",\"how to turn voice dictation off on iphone\",\"how to voice recognition siri\",\"how to voice recognition in google\",\"how to voice recognition on iphone\",\"how to voice recognition\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 124,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+voice+dictation"
+    },
+    {
+      "attempts": [
+        "http: 200 (59ms) OK"
+      ],
+      "chars": 414,
+      "content": "[\"voice dictation for\",[\"voice dictation for windows\",\"voice dictation for mac\",\"voice dictation for linux\",\"voice dictation for google docs\",\"voice dictation for word\",\"voice dictation for gmail\",\"voice dictation for windows 11\",\"voice dictation for ai\",\"voice dictation for iphone\",\"voice recognition for siri\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 104,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+for",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 462,
+      "content": "[\"best voice dictation\",[\"best voice dictation app\",\"best voice dictation software for windows\",\"best voice dictation software\",\"best voice dictation software for mac\",\"best voice dictation\",\"best voice dictation for iphone\",\"best voice dictation app for iphone\",\"best voice dictation for mac\",\"best voice dictation for windows\",\"best voice dictation ai\"],[],{\"google:suggestsubtypes\":[[512],[512,948],[512],[512,948],[512],[512],[512],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 116,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=best+voice+dictation",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 405,
+      "content": "[\"free voice dictation\",[\"free voice dictation\",\"free voice dictation tool\",\"free voice dictation software\",\"free voice dictation app\",\"free voice dictation tool hex\",\"free voice dictation ai\",\"free voice dictation online\",\"free voice to text\",\"free voice transcription\",\"free voice transcription app\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 102,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=free+voice+dictation"
+    },
+    {
+      "attempts": [
+        "http: 200 (74ms) OK"
+      ],
+      "chars": 183,
+      "content": "[\"voice dictation vs\",[\"voice and dictation\",\"how to use voice dictation on windows 10\",\"voice dictation meaning\"],[],{\"google:suggestsubtypes\":[[22,30],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 46,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+vs",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (74ms) OK"
+      ],
+      "chars": 152,
+      "content": "[\"voice dictation alternative\",[\"voice to text alternative\",\"voice activated dictation software\"],[],{\"google:suggestsubtypes\":[[22,30],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 38,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+alternative",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    }
+  ]
+}

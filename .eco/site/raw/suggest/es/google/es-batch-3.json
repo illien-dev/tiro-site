@@ -1,0 +1,289 @@
+{
+  "corroboration": {
+    "independent": 20,
+    "largest_group": 1
+  },
+  "count": 20,
+  "results": [
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 420,
+      "content": "[\"programa para escribir con la voz\",[\"programa para escribir con la voz\",\"programa para escribir con la voz en word\",\"programa para escribir voz a texto\",\"programa para escribir por voz en word\",\"programa para escribir dictado por voz\",\"programa para escribir grabaciones de voz\",\"programa para escribir y habla voz digitalizado\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 105,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+escribir+con+la+voz"
+    },
+    {
+      "attempts": [
+        "http: 200 (52ms) OK"
+      ],
+      "chars": 45,
+      "content": "[\"programa para escribir con la voz para\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 12,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+escribir+con+la+voz+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (52ms) OK"
+      ],
+      "chars": 43,
+      "content": "[\"programa para escribir con la voz vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 11,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+escribir+con+la+voz+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 299,
+      "content": "[\"software de dictado\",[\"software de dictado por voz\",\"software de dictado\",\"software de dictado por voz gratis\",\"software de dictado por voz en español\",\"software de dictado medico\",\"software dictado por voz para word\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 75,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=software+de+dictado"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 134,
+      "content": "[\"software de dictado para\",[\"software para dictado por voz\",\"software para dictado\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 34,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=software+de+dictado+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 29,
+      "content": "[\"software de dictado vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 8,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=software+de+dictado+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 439,
+      "content": "[\"dictado por voz pc\",[\"dictado por voz pc\",\"dictado por voz para pc\",\"activar dictado por voz pc\",\"teclado dictado por voz pc\",\"dictado por voz gmail pc\",\"dictado por voz google docs pc\",\"programa dictado por voz para pc\",\"descargar dictado por voz para pc\",\"instalar dictado por voz en pc\",\"dictado por voz de google para pc\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 110,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+pc"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 279,
+      "content": "[\"dictado por voz pc para\",[\"dictado por voz para pc\",\"programa dictado por voz para pc\",\"descargar dictado por voz para pc\",\"programa de dictado por voz para pc gratis\",\"dictado por voz de google para pc\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 70,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+pc+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 28,
+      "content": "[\"dictado por voz pc vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 7,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+pc+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 108,
+      "content": "[\"dictado por voz para mac\",[\"comando para dictado por voz en mac\"],[],{\"google:suggestsubtypes\":[[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 27,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+para+mac"
+    },
+    {
+      "attempts": [
+        "http: 200 (52ms) OK"
+      ],
+      "chars": 36,
+      "content": "[\"dictado por voz para mac para\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 9,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+para+mac+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (52ms) OK"
+      ],
+      "chars": 34,
+      "content": "[\"dictado por voz para mac vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 9,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+para+mac+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 99,
+      "content": "[\"escribir con la voz en pc\",[\"escribir con la voz en pc\"],[],{\"google:suggestsubtypes\":[[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 25,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+con+la+voz+en+pc"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 37,
+      "content": "[\"escribir con la voz en pc para\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 10,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+con+la+voz+en+pc+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 35,
+      "content": "[\"escribir con la voz en pc vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 9,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+con+la+voz+en+pc+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 477,
+      "content": "[\"dictado por voz gratis\",[\"dictado por voz gratis\",\"dictado por voz gratis online\",\"dictado por voz word gratis\",\"app dictado por voz gratis\",\"ia dictado por voz gratis\",\"programa dictado por voz gratis en español\",\"google docs dictado por voz gratis\",\"dictado por voz a texto gratis\",\"software de dictado por voz gratis\",\"programa de dictado por voz para pc gratis\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 120,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+gratis"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 105,
+      "content": "[\"dictado por voz sin internet\",[\"dictado por voz sin internet\"],[],{\"google:suggestsubtypes\":[[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 27,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+sin+internet"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 105,
+      "content": "[\"dictado por voz sin conexion\",[\"dictado por voz sin conexión\"],[],{\"google:suggestsubtypes\":[[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 27,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+sin+conexion"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 97,
+      "content": "[\"voz a texto sin internet\",[\"voz a texto sin internet\"],[],{\"google:suggestsubtypes\":[[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 25,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto+sin+internet"
+    },
+    {
+      "attempts": [
+        "http: 200 (52ms) OK"
+      ],
+      "chars": 205,
+      "content": "[\"dictado con ia\",[\"dictado con ia\",\"dictado con ia ie io iu\",\"dictado ia gratis\",\"dictado por voz con ia\",\"dictado de palabras con ia\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 52,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+con+ia"
+    }
+  ]
+}

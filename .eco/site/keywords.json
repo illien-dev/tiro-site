@@ -1,0 +1,649 @@
+{
+ "keywords": [
+  {
+   "phrase": "voice typing for windows",
+   "lang": "en",
+   "tier": "primary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "8 sugerencias, 14 apariciones: 'voice typing for' la da 1ª ('voice typing for windows', 'for windows 11', 'for windows 10'); 'voice typing windows for' la repite"
+    }
+   ],
+   "placements": [
+    "h1",
+    "body"
+   ],
+   "claim": "true",
+   "variants": [
+    "voice typing for windows 11",
+    "voice typing for windows 10"
+   ]
+  },
+  {
+   "phrase": "dictation software for windows",
+   "lang": "en",
+   "tier": "primary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "10 sugerencias, 23 apariciones: 1ª de 'dictation software' y 'dictation software for'; también 'free dictation software for windows', 'for windows 11', 'speech to text dictation software for windows'"
+    },
+    {
+     "source": "competitor",
+     "detail": "título y H1 de Aqua Voice ('Dictation Software for Windows PCs'), título de PipeVoice"
+    }
+   ],
+   "placements": [
+    "title",
+    "h2",
+    "meta",
+    "og",
+    "jsonld"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "dictation software for mac",
+   "lang": "en",
+   "tier": "primary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "5 sugerencias, 10 apariciones: 2ª de 'dictation software' y 'dictation software for'; también 'free/best dictation software for mac', 'voice dictation software for mac'"
+    },
+    {
+     "source": "competitor",
+     "detail": "Willow: 'What Is Voice Dictation Software for Mac?'"
+    }
+   ],
+   "placements": [
+    "lead",
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "free dictation software",
+   "lang": "en",
+   "tier": "primary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "11 sugerencias, 19 apariciones: 'free dictation software for windows / for mac / for pc / for word / for windows 11'; 'dictation software free' 4 apariciones"
+    },
+    {
+     "source": "competitor",
+     "detail": "PipeVoice: 'Best Free Dictation Software for Windows'"
+    }
+   ],
+   "placements": [
+    "title",
+    "meta",
+    "og",
+    "jsonld",
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "voice typing for mac",
+   "lang": "en",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'voice typing for' y 'voice typing mac for' la dan (2 apariciones); 'voice typing mac app', 'voice typing macos'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "voice dictation software",
+   "lang": "en",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "9 sugerencias, 12 apariciones: 'best voice dictation software for windows/for mac', 'voice dictation software for windows 11', 'free voice dictation software'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "wispr flow alternative",
+   "lang": "en",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "12 sugerencias, 18 apariciones: 'for windows', 'for windows free', 'for mac', 'open source', 'github'"
+    }
+   ],
+   "placements": [
+    "h3",
+    "body"
+   ],
+   "claim": "true",
+   "variants": [
+    "wispr flow alternative for windows",
+    "wispr flow alternative for mac"
+   ]
+  },
+  {
+   "phrase": "superwhisper alternative",
+   "lang": "en",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "9 sugerencias, 12 apariciones: 'for windows' (2), 'free', 'open source', 'for mac', 'superwhisper free alternative for windows'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "offline speech to text",
+   "lang": "en",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "13 sugerencias: 'offline speech to text windows', 'offline speech to text software for windows' (2), 'offline speech to text for windows'"
+    }
+   ],
+   "placements": [
+    "h3",
+    "body"
+   ],
+   "claim": "true",
+   "variants": [
+    "offline speech to text for windows"
+   ]
+  },
+  {
+   "phrase": "voice dictation for windows",
+   "lang": "en",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "4 sugerencias, 8 apariciones: 'voice dictation for windows', 'for windows 11', 'best voice dictation for windows'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "speech to text for windows",
+   "lang": "en",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'speech to text for windows', 'for windows 10', 'for windows 11', 'offline speech to text for windows'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "dictation software for writers",
+   "lang": "en",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "7 apariciones: 'dictation software for writers', 'best/free dictation software for writers'; también 'dictation app for writers'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "dictation software for word",
+   "lang": "en",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "7 apariciones: 'dictation software for word', 'free dictation software for word'; 'free dictation software for microsoft word'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "voice typing windows 11 not working",
+   "lang": "en",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'voice typing windows 11 not working', 'voice typing not working windows 11' (2), 'windows voice typing not working'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "mac dictation not working",
+   "lang": "en",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'mac dictation not working', 'dictation not working on mac' (2), 'voice dictation mac not working'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "dictation software open source",
+   "lang": "en",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'dictation software open source' (2 apariciones, desde 'dictation software o' y 's')"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true",
+   "variants": [
+    "open source dictation software"
+   ]
+  },
+  {
+   "phrase": "ai dictation for meetings",
+   "lang": "en",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'ai dictation for meetings', 'for meeting minutes', 'for teams'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "negation"
+  },
+  {
+   "phrase": "voice typing online",
+   "lang": "en",
+   "tier": "discarded",
+   "reason": "Tiro es una app de escritorio, no una web: prometer 'online' sería falso."
+  },
+  {
+   "phrase": "dictation software for lawyers",
+   "lang": "en",
+   "tier": "discarded",
+   "reason": "5 apariciones, pero quien lo busca quiere Dragon Legal o dictado jurídico con transcripción de grabaciones; Tiro no tiene vocabulario legal ni nada que diga eso."
+  },
+  {
+   "phrase": "dictation app for iphone",
+   "lang": "en",
+   "tier": "discarded",
+   "reason": "Tiro solo corre en Windows y Mac; no hay app de iPhone, iPad ni Android."
+  },
+  {
+   "phrase": "typing hurts",
+   "lang": "en",
+   "tier": "discarded",
+   "reason": "Las sugerencias son dolor físico ('forearm', 'wrists', 'fingers'): búsquedas médicas; la web no tiene una respuesta verdadera sobre salud."
+  },
+  {
+   "phrase": "voice dictation meaning",
+   "lang": "en",
+   "tier": "discarded",
+   "reason": "4 apariciones, pero es una definición; quien lo busca no quiere instalar nada."
+  },
+  {
+   "phrase": "dragon naturally speaking alternative",
+   "lang": "en",
+   "tier": "discarded",
+   "reason": "Pocas sugerencias (3) y la tabla no compara con Dragon; nombrarlo exigiría una comparación nueva y comprobada."
+  },
+  {
+   "phrase": "dictado por voz para windows",
+   "lang": "es",
+   "tier": "primary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "3 sugerencias, 9 apariciones: 'dictado por voz para' la da 6ª, 'dictado por voz windows para' y 'dictado windows para' 1ª; también 'para windows 11' y 'para windows 10'"
+    },
+    {
+     "source": "competitor",
+     "detail": "título de Voisty ('Mejor dictado por voz para Windows') y de Voicy ('Dictado por voz para Windows')"
+    }
+   ],
+   "placements": [
+    "h1",
+    "meta",
+    "og"
+   ],
+   "claim": "true",
+   "variants": [
+    "dictado por voz para windows 11",
+    "dictado por voz para windows 10"
+   ]
+  },
+  {
+   "phrase": "dictado por voz para pc",
+   "lang": "es",
+   "tier": "primary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "4 sugerencias, 13 apariciones: 1ª de 'dictado por voz para', 'dictado por voz pc' y 'dictado por voz pc para'; 'programa de dictado por voz para pc gratis', 'descargar dictado por voz para pc'"
+    }
+   ],
+   "placements": [
+    "lead",
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "programa de dictado por voz",
+   "lang": "es",
+   "tier": "primary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "6 sugerencias, 11 apariciones: 'programa de dictado por voz', '... para pc gratis', '... gratis', '... para word', 'mejor programa de dictado por voz'"
+    },
+    {
+     "source": "competitor",
+     "detail": "Ondula: título y H1 'Programas de dictado por voz para PC'"
+    }
+   ],
+   "placements": [
+    "lead",
+    "h2",
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "dictado por voz gratis",
+   "lang": "es",
+   "tier": "primary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "8 sugerencias, 10 apariciones: 'dictado por voz gratis', 'software de dictado por voz gratis', 'app dictado por voz gratis', 'programa dictado por voz gratis en español'"
+    },
+    {
+     "source": "competitor",
+     "detail": "título de OpenWhispr ('Dictado por voz gratis y de código abierto') y de Speechify"
+    }
+   ],
+   "placements": [
+    "title",
+    "og",
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "dictado por voz en mac",
+   "lang": "es",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'dictado por voz en mac', 'como activar dictado por voz en mac', 'comando para dictado por voz en mac'; 'dictado por voz mac' (5 apariciones)"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "voz a texto para pc",
+   "lang": "es",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "6 sugerencias, 15 apariciones: 'voz a texto para pc', 'dictado de voz a texto para pc' (3), 'convertidor de voz a texto para pc gratis'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "software de dictado por voz",
+   "lang": "es",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'software de dictado por voz', '... gratis', '... en español'"
+    },
+    {
+     "source": "competitor",
+     "detail": "H1 de OpenWhispr ('Software de dictado por voz')"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "escribir con la voz en windows",
+   "lang": "es",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "4 sugerencias: 'escribir con la voz en windows', 'como escribir con la voz en windows 10/11'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "escribir con la voz en pc",
+   "lang": "es",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'escribir con la voz' la completa con 'en pc'; también 'escribir por voz para pc'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "alternativa wispr flow",
+   "lang": "es",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'alternativa wispr flow', 'alternativa gratuita a wispr flow'; 'wispr flow para windows', 'wispr flow para mac', 'wispr flow es gratis', 'wispr flow precio'"
+    }
+   ],
+   "placements": [
+    "h3"
+   ],
+   "claim": "true",
+   "variants": [
+    "alternativa gratuita a wispr flow"
+   ]
+  },
+  {
+   "phrase": "dictado por voz sin conexión",
+   "lang": "es",
+   "tier": "secondary",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "3 apariciones: 'dictado por voz c', 'dictado por voz s', 'dictado por voz sin conexion'"
+    }
+   ],
+   "placements": [
+    "h3",
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "dictado por voz para word",
+   "lang": "es",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "8 apariciones: 'dictado por voz para word', 'programa de dictado por voz para word (gratis)', 'software dictado por voz para word'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "dictado por voz windows 11 no funciona",
+   "lang": "es",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'dictado por voz windows 11 no funciona', 'no funciona el dictado por voz windows 11', 'dictado por voz windows 10 no funciona' (2)"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "como escribir hablando en el ordenador",
+   "lang": "es",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'cómo escribir hablando' la completa; también 'como escribir hablando en windows', 'en mac'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "programa para dictar y que escriba",
+   "lang": "es",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'programa para dictar y que escriba', 'programa para dictar al ordenador y que escriba', 'app para dictar y que escriba'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "dictado por voz con ia",
+   "lang": "es",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "'dictado por voz con ia' (2), 'ia dictado por voz gratis', 'dictado ia gratis'"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "true"
+  },
+  {
+   "phrase": "transcribir voz a texto",
+   "lang": "es",
+   "tier": "long-tail",
+   "evidence": [
+    {
+     "source": "suggest",
+     "detail": "25 sugerencias, casi todas de notas de voz de WhatsApp, audios y vídeos ('transcribir audio', 'mensajes de voz')"
+    }
+   ],
+   "placements": [
+    "body"
+   ],
+   "claim": "negation"
+  },
+  {
+   "phrase": "dictado por voz online",
+   "lang": "es",
+   "tier": "discarded",
+   "reason": "Tiro es una app de escritorio, no una web: prometer 'online' sería falso."
+  },
+  {
+   "phrase": "voz a texto sin internet",
+   "lang": "es",
+   "tier": "discarded",
+   "reason": "Sin sugerencias; la forma que la gente escribe es 'dictado por voz sin conexión'."
+  },
+  {
+   "phrase": "dictar texto para copiar",
+   "lang": "es",
+   "tier": "discarded",
+   "reason": "Son textos de dictado escolar ('texto para dictar a niños de tercer grado')."
+  },
+  {
+   "phrase": "dictado por voz whatsapp",
+   "lang": "es",
+   "tier": "discarded",
+   "reason": "Muchas sugerencias, pero casi todas del teclado del móvil (Gboard, Samsung, Xiaomi); Tiro no está en el móvil."
+  },
+  {
+   "phrase": "programa para dictar por voz",
+   "lang": "es",
+   "tier": "discarded",
+   "reason": "Solo 2 apariciones y las mismas palabras que 'programa de dictado por voz' (11); dos primarios casi iguales competirían."
+  }
+ ]
+}

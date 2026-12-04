@@ -1,0 +1,290 @@
+{
+  "at": "2026-12-04T00:20:47",
+  "stage": "baseline",
+  "url": "http://localhost:4321",
+  "local": true,
+  "surfaces": {
+    "dist/index.html": "3b86b170faabd4c1",
+    "dist/es/index.html": "3a21dbc1ff2ce503"
+  },
+  "summary": {
+    "performance": 0.71,
+    "accessibility": 0.97,
+    "best-practices": 0.81,
+    "seo": 1
+  },
+  "routes": [
+    {
+      "path": "/",
+      "categories": {
+        "performance": 0.62,
+        "accessibility": 0.97,
+        "best-practices": 0.81,
+        "seo": 1
+      },
+      "metrics": {
+        "largest-contentful-paint": 7214.466,
+        "cumulative-layout-shift": 0.1430623389407375,
+        "first-contentful-paint": 3759.64,
+        "total-blocking-time": 0,
+        "max-potential-fid": 16,
+        "interactive": 7214.466
+      },
+      "open": [
+        {
+          "id": "first-contentful-paint",
+          "category": "performance",
+          "score": 0.28,
+          "title": "First Contentful Paint",
+          "display": "3.8 s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "category": "performance",
+          "score": 0.05,
+          "title": "Largest Contentful Paint",
+          "display": "7.2 s"
+        },
+        {
+          "id": "cumulative-layout-shift",
+          "category": "performance",
+          "score": 0.78,
+          "title": "Cumulative Layout Shift",
+          "display": "0.143"
+        },
+        {
+          "id": "speed-index",
+          "category": "performance",
+          "score": 0.84,
+          "title": "Speed Index",
+          "display": "3.8 s"
+        },
+        {
+          "id": "color-contrast",
+          "category": "accessibility",
+          "score": 0,
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "display": ""
+        },
+        {
+          "id": "is-on-https",
+          "category": "best-practices",
+          "score": 0,
+          "title": "Does not use HTTPS",
+          "display": "8 insecure requests found"
+        }
+      ],
+      "hints": [
+        {
+          "id": "cache-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Use efficient cache lifetimes",
+          "display": "Est savings of 139 KiB"
+        },
+        {
+          "id": "cls-culprits-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Layout shift culprits",
+          "display": ""
+        },
+        {
+          "id": "document-latency-insight",
+          "category": "performance",
+          "score": 0.5,
+          "title": "Document request latency",
+          "display": "Est savings of 35 KiB"
+        },
+        {
+          "id": "legacy-javascript-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Legacy JavaScript",
+          "display": "Est savings of 49 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Network dependency tree",
+          "display": ""
+        },
+        {
+          "id": "render-blocking-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Render-blocking requests",
+          "display": "Est savings of 2,820 ms"
+        },
+        {
+          "id": "interactive",
+          "category": "performance",
+          "score": 0.5,
+          "title": "Time to Interactive",
+          "display": "7.2 s"
+        },
+        {
+          "id": "unminified-javascript",
+          "category": "performance",
+          "score": 0,
+          "title": "Minify JavaScript",
+          "display": "Est savings of 72 KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "category": "performance",
+          "score": 0,
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 251 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "category": "performance",
+          "score": 0,
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 128 KiB"
+        },
+        {
+          "id": "layout-shifts",
+          "category": "performance",
+          "score": 0,
+          "title": "Avoid large layout shifts",
+          "display": "1 layout shift found"
+        }
+      ]
+    },
+    {
+      "path": "/es/",
+      "categories": {
+        "performance": 0.8,
+        "accessibility": 0.97,
+        "best-practices": 0.81,
+        "seo": 1
+      },
+      "metrics": {
+        "largest-contentful-paint": 3754.4765726542983,
+        "cumulative-layout-shift": 0.04634318899921676,
+        "first-contentful-paint": 3754.4765726542983,
+        "total-blocking-time": 0,
+        "max-potential-fid": 16,
+        "interactive": 3754.4765726542983
+      },
+      "open": [
+        {
+          "id": "first-contentful-paint",
+          "category": "performance",
+          "score": 0.28,
+          "title": "First Contentful Paint",
+          "display": "3.8 s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "category": "performance",
+          "score": 0.56,
+          "title": "Largest Contentful Paint",
+          "display": "3.8 s"
+        },
+        {
+          "id": "cumulative-layout-shift",
+          "category": "performance",
+          "score": 0.99,
+          "title": "Cumulative Layout Shift",
+          "display": "0.046"
+        },
+        {
+          "id": "speed-index",
+          "category": "performance",
+          "score": 0.84,
+          "title": "Speed Index",
+          "display": "3.8 s"
+        },
+        {
+          "id": "color-contrast",
+          "category": "accessibility",
+          "score": 0,
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "display": ""
+        },
+        {
+          "id": "is-on-https",
+          "category": "best-practices",
+          "score": 0,
+          "title": "Does not use HTTPS",
+          "display": "8 insecure requests found"
+        }
+      ],
+      "hints": [
+        {
+          "id": "cache-insight",
+          "category": "performance",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes",
+          "display": "Est savings of 139 KiB"
+        },
+        {
+          "id": "document-latency-insight",
+          "category": "performance",
+          "score": 0.5,
+          "title": "Document request latency",
+          "display": "Est savings of 35 KiB"
+        },
+        {
+          "id": "forced-reflow-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Forced reflow",
+          "display": ""
+        },
+        {
+          "id": "legacy-javascript-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Legacy JavaScript",
+          "display": "Est savings of 49 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Network dependency tree",
+          "display": ""
+        },
+        {
+          "id": "render-blocking-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Render-blocking requests",
+          "display": "Est savings of 2,800 ms"
+        },
+        {
+          "id": "unminified-javascript",
+          "category": "performance",
+          "score": 0,
+          "title": "Minify JavaScript",
+          "display": "Est savings of 72 KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "category": "performance",
+          "score": 0,
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 251 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "category": "performance",
+          "score": 0,
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 128 KiB"
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "notes": [
+    "/: lab LCP 7.2 s (good is under 2500 ms)",
+    "/: lab CLS 0.14 (good is under 0.1)",
+    "/es/: lab LCP 3.8 s (good is under 2500 ms)"
+  ]
+}

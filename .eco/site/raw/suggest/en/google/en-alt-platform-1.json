@@ -1,0 +1,303 @@
+{
+  "corroboration": {
+    "independent": 21,
+    "largest_group": 1
+  },
+  "count": 21,
+  "results": [
+    {
+      "attempts": [
+        "http: 200 (47ms) OK"
+      ],
+      "chars": 478,
+      "content": "[\"wispr flow alternative\",[\"wispr flow alternative\",\"wispr flow alternative for android\",\"wispr flow alternative for windows free\",\"wispr flow alternative for windows\",\"wispr flow alternative open source\",\"wispr flow alternative for android free\",\"wispr flow alternatives ios\",\"wispr flow alternative for linux\",\"wispr flow alternative github\",\"wispr flow alternative for mac\"],[],{\"google:suggestsubtypes\":[[512],[512],[512,948],[512],[512],[512,948],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 120,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=wispr+flow+alternative"
+    },
+    {
+      "attempts": [
+        "http: 200 (45ms) OK"
+      ],
+      "chars": 507,
+      "content": "[\"wispr flow alternative for\",[\"wispr flow alternative for windows free\",\"wispr flow alternative for android\",\"wispr flow alternative for windows\",\"wispr flow alternative for android free\",\"wispr flow alternative for linux\",\"wispr flow alternative for mac\",\"wispr flow alternative for ios\",\"wispr flow alternative for android reddit\",\"wispr flow alternative for free\",\"wispr flow alternative for mac free\"],[],{\"google:suggestsubtypes\":[[512,948],[512],[512],[512,948],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 127,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=wispr+flow+alternative+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (69ms) OK"
+      ],
+      "chars": 229,
+      "content": "[\"wispr flow alternative vs\",[\"wispr flow vs alternatives\",\"alternate vs substitute\",\"alternate vs substitute parts\",\"alternates vs alternatives\"],[],{\"google:suggestsubtypes\":[[22,30],[512,650,390],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 58,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=wispr+flow+alternative+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 497,
+      "content": "[\"superwhisper alternative\",[\"superwhisper alternatives\",\"superwhisper alternative free\",\"superwhisper alternative for windows\",\"superwhisper alternatives reddit\",\"superwhisper alternative for android\",\"superwhisper alternative for linux\",\"superwhisper alternative open source\",\"superwhisper alternative github\",\"superwhisper free alternative for windows\",\"best superwhisper alternative\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 125,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=superwhisper+alternative"
+    },
+    {
+      "attempts": [
+        "http: 200 (70ms) OK"
+      ],
+      "chars": 485,
+      "content": "[\"superwhisper alternative for\",[\"superwhisper alternative for windows\",\"superwhisper alternative for android\",\"superwhisper alternative for linux\",\"superwhisper alternative for mac\",\"superwhisper free alternative for windows\",\"open superwhisper alternative for windows\",\"alternative to alternative for\",\"alternative for available\",\"alternative to something\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30,10],[512,650,390],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 122,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=superwhisper+alternative+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 34,
+      "content": "[\"superwhisper alternative vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 9,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=superwhisper+alternative+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (68ms) OK"
+      ],
+      "chars": 331,
+      "content": "[\"dragon naturallyspeaking alternative\",[\"dragon naturallyspeaking alternatives\",\"dragon naturally speaking alternative free\",\"dragon naturally speaking alternative for mac\",\"dragon naturally speaking linux alternative\",\"dragon dictation alternatives\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 83,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking+alternative"
+    },
+    {
+      "attempts": [
+        "http: 200 (67ms) OK"
+      ],
+      "chars": 293,
+      "content": "[\"dragon naturallyspeaking alternative for\",[\"dragon naturally speaking alternative for mac\",\"dragon naturally speaking alternative\",\"dragon naturally speaking free alternative\",\"dragon dictation alternatives\"],[],{\"google:suggestsubtypes\":[[22,30],[512,650,390],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 74,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking+alternative+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 46,
+      "content": "[\"dragon naturallyspeaking alternative vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 12,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking+alternative+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (64ms) OK"
+      ],
+      "chars": 473,
+      "content": "[\"voice typing windows\",[\"voice typing windows\",\"voice typing windows 11\",\"voice typing windows 10 not working\",\"voice typing windows 10\",\"voice typing windows 11 not working\",\"voice typing windows 11 shortcut\",\"voice typing windows shortcut\",\"windows voice typing (windows+h)\",\"voice typing windows 11 change language\",\"voice typing windows change language\"],[],{\"google:suggestsubtypes\":[[512],[512],[512,948],[512],[512,948],[22,30],[22,30],[22,30,10],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 119,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+windows"
+    },
+    {
+      "attempts": [
+        "http: 200 (66ms) OK"
+      ],
+      "chars": 443,
+      "content": "[\"voice typing windows for\",[\"voice typing for windows\",\"voice typing for windows 11\",\"voice typing for windows 10\",\"voice typing for windows 7\",\"voice dictation for windows\",\"voice input for windows 11\",\"voice input for windows\",\"voice dictation for windows 11\",\"voice typing for microsoft word\",\"voice dictation for windows 10\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 111,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+windows+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (75ms) OK"
+      ],
+      "chars": 297,
+      "content": "[\"voice typing windows vs\",[\"windows voice typing vs wispr flow\",\"windows voice typing vs whisper\",\"windows voice typing vs voice access\",\"how to use voice typing in windows 10\",\"is dictation faster than typing\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 75,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+windows+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (65ms) OK"
+      ],
+      "chars": 375,
+      "content": "[\"voice typing mac\",[\"voice typing mac\",\"voice typing macbook\",\"voice typing machine\",\"voice typing mac shortcut\",\"voice typing macos\",\"voice typing macbook air\",\"voice typing macbook shortcut\",\"voice typing macbook pro\",\"voice typing mac app\",\"voice dictation mac\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 94,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+mac"
+    },
+    {
+      "attempts": [
+        "http: 200 (59ms) OK"
+      ],
+      "chars": 412,
+      "content": "[\"voice typing mac for\",[\"voice typing for mac\",\"voice typing for macbook\",\"voice dictation for mac\",\"voice input for mac\",\"voice dictation for macbook\",\"voice input for macbook\",\"voice typing in mac shortcut\",\"voice typing in mac os\",\"voice typing on mac google docs\",\"voice typing in macbook air\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 103,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+mac+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (61ms) OK"
+      ],
+      "chars": 26,
+      "content": "[\"voice typing mac vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 7,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+mac+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 384,
+      "content": "[\"dictation windows\",[\"dictation windows\",\"dictation windows 11\",\"dictation windows 10\",\"dictation windows shortcut\",\"dictation windows 11 shortcut\",\"dictation windows app\",\"dictation windows key\",\"dictation windows h\",\"windows dictation software\",\"windows dictation commands\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 96,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+windows"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 435,
+      "content": "[\"dictation windows for\",[\"dictation for windows\",\"dictation for windows 11\",\"dictation for windows 10\",\"dictation for microsoft word\",\"dictation for microsoft\",\"dictation for microsoft outlook\",\"dictation for microsoft office\",\"dictation for microsoft teams\",\"dictation on windows computer\",\"dictation on windows laptop\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 109,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+windows+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (69ms) OK"
+      ],
+      "chars": 226,
+      "content": "[\"dictation windows vs\",[\"windows dictation vs dragon\",\"microsoft dictation vs dragon\",\"microsoft dictate and transcribe\",\"does windows have dictation\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30,10],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 57,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+windows+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (46ms) OK"
+      ],
+      "chars": 363,
+      "content": "[\"dictation mac\",[\"dictation machine\",\"dictation mac\",\"dictation macbook\",\"dictation machine that transcribes\",\"dictation mac shortcut\",\"dictation macos\",\"dictation machine for computer\",\"dictation macbook shortcut\",\"dictation mac not working\",\"dictation machine argos\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 91,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+mac"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 404,
+      "content": "[\"dictation mac for\",[\"dictation for mac\",\"dictation for macbook\",\"dictation for macbook pro\",\"dictation for macbook air\",\"dictation on mac not working\",\"dictation on mac shortcut\",\"dictation on mac keyboard shortcut\",\"macos dictation\",\"dictation on mac mini\",\"dictation on mac keyboard\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30,10],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 101,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+mac+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 444,
+      "content": "[\"dictation mac vs\",[\"mac dictation vs wispr flow\",\"mac dictation vs superwhisper\",\"mac dictation vs whisper\",\"mac dictation vs wispr\",\"mac dictation vs voice control\",\"apple dictation vs wispr flow\",\"apple dictation vs whisper\",\"apple dictation vs wispr\",\"apple.dictation vs superwhisper\",\"wispr flow vs apple dictation\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30,10],[22,30,10],[22,30,10]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 111,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+mac+vs"
+    }
+  ]
+}

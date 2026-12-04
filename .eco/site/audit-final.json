@@ -1,0 +1,792 @@
+{
+  "at": "2026-12-04T00:40:03",
+  "map_hash": "346e8357fb4f49d5",
+  "surfaces": {
+    "dist/index.html": {
+      "kind": "html",
+      "lang": "en",
+      "hash": "f261918f42c48013",
+      "h1": [
+        "voice typing for windows and mac"
+      ],
+      "lead": "Voice typing and dictation software for Mac and Windows, in any app. What you say never leaves your computer.",
+      "words": 2207,
+      "links": [
+        "#before-after",
+        "#compare",
+        "#faq",
+        "#features",
+        "#how",
+        "#install",
+        "#main",
+        "#top",
+        "/",
+        "/es/",
+        "https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included",
+        "https://github.com/illien-dev/tiro",
+        "https://github.com/illien-dev/tiro/blob/main/LICENSE",
+        "https://github.com/illien-dev/tiro/releases/latest",
+        "https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac",
+        "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc"
+      ],
+      "anchors": [
+        "amark",
+        "ba",
+        "baLine",
+        "baList",
+        "baPanel",
+        "baSr",
+        "baTab0",
+        "baTab1",
+        "baTab2",
+        "before-after",
+        "compare",
+        "desk",
+        "display",
+        "editDemo",
+        "faq",
+        "features",
+        "field",
+        "foot",
+        "fx",
+        "h-ba",
+        "h-c",
+        "h-f",
+        "h-h",
+        "h-i",
+        "h-q",
+        "h1",
+        "heroCta",
+        "how",
+        "install",
+        "mailTxt",
+        "main",
+        "mbar",
+        "pill",
+        "pillTxt",
+        "rv",
+        "rvIns",
+        "rvText",
+        "scene",
+        "themeBtn",
+        "tiro-copy",
+        "top",
+        "wg",
+        "wl",
+        "wlClip",
+        "wlFlow",
+        "wmpath"
+      ],
+      "code": [],
+      "headings": [
+        "voice typing for windows and mac",
+        "what it does to what you say",
+        "what you get",
+        "how it works",
+        "install the dictation software for windows and mac",
+        "tiro vs windows voice typing vs wispr flow",
+        "questions people ask",
+        "it works in any app",
+        "you see the words as you talk",
+        "you review before it types",
+        "you teach it your words",
+        "you fix things by talking",
+        "you can say the keys",
+        "it hears you",
+        "it cleans the text up",
+        "it types it",
+        "offline speech to text: what stays on your computer",
+        "you need",
+        "your first dictation",
+        "a free wispr flow alternative for windows and mac"
+      ],
+      "claims": [
+        [
+          "1.3 gb",
+          "l downloads → you need System Windows 10 (version 1809 or later) or 11, 64-bit; macOS 14 or later on Apple Silicon Disk 1.3 GB for the voice models."
+        ],
+        [
+          "5 gb",
+          "5 GB more for the cleanup model, which is what takes out fillers and is optional Internet For that download, and to look for"
+        ],
+        [
+          "2026",
+          "Checked in December 2026 against Microsoft's page on voice typing , Apple's page on Dictation and Wispr Flow's plans ."
+        ],
+        [
+          "12 gb",
+          "On a PC with a dedicated graphics card of 12 GB or more it offers a higher-quality pair, Cohere Transcribe and a larger Gemma 4, as an extra 8.5 GB download."
+        ],
+        [
+          "8.5 gb",
+          "ted graphics card of 12 GB or more it offers a higher-quality pair, Cohere Transcribe and a larger Gemma 4, as an extra 8.5 GB download."
+        ],
+        [
+          "33 languages",
+          "Which languages does it understand? Tiro recognises the 33 languages its speech models declare, without you choosing one."
+        ]
+      ],
+      "title": "Free dictation software for Windows and Mac | Tiro",
+      "meta": "Talk and Tiro types clean text in any app, with no account and no word limit. Free dictation software for Windows and Mac that runs on your computer."
+    },
+    "dist/es/index.html": {
+      "kind": "html",
+      "lang": "es",
+      "hash": "33d4bbfc9faa4f06",
+      "h1": [
+        "dictado por voz para windows y mac"
+      ],
+      "lead": "Programa de dictado por voz para PC y Mac, en cualquier aplicación. Lo que dices nunca sale de tu equipo.",
+      "words": 2211,
+      "links": [
+        "#before-after",
+        "#compare",
+        "#faq",
+        "#features",
+        "#how",
+        "#install",
+        "#main",
+        "#top",
+        "/",
+        "/es/",
+        "https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included",
+        "https://github.com/illien-dev/tiro",
+        "https://github.com/illien-dev/tiro/blob/main/LICENSE",
+        "https://github.com/illien-dev/tiro/releases/latest",
+        "https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac",
+        "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc"
+      ],
+      "anchors": [
+        "amark",
+        "ba",
+        "baLine",
+        "baList",
+        "baPanel",
+        "baSr",
+        "baTab0",
+        "baTab1",
+        "baTab2",
+        "before-after",
+        "compare",
+        "desk",
+        "display",
+        "editDemo",
+        "faq",
+        "features",
+        "field",
+        "foot",
+        "fx",
+        "h-ba",
+        "h-c",
+        "h-f",
+        "h-h",
+        "h-i",
+        "h-q",
+        "h1",
+        "heroCta",
+        "how",
+        "install",
+        "mailTxt",
+        "main",
+        "mbar",
+        "pill",
+        "pillTxt",
+        "rv",
+        "rvIns",
+        "rvText",
+        "scene",
+        "themeBtn",
+        "tiro-copy",
+        "top",
+        "wg",
+        "wl",
+        "wlClip",
+        "wlFlow",
+        "wmpath"
+      ],
+      "code": [],
+      "headings": [
+        "dictado por voz para windows y mac",
+        "lo que hace con lo que dices",
+        "lo que obtienes",
+        "cómo funciona",
+        "instala el programa de dictado por voz en windows y mac",
+        "tiro, el dictado de windows y wispr flow",
+        "preguntas frecuentes",
+        "funciona en cualquier aplicación",
+        "ves las palabras mientras hablas",
+        "revisas antes de que escriba",
+        "le enseñas tus palabras",
+        "corriges hablando",
+        "puedes decir las teclas",
+        "te escucha",
+        "limpia el texto",
+        "lo escribe",
+        "dictado por voz sin conexión: lo que se queda en tu equipo",
+        "necesitas",
+        "cómo usar tiro para dictar por voz",
+        "una alternativa gratuita a wispr flow para windows y mac"
+      ],
+      "claims": [
+        [
+          "1,3 gb",
+          "→ necesitas Sistema Windows 10 (versión 1809 o posterior) u 11, de 64 bits; macOS 14 o posterior en Apple Silicon Disco 1,3 GB para los modelos de voz."
+        ],
+        [
+          "5 gb",
+          "5 GB más para el modelo de limpieza, que es el que quita las muletillas y es opcional Internet Para esa descarga y para busc"
+        ],
+        [
+          "2026",
+          "Comprobado en diciembre de 2026 con la página de Microsoft sobre el dictado por voz , la página de Apple sobre Dictado y los planes de Wispr Flow ."
+        ],
+        [
+          "12 gb",
+          "En un PC con tarjeta gráfica dedicada de 12 GB o más ofrece una pareja de más calidad, Cohere Transcribe y un Gemma 4 mayor, como descarga extra de 8,5 GB."
+        ],
+        [
+          "8,5 gb",
+          "dedicada de 12 GB o más ofrece una pareja de más calidad, Cohere Transcribe y un Gemma 4 mayor, como descarga extra de 8,5 GB."
+        ]
+      ],
+      "title": "Dictado por voz gratis para Windows y Mac | Tiro",
+      "meta": "Habla y Tiro escribe texto limpio en cualquier aplicación, sin cuenta ni límite de palabras. Dictado por voz para Windows y Mac que funciona en tu equipo."
+    }
+  },
+  "placements": [
+    {
+      "phrase": "voice typing for windows",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "h1",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "voice typing for windows",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 2
+    },
+    {
+      "phrase": "dictation software for windows",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "title",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictation software for windows",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "h2",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictation software for windows",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "meta",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictation software for windows",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "og",
+      "surface": "dist/index.html",
+      "count": 5
+    },
+    {
+      "phrase": "dictation software for windows",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "jsonld",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictation software for mac",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "lead",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictation software for mac",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 2
+    },
+    {
+      "phrase": "free dictation software",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "title",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "free dictation software",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "meta",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "free dictation software",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "og",
+      "surface": "dist/index.html",
+      "count": 5
+    },
+    {
+      "phrase": "free dictation software",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "jsonld",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "free dictation software",
+      "lang": "en",
+      "tier": "primary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "voice typing for mac",
+      "lang": "en",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "voice dictation software",
+      "lang": "en",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "wispr flow alternative",
+      "lang": "en",
+      "tier": "secondary",
+      "placement": "h3",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "wispr flow alternative",
+      "lang": "en",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 2
+    },
+    {
+      "phrase": "superwhisper alternative",
+      "lang": "en",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "offline speech to text",
+      "lang": "en",
+      "tier": "secondary",
+      "placement": "h3",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "offline speech to text",
+      "lang": "en",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 2
+    },
+    {
+      "phrase": "voice dictation for windows",
+      "lang": "en",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "speech to text for windows",
+      "lang": "en",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictation software for writers",
+      "lang": "en",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictation software for word",
+      "lang": "en",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "voice typing windows 11 not working",
+      "lang": "en",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "mac dictation not working",
+      "lang": "en",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictation software open source",
+      "lang": "en",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "ai dictation for meetings",
+      "lang": "en",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictado por voz para windows",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "h1",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictado por voz para windows",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "meta",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictado por voz para windows",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "og",
+      "surface": "dist/es/index.html",
+      "count": 2
+    },
+    {
+      "phrase": "dictado por voz para pc",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "lead",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictado por voz para pc",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "programa de dictado por voz",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "lead",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "programa de dictado por voz",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "h2",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "programa de dictado por voz",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 3
+    },
+    {
+      "phrase": "dictado por voz gratis",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "title",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictado por voz gratis",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "og",
+      "surface": "dist/es/index.html",
+      "count": 3
+    },
+    {
+      "phrase": "dictado por voz gratis",
+      "lang": "es",
+      "tier": "primary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictado por voz en mac",
+      "lang": "es",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "voz a texto para pc",
+      "lang": "es",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "software de dictado por voz",
+      "lang": "es",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "escribir con la voz en windows",
+      "lang": "es",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "escribir con la voz en pc",
+      "lang": "es",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "alternativa wispr flow",
+      "lang": "es",
+      "tier": "secondary",
+      "placement": "h3",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictado por voz sin conexión",
+      "lang": "es",
+      "tier": "secondary",
+      "placement": "h3",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictado por voz sin conexión",
+      "lang": "es",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 2
+    },
+    {
+      "phrase": "dictado por voz para word",
+      "lang": "es",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 1
+    },
+    {
+      "phrase": "dictado por voz windows 11 no funciona",
+      "lang": "es",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "como escribir hablando en el ordenador",
+      "lang": "es",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "programa para dictar y que escriba",
+      "lang": "es",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "dictado por voz con ia",
+      "lang": "es",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "transcribir voz a texto",
+      "lang": "es",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 1
+    }
+  ],
+  "missing": [
+    {
+      "phrase": "voice dictation for windows",
+      "lang": "en",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "voice typing windows 11 not working",
+      "lang": "en",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "dictation software open source",
+      "lang": "en",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "escribir con la voz en windows",
+      "lang": "es",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "escribir con la voz en pc",
+      "lang": "es",
+      "tier": "secondary",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "dictado por voz windows 11 no funciona",
+      "lang": "es",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "como escribir hablando en el ordenador",
+      "lang": "es",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "programa para dictar y que escriba",
+      "lang": "es",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    },
+    {
+      "phrase": "dictado por voz con ia",
+      "lang": "es",
+      "tier": "long-tail",
+      "placement": "body",
+      "surface": "dist/es/index.html",
+      "count": 0
+    }
+  ],
+  "flags": [],
+  "github": null,
+  "topics": {
+    "total": 40,
+    "covered": [
+      "mac windows",
+      "any app",
+      "voice typing",
+      "wispr flow",
+      "dictado por voz",
+      "sin conexión",
+      "windows 10",
+      "preguntas frecuentes",
+      "tu voz",
+      "software for windows",
+      "voz a texto",
+      "works in any",
+      "dictation software",
+      "free dictation",
+      "funciona sin",
+      "open source",
+      "si quieres",
+      "windows 11",
+      "funciona en mac",
+      "mac and windows"
+    ]
+  },
+  "notes": []
+}

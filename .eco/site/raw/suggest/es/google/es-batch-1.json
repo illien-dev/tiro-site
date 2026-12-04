@@ -1,0 +1,569 @@
+{
+  "corroboration": {
+    "independent": 40,
+    "largest_group": 1
+  },
+  "count": 40,
+  "results": [
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 547,
+      "content": "[\"dictado por voz no funciona\",[\"dictado por voz no funciona\",\"dictado por voz no funciona iphone\",\"dictado por voz word no funciona\",\"dictado por voz whatsapp no funciona\",\"dictado por voz gboard no funciona\",\"porque el dictado por voz no funciona\",\"dictado por voz de google no funciona\",\"no funciona el dictado por voz en el teclado\",\"no funciona el dictado por voz windows 11\",\"no me funciona el dictado por voz en whatsapp xiaomi\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 137,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+no+funciona"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 251,
+      "content": "[\"cómo dictado por voz no funciona\",[\"dictado por voz no funciona\",\"dictado por voz no funciona iphone\",\"el dictado por voz no funciona en whatsapp\",\"gboard dictado por voz no funciona\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 63,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+dictado+por+voz+no+funciona"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 461,
+      "content": "[\"dictado por voz no funciona para\",[\"dictado por voz para pc\",\"dictado por voz para word\",\"dictado por voz para whatsapp\",\"dictado por voz para niños\",\"dictado por voz para escribir\",\"dictado por voz para windows\",\"dictado por voz para escribir en whatsapp\",\"dictado por voz para excel\",\"dictado por voz para laptop\",\"dictado por voz para copiar\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 116,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+no+funciona+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 420,
+      "content": "[\"escribir hablando\",[\"escribir hablando en word\",\"escribir hablando\",\"escribir hablando en whatsapp\",\"escribir hablando windows\",\"escribir hablando por whatsapp\",\"escribir hablando online\",\"escribir hablando en mac\",\"como escribir hablando en wasap whatsapp\",\"quiero escribir hablando\",\"escribir texto hablando\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 105,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+hablando"
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 505,
+      "content": "[\"cómo escribir hablando\",[\"cómo escribir hablando en whatsapp\",\"cómo escribir hablando\",\"como escribir hablando en word\",\"como escribir hablando en documentos de google\",\"cómo escribir hablando por whatsapp\",\"como escribir hablando en el ordenador\",\"como escribir hablando en windows\",\"como escribir hablando por el microfono\",\"como escribir hablando en samsung\",\"como escribir hablando en mac\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 127,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+escribir+hablando"
+    },
+    {
+      "attempts": [
+        "http: 200 (52ms) OK"
+      ],
+      "chars": 93,
+      "content": "[\"escribir hablando para\",[\"para escribir hablando\"],[],{\"google:suggestsubtypes\":[[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 24,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+hablando+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 452,
+      "content": "[\"escribir con la voz\",[\"escribir con la voz en word\",\"escribir con la voz en whatsapp\",\"escribir con la voz\",\"escribir con la voz en excel\",\"escribir con la voz online\",\"escribir con la voz en google docs\",\"escribir con la voz en windows\",\"escribir con la voz en pc\",\"escribir con la voz en mac\",\"como escribir con la voz en samsung\"],[],{\"google:suggestsubtypes\":[[512,948],[512,948],[512],[512,948],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 113,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+con+la+voz"
+    },
+    {
+      "attempts": [
+        "http: 200 (60ms) OK"
+      ],
+      "chars": 523,
+      "content": "[\"cómo escribir con la voz\",[\"cómo escribir con la voz en word\",\"cómo escribir con la voz en whatsapp\",\"cómo escribir con la voz\",\"como escribir con la voz en samsung\",\"como escribir con la voz en google docs\",\"como escribir con la voz en windows 10\",\"como escribir con la voz en windows 11\",\"como escribir con la voz en iphone\",\"como escribir con la voz en windows\",\"como escribir con la voz en android\"],[],{\"google:suggestsubtypes\":[[512,948],[512,948],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30,10],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 131,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+escribir+con+la+voz"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 510,
+      "content": "[\"escribir con la voz para\",[\"para escribir con la voz\",\"escribir por voz para pc\",\"programa para escribir con la voz\",\"aplicación para escribir con la voz\",\"teclado para escribir con la voz\",\"apk para escribir con la voz\",\"programa para escribir con la voz en word\",\"como hacer para escribir con la voz en word\",\"cómo hago para escribir con la voz\",\"aplicaciones para escribir textos con la voz\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 128,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=escribir+con+la+voz+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (48ms) OK"
+      ],
+      "chars": 320,
+      "content": "[\"voz a texto\",[\"voz a texto\",\"voz a texto online gratis\",\"voz a texto online\",\"voz a texto gratis\",\"voz a texto whatsapp\",\"voz a texto ia\",\"voz a texto word\",\"voz a texto capcut\",\"voz a texto google\",\"voz a texto samsung\"],[],{\"google:suggestsubtypes\":[[512,433],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 80,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 502,
+      "content": "[\"cómo voz a texto\",[\"como convertir voz a texto en whatsapp\",\"como pasar voz a texto en word\",\"como pasar voz a texto\",\"como poner voz a texto en capcut\",\"como activar voz a texto en whatsapp\",\"como poner voz a texto en tiktok\",\"como grabar voz a texto en word\",\"como transcribir voz a texto en whatsapp\",\"como agregar voz a texto en capcut\",\"como activar voz a texto en teclado samsung\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 126,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+voz+a+texto"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 438,
+      "content": "[\"voz a texto para\",[\"voz a texto para word\",\"voz a texto para pc\",\"voz a texto para videos\",\"voz a texto para sordos\",\"texto a voz para whatsapp\",\"voz a texto para windows\",\"descargar voz a texto para pc\",\"convertidor de voz a texto para pc gratis\",\"traductor de voz a texto para whatsapp\",\"dictado de voz a texto para pc\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30,10],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 110,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (47ms) OK"
+      ],
+      "chars": 347,
+      "content": "[\"dictar texto\",[\"dictar texto\",\"dictar texto a voz\",\"dictar texto para escribir\",\"dictar texto en whatsapp\",\"dictar texto online\",\"dictar texto en word\",\"dictar texto por voz\",\"dictar texto para copiar\",\"dictar texto lento\",\"dictar texto online gratis\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 87,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictar+texto"
+    },
+    {
+      "attempts": [
+        "http: 200 (63ms) OK"
+      ],
+      "chars": 456,
+      "content": "[\"cómo dictar texto\",[\"cómo dictar texto en whatsapp\",\"cómo dictar texto en word\",\"como dictar texto en google docs\",\"como dictar texto en mac\",\"como dictar texto en whatsapp samsung\",\"como dictar texto en excel\",\"como dictar texto en whatsapp iphone\",\"como dictar texto en windows\",\"como dictar texto en iphone\",\"como dictar textos al ordenador\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 114,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+dictar+texto"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 445,
+      "content": "[\"dictar texto para\",[\"dictar texto para escribir\",\"dictar texto para copiar\",\"dictar texto para word\",\"dictar para texto\",\"texto para dictar a niños\",\"texto para dictar quinto grado\",\"texto para dictar a niños de tercer grado\",\"texto para dictar sexto grado\",\"texto para dictar a niños de segundo grado\",\"texto para dictar secundaria\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 112,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictar+texto+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 496,
+      "content": "[\"transcribir voz a texto\",[\"transcribir voz a texto\",\"transcribir voz a texto online gratis\",\"transcribir voz a texto en whatsapp\",\"transcribir voz a texto gratis\",\"transcribir voz a texto en word\",\"transcribir voz a texto en tiempo real\",\"transcribir voz a texto online\",\"transcribir voz a texto google docs\",\"transcribir voz a texto ia\",\"transcribir voz a texto online gratis google\"],[],{\"google:suggestsubtypes\":[[512],[512],[512,948],[512],[512,948],[512],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 124,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=transcribir+voz+a+texto"
+    },
+    {
+      "attempts": [
+        "http: 200 (52ms) OK"
+      ],
+      "chars": 561,
+      "content": "[\"cómo transcribir voz a texto\",[\"como transcribir voz a texto en word\",\"como transcribir voz a texto en whatsapp\",\"como transcribir voz a texto\",\"como transcribir voz a texto en google docs\",\"como transcribir voz a texto gratis\",\"como transcribir voz a texto en iphone\",\"como transcribir mensaje de voz a texto en whatsapp\",\"como transcribir notas de voz a texto\",\"como transcribir mensajes de voz a texto\",\"como transcribir audio de voz a texto\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 141,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+transcribir+voz+a+texto"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 558,
+      "content": "[\"transcribir voz a texto para\",[\"aplicación para transcribir voz a texto\",\"app para transcribir voz a texto\",\"ia para transcribir voz a texto\",\"app para transcribir voz a texto gratis\",\"programa para transcribir voz a texto\",\"ia para transcribir voz a texto gratis\",\"aplicación para transcribir voz a texto gratis\",\"programa para transcribir voz a texto gratis\",\"pagina para transcribir voz a texto\",\"herramientas para transcribir voz a texto\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 140,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=transcribir+voz+a+texto+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 503,
+      "content": "[\"programa para dictar\",[\"programa para dictar por voz\",\"programa para dictar texto en word gratis\",\"programa para dictarle a la computadora\",\"programa para dictar por voz gratis\",\"programa para dictar en word\",\"programa para dictar al ordenador y que escriba\",\"programa para dictar\",\"programa para dictar y que se escriba en word\",\"programa para dictar y que escriba\",\"programa para dictar texto\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512,948],[512],[512],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 126,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+dictar"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 32,
+      "content": "[\"programa para dictar para\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 8,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+dictar+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 30,
+      "content": "[\"programa para dictar vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 8,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+para+dictar+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 478,
+      "content": "[\"programa de dictado\",[\"programa de dictado por voz para word\",\"programa de dictado por voz para pc gratis\",\"programa de dictado\",\"programa de dictado por voz\",\"programa de dictado para word\",\"programa de dictado por voz para word gratis\",\"programa de dictado dragon\",\"programa de dictado por voz gratis\",\"programa de dictado voz a texto\",\"programa de dictado gratis\"],[],{\"google:suggestsubtypes\":[[512,948],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 120,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+de+dictado"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 435,
+      "content": "[\"programa de dictado para\",[\"programa de dictado para word\",\"descargar programa de dictado para word gratis\",\"programa de dictado por voz para word\",\"programa de dictado por voz para pc gratis\",\"programa de dictado por voz para word gratis\",\"programa para dictado por voz\",\"programa para dictado\",\"programa para dictado de texto gratis\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 109,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+de+dictado+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 29,
+      "content": "[\"programa de dictado vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 8,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=programa+de+dictado+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 398,
+      "content": "[\"app para dictar\",[\"app para dictar texto\",\"app para dictar\",\"app para dictar y que escriba\",\"app para dictar por voz\",\"app para dictar texto word\",\"app para dictar y transcribir\",\"app para dictar texto gratis\",\"app para dictar clases virtuales\",\"app para dictar notas\",\"app para dictar bingo\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 100,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=app+para+dictar"
+    },
+    {
+      "attempts": [
+        "http: 200 (52ms) OK"
+      ],
+      "chars": 27,
+      "content": "[\"app para dictar para\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 7,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=app+para+dictar+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 25,
+      "content": "[\"app para dictar vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 7,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=app+para+dictar+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 145,
+      "content": "[\"alternativa a wispr flow\",[\"alternativa wispr flow\",\"alternativa gratuita a wispr flow\"],[],{\"google:suggestsubtypes\":[[22,30,10],[22,30,10]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 37,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=alternativa+a+wispr+flow"
+    },
+    {
+      "attempts": [
+        "http: 200 (50ms) OK"
+      ],
+      "chars": 36,
+      "content": "[\"alternativa a wispr flow para\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 9,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=alternativa+a+wispr+flow+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 34,
+      "content": "[\"alternativa a wispr flow vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 9,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=alternativa+a+wispr+flow+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (46ms) OK"
+      ],
+      "chars": 319,
+      "content": "[\"wispr flow\",[\"wispr flow\",\"wispr flow ai\",\"wispr flow para que sirve\",\"wispr flow en español\",\"wispr flow download\",\"wispr flow es gratis\",\"wispr flow precio\",\"wispr flow pro\",\"wispr flow es seguro\",\"wispr flow apk\"],[],{\"google:suggestsubtypes\":[[512,433,131],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 80,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=wispr+flow"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 390,
+      "content": "[\"wispr flow para\",[\"wispr flow para que sirve\",\"wispr flow para mac\",\"wispr flow para windows\",\"wispr flow para android\",\"wispr flow para pc\",\"wispr flow para que es\",\"wispr flow para linux\",\"wispr flow para estudiantes\",\"wispr flow para que serve\",\"wispr flow ai para que sirve\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 98,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=wispr+flow+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 387,
+      "content": "[\"wispr flow vs\",[\"wispr flow vs granola\",\"wispr flow vs\",\"wispr flow vs superwhisper\",\"wispr flow vs willow\",\"wispr flow vs apple dictation\",\"wispr flow vs typeless\",\"wispr flow vs aqua voice\",\"wispr flow vs otter ai\",\"superwhisper vs wispr flow reddit\",\"wispr flow vs plaud\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30,10],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 97,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=wispr+flow+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 483,
+      "content": "[\"dragon naturallyspeaking\",[\"dragon naturallyspeaking\",\"dragon naturallyspeaking download\",\"dragon naturallyspeaking premium 12\",\"dragon naturallyspeaking portable\",\"dragon naturallyspeaking 16\",\"dragon naturallyspeaking 15\",\"dragon naturallyspeaking 13\",\"dragon naturallyspeaking software\",\"dragon naturallyspeaking / dragon professional\",\"dragon naturallyspeaking legal\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 121,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking"
+    },
+    {
+      "attempts": [
+        "http: 200 (60ms) OK"
+      ],
+      "chars": 163,
+      "content": "[\"dragon naturallyspeaking para\",[\"dragon naturally speaking para que sirve\",\"dragon naturally speaking para mac\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 41,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 530,
+      "content": "[\"dragon naturallyspeaking vs\",[\"dragon naturally speaking vs microsoft speech recognition\",\"dragon naturally speaking vs whisper\",\"dragon naturally speaking vs professional\",\"dragon naturally speaking 15 vs 16\",\"dragon naturally speaking vs ai\",\"dragon naturally speaking vs\",\"dragon naturallyspeaking legal vs professional\",\"dragon naturally speaking vs dragon medical one\",\"dragon naturally speaking home vs professional\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 133,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dragon+naturallyspeaking+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 473,
+      "content": "[\"dictado por voz windows\",[\"dictado por voz windows 10 no funciona\",\"dictado por voz windows\",\"dictado por voz windows 11\",\"dictado por voz windows 10\",\"dictado por voz windows 7\",\"dictado por voz windows 11 no funciona\",\"dictado por voz word windows 10\",\"dictado por voz word windows 11\",\"activar dictado por voz windows 11\",\"activar dictado por voz windows 10\"],[],{\"google:suggestsubtypes\":[[512,948],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 119,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+windows"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 189,
+      "content": "[\"dictado por voz windows para\",[\"dictado por voz para windows\",\"dictado por voz para windows 11\",\"dictado por voz para windows 10\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 48,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+windows+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 33,
+      "content": "[\"dictado por voz windows vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 9,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+windows+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 421,
+      "content": "[\"dictado por voz mac\",[\"dictado por voz mac\",\"dictado por voz macbook\",\"dictado por voz macbook air\",\"dictado por voz mac word\",\"dictado por voz macbook pro\",\"activar dictado por voz mac\",\"desactivar dictado por voz mac\",\"dictado por voz excel mac\",\"dictado por voz pages mac\",\"activar dictado por voz macbook\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 106,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+mac"
+    }
+  ]
+}

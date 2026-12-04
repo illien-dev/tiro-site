@@ -1,0 +1,384 @@
+{
+  "corroboration": {
+    "independent": 24,
+    "largest_group": 1
+  },
+  "count": 24,
+  "results": [
+    {
+      "attempts": [
+        "http: 200 (60ms) OK"
+      ],
+      "chars": 499,
+      "content": "[\"free dictation software\",[\"free dictation software\",\"free dictation software for windows\",\"free dictation software for mac\",\"free dictation software for microsoft word\",\"free dictation software for windows 11\",\"free dictation software for windows 10\",\"free dictation software reddit\",\"free dictation software for word\",\"free dictation software for pc\",\"free dictation software for android\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 125,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=free+dictation+software"
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 521,
+      "content": "[\"free dictation software for\",[\"free dictation software for windows\",\"free dictation software for mac\",\"free dictation software for microsoft word\",\"free dictation software for windows 11\",\"free dictation software for windows 10\",\"free dictation software for word\",\"free dictation software for pc\",\"free dictation software for android\",\"free dictation software for iphone\",\"free dictation software for writers\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 131,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=free+dictation+software+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 486,
+      "content": "[\"offline speech to text\",[\"offline speech to text\",\"offline speech to text android\",\"offline speech to text app for android\",\"offline speech to text app\",\"offline speech to text windows\",\"offline speech to text software for windows\",\"offline speech to text software\",\"offline speech to text python\",\"offline speech to text in python by medium\",\"offline speech to text models\"],[],{\"google:suggestsubtypes\":[[512],[512],[512,948],[512],[512],[512,948],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 122,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=offline+speech+to+text"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 36,
+      "content": "[\"how to offline speech to text\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 9,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+offline+speech+to+text"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 546,
+      "content": "[\"offline speech to text for\",[\"offline speech to text for windows\",\"offline speech to text for android\",\"offline speech to text in python\",\"offline speech to text in python by medium\",\"offline speech to text software for windows\",\"offline speech to text app for android\",\"offline voice to text converter for pc\",\"best offline speech to text app for android\",\"offline text to speech for pc\",\"google speech to text offline for pc\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30,10],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 137,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=offline+speech+to+text+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (49ms) OK"
+      ],
+      "chars": 427,
+      "content": "[\"speech to text app\",[\"speech to text app\",\"speech to text app free\",\"speech to text app for windows\",\"speech to text app android\",\"speech to text app for hearing impaired\",\"speech to text apple\",\"speech to text app for iphone\",\"speech to text app for ipad\",\"speech to text application\",\"speech to text app free for android\"],[],{\"google:suggestsubtypes\":[[512],[512],[512,948],[512],[512],[512],[512],[512,948],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 107,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=speech+to+text+app"
+    },
+    {
+      "attempts": [
+        "http: 200 (68ms) OK"
+      ],
+      "chars": 489,
+      "content": "[\"how to speech to text app\",[\"how to speech to text apple\",\"how to speech to text apple watch\",\"how to voice to text apple watch\",\"how to speak to text apple watch\",\"how to voice to text apple\",\"how to use speech to text app\",\"how to speech to text in apple notes\",\"how to make speech to text app\",\"how to enable speech to text apple watch\",\"how to use speech to text apple\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 123,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+speech+to+text+app"
+    },
+    {
+      "attempts": [
+        "http: 200 (47ms) OK"
+      ],
+      "chars": 487,
+      "content": "[\"speech to text app for\",[\"speech to text app for windows\",\"speech to text app for android\",\"speech to text app for hearing impaired\",\"speech to text app for laptop\",\"speech to text app for ipad\",\"speech to text app for android free\",\"speech to text app for kids\",\"speech to text app for iphone\",\"speech to text app for chromebook\",\"speech to text app for deaf people\"],[],{\"google:suggestsubtypes\":[[512,948],[512],[512],[512,948],[512,948],[512,948],[512,948],[512],[512,948],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 122,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=speech+to+text+app+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (51ms) OK"
+      ],
+      "chars": 463,
+      "content": "[\"windows voice typing\",[\"windows voice typing\",\"windows voice typing shortcut\",\"windows voice typing commands\",\"windows voice typing not working\",\"windows voice typing launcher won't go away\",\"windows voice typing launcher\",\"windows voice typing change language\",\"windows voice typing language\",\"windows voice typing (windows+h)\",\"windows voice typing alternative\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512,948],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 116,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=windows+voice+typing"
+    },
+    {
+      "attempts": [
+        "http: 200 (69ms) OK"
+      ],
+      "chars": 523,
+      "content": "[\"how to windows voice typing\",[\"how to use windows voice typing\",\"how to change windows voice typing language\",\"how to enable windows voice typing\",\"how to disable windows voice typing\",\"how to improve windows voice typing\",\"how to access windows voice typing\",\"how to open windows voice typing\",\"how to use microsoft voice typing\",\"how to disable microsoft voice typing\",\"how does windows voice typing work\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 131,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+windows+voice+typing"
+    },
+    {
+      "attempts": [
+        "http: 200 (66ms) OK"
+      ],
+      "chars": 469,
+      "content": "[\"windows voice typing for\",[\"windows voice to type\",\"windows 11 voice typing in hindi\",\"voice typing for windows 11\",\"voice typing for windows 10\",\"voice typing for windows 7\",\"windows shortcut for voice typing\",\"google voice typing for windows\",\"google voice typing for windows 11\",\"helakuru voice typing for windows\",\"tamil voice typing for windows 10\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 118,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=windows+voice+typing+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (46ms) OK"
+      ],
+      "chars": 348,
+      "content": "[\"mac dictation\",[\"mac dictation\",\"mac dictation shortcut\",\"mac dictation not working\",\"mac dictation app\",\"mac dictation keyboard shortcut\",\"mac dictation software\",\"mac dictation commands\",\"mac dictation tool\",\"mac dictation key\",\"mac dictation button\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 87,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=mac+dictation"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 432,
+      "content": "[\"how to mac dictation\",[\"how to dictation mac\",\"how to dictation macbook\",\"how to use mac dictation\",\"how to enable mac dictation\",\"how to improve mac dictation\",\"how to stop mac dictation\",\"how to change mac dictation language\",\"how to do mac dictation\",\"how to activate mac dictation\",\"how to disable mac dictation\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 108,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+mac+dictation"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 403,
+      "content": "[\"mac dictation for\",[\"macos dictation for claude code\",\"mac dictation in terminal\",\"mac dictation to text\",\"mac dictation in word\",\"mac dictation on device\",\"mac shortcut for dictation\",\"mac command for dictation\",\"mac app for dictation\",\"mac hotkey for dictation\",\"mac key for dictation\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 101,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=mac+dictation+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (60ms) OK"
+      ],
+      "chars": 358,
+      "content": "[\"typing hurts\",[\"typing hurts my fingers\",\"typing hurts wrists\",\"typing hurts my wrist\",\"typing hurts my forearm\",\"typing hurts my shoulder\",\"typing hurts\",\"typing hurts my hands\",\"typing hurts forearm\",\"typing hurts fingers\",\"typing hurts my elbow\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 90,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=typing+hurts"
+    },
+    {
+      "attempts": [
+        "http: 200 (81ms) OK"
+      ],
+      "chars": 265,
+      "content": "[\"how to typing hurts\",[\"how to write hurts\",\"how to type hurt sounds\",\"how to make typing more comfortable\",\"how to get better at typing\",\"why am i getting worse at typing\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[512,650,390],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 67,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+typing+hurts"
+    },
+    {
+      "attempts": [
+        "http: 200 (75ms) OK"
+      ],
+      "chars": 182,
+      "content": "[\"typing hurts for\",[\"typing hurts forearm\",\"typing hurts my forearm\",\"typing forearm pain\",\"pain from typing\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 46,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=typing+hurts+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (69ms) OK"
+      ],
+      "chars": 167,
+      "content": "[\"dictation software alternative\",[\"dragon dictation software alternative\",\"what's the best dictation software\"],[],{\"google:suggestsubtypes\":[[22,30],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 42,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+alternative"
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 466,
+      "content": "[\"dictation software a\",[\"dictation software app\",\"dictation software ai\",\"dictation software android\",\"dictation software apple\",\"dictation software adhd\",\"transcription software audio to text\",\"transcription software audio to text free\",\"transcription software ai\",\"transcription software and tools\",\"speech recognition software assistive technology\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 117,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+a",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 483,
+      "content": "[\"dictation software b\",[\"dictation software best\",\"transcription software best\",\"speech recognition software benefits\",\"dictation software for book writing\",\"dictation software for blind\",\"voice recognition biometric software\",\"best dictation software free\",\"best dictation software for mac\",\"best dictation software for writers\",\"best dictation software for windows\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30,10],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 121,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+b",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 499,
+      "content": "[\"dictation software c\",[\"dictation software cost\",\"dictation software chromebook\",\"transcription software cost\",\"voice recognition software companies\",\"voice recognition software can be used for which functions\",\"voice recognition software cost\",\"transcription software canada\",\"transcription software comparison\",\"transcription software confidential\",\"dragon dictation software cost\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 125,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+c",
+      "visit_budget": {
+        "left": 0,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 455,
+      "content": "[\"dictation software d\",[\"dictation software dragon\",\"dictation software download\",\"dictation software dsa\",\"dictation software doctors\",\"dictation software disclaimer\",\"dictation software definition\",\"voice recognition software dragon\",\"transcription software download\",\"transcription software dragon\",\"speech recognition software definition\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 114,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+d",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      },
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 8s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 8
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 471,
+      "content": "[\"dictation software e\",[\"dictation software epic\",\"speech recognition software examples\",\"transcription software examples\",\"voice recognition software examples\",\"transcription software express scribe\",\"dictation software for excel\",\"dictation software for exams\",\"dictation software for ecw\",\"dictation software for emails\",\"transcription editing software\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 118,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+e",
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 7s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 7
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (46ms) OK"
+      ],
+      "chars": 438,
+      "content": "[\"dictation software f\",[\"dictation software for windows\",\"dictation software for mac\",\"dictation software free\",\"dictation software for writers\",\"dictation software for word\",\"dictation software for lawyers\",\"dictation software for windows 11\",\"dictation software for pc\",\"dictation software for writing a book\",\"dictation software for iphone\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 110,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+software+f",
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 7s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 7
+      }
+    }
+  ]
+}

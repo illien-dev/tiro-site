@@ -1,0 +1,153 @@
+{
+  "at": "2026-12-04T00:40:04",
+  "stage": "final",
+  "url": "http://localhost:4321",
+  "local": true,
+  "surfaces": {
+    "dist/index.html": "f261918f42c48013",
+    "dist/es/index.html": "33d4bbfc9faa4f06"
+  },
+  "summary": {
+    "performance": 1,
+    "accessibility": 0.97,
+    "best-practices": 0.81,
+    "seo": 1
+  },
+  "routes": [
+    {
+      "path": "/",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.97,
+        "best-practices": 0.81,
+        "seo": 1
+      },
+      "metrics": {
+        "largest-contentful-paint": 1533.4360000000001,
+        "cumulative-layout-shift": 0,
+        "first-contentful-paint": 1533.4360000000001,
+        "total-blocking-time": 0,
+        "max-potential-fid": 28,
+        "interactive": 1533.4360000000001
+      },
+      "open": [
+        {
+          "id": "first-contentful-paint",
+          "category": "performance",
+          "score": 0.95,
+          "title": "First Contentful Paint",
+          "display": "1.5 s"
+        },
+        {
+          "id": "color-contrast",
+          "category": "accessibility",
+          "score": 0,
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "display": ""
+        },
+        {
+          "id": "is-on-https",
+          "category": "best-practices",
+          "score": 0,
+          "title": "Does not use HTTPS",
+          "display": "2 insecure requests found"
+        }
+      ],
+      "hints": [
+        {
+          "id": "document-latency-insight",
+          "category": "performance",
+          "score": 0.5,
+          "title": "Document request latency",
+          "display": "Est savings of 35 KiB"
+        },
+        {
+          "id": "forced-reflow-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Forced reflow",
+          "display": ""
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Network dependency tree",
+          "display": ""
+        },
+        {
+          "id": "render-blocking-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Render-blocking requests",
+          "display": "Est savings of 150 ms"
+        }
+      ]
+    },
+    {
+      "path": "/es/",
+      "categories": {
+        "performance": 1,
+        "accessibility": 0.97,
+        "best-practices": 0.81,
+        "seo": 1
+      },
+      "metrics": {
+        "largest-contentful-paint": 1533.4814625035474,
+        "cumulative-layout-shift": 0,
+        "first-contentful-paint": 1533.4814625035474,
+        "total-blocking-time": 0,
+        "max-potential-fid": 43,
+        "interactive": 1533.4814625035474
+      },
+      "open": [
+        {
+          "id": "first-contentful-paint",
+          "category": "performance",
+          "score": 0.95,
+          "title": "First Contentful Paint",
+          "display": "1.5 s"
+        },
+        {
+          "id": "color-contrast",
+          "category": "accessibility",
+          "score": 0,
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "display": ""
+        },
+        {
+          "id": "is-on-https",
+          "category": "best-practices",
+          "score": 0,
+          "title": "Does not use HTTPS",
+          "display": "2 insecure requests found"
+        }
+      ],
+      "hints": [
+        {
+          "id": "document-latency-insight",
+          "category": "performance",
+          "score": 0.5,
+          "title": "Document request latency",
+          "display": "Est savings of 36 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Network dependency tree",
+          "display": ""
+        },
+        {
+          "id": "render-blocking-insight",
+          "category": "performance",
+          "score": 0,
+          "title": "Render-blocking requests",
+          "display": "Est savings of 120 ms"
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "notes": []
+}

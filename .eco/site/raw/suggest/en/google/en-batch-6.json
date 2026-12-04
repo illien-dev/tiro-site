@@ -1,0 +1,476 @@
+{
+  "corroboration": {
+    "independent": 26,
+    "largest_group": 1
+  },
+  "count": 26,
+  "results": [
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 356,
+      "content": "[\"voice dictation a\",[\"voice dictation app\",\"voice dictation android\",\"voice dictation ai\",\"voice and dictation\",\"voice to text ai\",\"voice to text app\",\"voice to text android\",\"voice to text arabic\",\"voice to text ai free\",\"voice transcription app\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 89,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+a"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 433,
+      "content": "[\"voice dictation b\",[\"voice to text bangla\",\"voice to text bengali\",\"voice to text bangla online free\",\"voice to text bahasa indonesia\",\"voice to text bangla typing guru\",\"voice to text bulgarian\",\"voice to text bangla extension\",\"voice to text bangla free\",\"voice to text button gone samsung\",\"voice to text best app\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 109,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+b"
+    },
+    {
+      "attempts": [
+        "http: 200 (59ms) OK"
+      ],
+      "chars": 429,
+      "content": "[\"voice dictation c\",[\"voice dictation claude code\",\"voice dictation claude\",\"voice dictation chatgpt\",\"voice dictation copilot\",\"voice dictation codex\",\"voice to text converter\",\"voice to text converter online free\",\"voice to text converter online\",\"voice to text converter free\",\"voice to text converter online free ai\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 108,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+c"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 409,
+      "content": "[\"voice dictation d\",[\"voice dictation device\",\"voice dictation dragon\",\"voice recognition device\",\"voice to text device\",\"voice to text disappeared on iphone\",\"voice to text download\",\"voice to text docs\",\"voice to text discord\",\"voice to text disappeared on samsung\",\"voice transcription device\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 103,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+d"
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 411,
+      "content": "[\"voice dictation e\",[\"voice dictation extension\",\"voice dictation excel\",\"voice dictation email\",\"voice dictation epic\",\"voice to text extension\",\"voice to text english\",\"voice to text elevenlabs\",\"voice recognition elevator scotland\",\"voice to text extension chrome\",\"voice recognition elevator\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 103,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+e"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 413,
+      "content": "[\"voice dictation f\",[\"voice dictation for windows\",\"voice dictation free\",\"voice dictation for mac\",\"voice dictation for linux\",\"voice dictation for google docs\",\"voice dictation for word\",\"voice dictation for gmail\",\"voice dictation for claude code\",\"voice dictation for windows 11\",\"voice dictation for claude\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 104,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+f"
+    },
+    {
+      "attempts": [
+        "http: 200 (60ms) OK"
+      ],
+      "chars": 392,
+      "content": "[\"voice dictation g\",[\"voice dictation google docs\",\"voice dictation github\",\"voice dictation google\",\"voice dictation gmail\",\"voice to text google docs\",\"voice to text google\",\"voice to text generator\",\"voice to text google messages\",\"voice recognition google\",\"voice to text gujarati\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 98,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+g",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 412,
+      "content": "[\"voice dictation h\",[\"voice to text hindi\",\"voice to text hebrew\",\"voice to text hindi typing\",\"voice to text hinglish\",\"voice to text hugging face\",\"voice to text hindi online free\",\"voice recognition homepod\",\"voice to text hindi converter\",\"voice to text hp laptop\",\"voice to text hindi online\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 103,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+h",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (59ms) OK"
+      ],
+      "chars": 423,
+      "content": "[\"voice dictation i\",[\"voice dictation iphone\",\"voice dictation in word\",\"voice dictation in google docs\",\"voice dictation in windows\",\"voice dictation in excel\",\"voice dictation io speech\",\"voice dictation in chrome\",\"voice dictation in claude code\",\"voice dictation is not working on iphone\",\"voice dictation in windows 11\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[512,948],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 106,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+i",
+      "visit_budget": {
+        "left": 0,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 388,
+      "content": "[\"voice dictation j\",[\"voice dictation jobs\",\"voice to text journal app\",\"voice to text journal app free\",\"voice to text japanese\",\"voice transcription jobs\",\"voice to text journal\",\"voice to text jobs\",\"voice to text js\",\"voice to text jobs online\",\"voice recognition jobs\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 97,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+j",
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 17s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 17
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 431,
+      "content": "[\"voice dictation k\",[\"voice dictation keyboard shortcut\",\"voice dictation keyboard\",\"voice dictation keyboard shortcut mac\",\"voice to text khmer\",\"voice to text keyboard\",\"voice to text kannada\",\"voice to text keyboard for pc\",\"voice to text keyboard android\",\"voice to text kurdish\",\"voice to text keyboard samsung\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 108,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+k",
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 17s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 17
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 399,
+      "content": "[\"voice dictation l\",[\"voice dictation linux\",\"voice dictation laptop\",\"voice to text live\",\"voice recognition lift scotland\",\"voice to text linux\",\"voice to text laptop\",\"voice to text llm\",\"voice to text language translator\",\"voice to text live translation\",\"voice to text local model\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 100,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+l",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      },
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 17s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 17
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 400,
+      "content": "[\"voice dictation m\",[\"voice dictation mac\",\"voice dictation meaning\",\"voice dictation macbook\",\"voice dictation mask\",\"voice dictation microsoft word\",\"voice dictation macbook pro\",\"voice dictation macos\",\"voice dictation mac shortcut\",\"voice dictation microsoft\",\"voice dictation mac not working\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 100,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+m",
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 17s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 17
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (62ms) OK"
+      ],
+      "chars": 477,
+      "content": "[\"voice dictation n\",[\"voice dictation not working on iphone\",\"voice dictation not working on ipad\",\"voice dictation not working\",\"voice dictation notepad\",\"voice dictation not working on iphone 16\",\"voice dictation notes iphone\",\"voice dictation not working on mac\",\"voice dictation not working on apple watch\",\"voice dictation notes app\",\"voice dictation notes\"],[],{\"google:suggestsubtypes\":[[512,948],[512,948],[512],[512],[512,948],[512],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 120,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+n"
+    },
+    {
+      "attempts": [
+        "http: 200 (46ms) OK"
+      ],
+      "chars": 425,
+      "content": "[\"voice dictation o\",[\"voice dictation on mac\",\"voice dictation on windows\",\"voice dictation on iphone not working\",\"voice dictation on mac not working\",\"voice dictation online\",\"voice dictation on mac shortcut\",\"voice dictation on iphone\",\"voice dictation on windows 11\",\"voice dictation on word\",\"voice dictation outlook\"],[],{\"google:suggestsubtypes\":[[512],[512],[512,948],[512,948],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 107,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+o",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 371,
+      "content": "[\"voice dictation p\",[\"voice dictation programs\",\"voice dictation pages\",\"voice dictation pc\",\"voice dictation pixel\",\"voice dictation ps5\",\"voice to text persian\",\"voice to text pc\",\"voice to text programs\",\"voice recognition python\",\"voice to text python\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 93,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+p"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 404,
+      "content": "[\"voice dictation q\",[\"voice to text quillbot\",\"voice recognition quiz\",\"voice recognition quiz with answers\",\"voice to text quick key\",\"voice to text question mark\",\"voice to text quick\",\"voice recognition quran\",\"voice to text quotation marks\",\"voice to text qwen\",\"voice to text quest 3\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 101,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+q",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 399,
+      "content": "[\"voice dictation r\",[\"voice dictation reddit\",\"voice dictation recorder\",\"voice to text recorder\",\"voice to text russian\",\"voice to text recorder device\",\"voice to text reddit\",\"voice to text real time\",\"voice to text reader\",\"voice to text react native\",\"voice to text recording app\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 100,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+r",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 431,
+      "content": "[\"voice dictation s\",[\"voice dictation software\",\"voice dictation software for windows 11\",\"voice dictation shortcut windows\",\"voice dictation software free\",\"voice to text samsung\",\"voice recognition software\",\"voice to text software\",\"voice to text sinhala\",\"voice to text samsung keyboard\",\"voice recognition system\"],[],{\"google:suggestsubtypes\":[[512],[512,948],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 108,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+s",
+      "visit_budget": {
+        "left": 0,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 392,
+      "content": "[\"voice dictation t\",[\"voice dictation to text\",\"voice dictation tools\",\"voice dictation teams\",\"voice dictation typing\",\"voice dictation to word document\",\"voice dictation to word\",\"voice dictation to google docs\",\"voice to dictation\",\"voice to dictation app\",\"voice to dictation iphone\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 98,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+t",
+      "visit_budget": {
+        "left": 0,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      },
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 1s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 1
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 383,
+      "content": "[\"voice dictation u\",[\"voice dictation ubuntu\",\"voice dictation ui\",\"voice to text urdu\",\"voice to text ubuntu\",\"voice to text urdu online\",\"voice recognition unity\",\"voice to text upload file\",\"voice to text ukrainian\",\"voice to text upload\",\"voice to text unlimited free\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 96,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+u"
+    },
+    {
+      "attempts": [
+        "http: 200 (71ms) OK"
+      ],
+      "chars": 315,
+      "content": "[\"voice dictation v\",[\"voice dictation voice to text\",\"voice to text video\",\"voice recognition v3 module\",\"voice to text video converter\",\"voice recognition vosk\",\"voice recognition v3 elechouse\",\"voice dictation meaning\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 79,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+v",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 408,
+      "content": "[\"voice dictation w\",[\"voice dictation windows 11\",\"voice dictation windows\",\"voice dictation word\",\"voice dictation whatsapp\",\"voice dictation website\",\"voice dictation windows shortcut\",\"voice dictation whisper\",\"voice dictation with google docs\",\"voice dictation with claude\",\"voice dictation with ai\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 102,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+w",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (76ms) OK"
+      ],
+      "chars": 211,
+      "content": "[\"voice dictation x\",[\"voice to text xiaomi\",\"voice to text xbox\",\"voice to text dictation software\",\"how to turn on voice dictation\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 53,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+x"
+    },
+    {
+      "attempts": [
+        "http: 200 (69ms) OK"
+      ],
+      "chars": 385,
+      "content": "[\"voice dictation y\",[\"voice to text youtube\",\"voice to text youtube video\",\"voice recognition youtube\",\"voice to text yiddish\",\"voice to text youtube link\",\"voice to text youtube free\",\"voice to text yoruba\",\"how to turn on voice dictation\",\"voice dictation meaning\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 97,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+y",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (69ms) OK"
+      ],
+      "chars": 376,
+      "content": "[\"voice dictation z\",[\"voice to text zoom\",\"voice to text zoom meeting\",\"voice to text zamzar\",\"voice recognition zoom\",\"voice to text zwift\",\"voice to text z flip 6\",\"voice to text zalo\",\"how to turn on voice dictation\",\"voice to text dictation software\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30,10],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 94,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+dictation+z",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    }
+  ]
+}

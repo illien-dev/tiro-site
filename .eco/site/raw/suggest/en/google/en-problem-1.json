@@ -1,0 +1,177 @@
+{
+  "corroboration": {
+    "independent": 12,
+    "largest_group": 1
+  },
+  "count": 12,
+  "results": [
+    {
+      "attempts": [
+        "http: 200 (128ms) OK"
+      ],
+      "chars": 518,
+      "content": "[\"voice typing not working\",[\"voice typing not working\",\"voice typing not working in google docs\",\"voice typing not working windows 11\",\"voice typing not working on android\",\"voice typing not working in whatsapp\",\"voice typing not working iphone\",\"voice typing not working in gboard\",\"voice typing not working google pixel\",\"voice typing not working in word\",\"voice typing not working windows 10\"],[],{\"google:suggestsubtypes\":[[512],[512,948],[512,948],[512,948],[512,948],[512],[512,948],[512,948],[512,948],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 130,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+not+working"
+    },
+    {
+      "attempts": [
+        "http: 200 (99ms) OK"
+      ],
+      "chars": 534,
+      "content": "[\"how to voice typing not working\",[\"how to fix voice typing not working\",\"how to fix voice text not working\",\"how to fix voice to text not working on iphone\",\"voice typing not working\",\"voice typing not working android\",\"voice typing not working iphone\",\"voice typing not working windows 11\",\"voice typing not working in google docs\",\"voice typing not working in whatsapp\",\"voice typing not working on whatsapp android\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 134,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+voice+typing+not+working"
+    },
+    {
+      "attempts": [
+        "http: 200 (71ms) OK"
+      ],
+      "chars": 544,
+      "content": "[\"voice typing not working for\",[\"voice typing not working in google docs\",\"voice typing not working in whatsapp\",\"voice typing not working on whatsapp android\",\"voice typing not working in gboard\",\"voice typing not working on android\",\"voice typing not working on iphone\",\"voice typing not working in windows 11\",\"voice typing not working on samsung\",\"voice typing not working on pixel\",\"voice typing not working on google pixel\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 136,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=voice+typing+not+working+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 380,
+      "content": "[\"type with voice\",[\"type with voice\",\"type with voice in word\",\"type with voice windows\",\"type with voice mac\",\"type with voice google docs\",\"type with voice online\",\"type with voice iphone\",\"type with voice windows 11\",\"type with voice android\",\"type with voice samsung\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 95,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=type+with+voice"
+    },
+    {
+      "attempts": [
+        "http: 200 (48ms) OK"
+      ],
+      "chars": 513,
+      "content": "[\"how to type with voice\",[\"how to type with voice in word\",\"how to type with voice in laptop\",\"how to type with voice in whatsapp\",\"how to type with voice on mac\",\"how to type with voice on google docs\",\"how to type with voice on samsung\",\"how to type with voice on iphone\",\"how to type with voice\",\"how to type with voice on chromebook\",\"how to type with voice on samsung keyboard\"],[],{\"google:suggestsubtypes\":[[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512],[512,948],[512,948]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 129,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+type+with+voice"
+    },
+    {
+      "attempts": [
+        "http: 200 (73ms) OK"
+      ],
+      "chars": 400,
+      "content": "[\"type with voice for\",[\"type with voice in word\",\"type with voice on mac\",\"type with voice in google docs\",\"type with voice in windows\",\"type with voice on iphone\",\"type for voice\",\"type of voice for singing\",\"type for voice changer\",\"type of voice for female\",\"type of voice for male\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 100,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=type+with+voice+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (49ms) OK"
+      ],
+      "chars": 351,
+      "content": "[\"talk to type\",[\"talk to type\",\"talk to type in microsoft word\",\"talk to type on windows\",\"talk to type on mac\",\"talk to type on word\",\"talk to type on computer\",\"talk to type app\",\"talk to type google docs\",\"talk to type macbook\",\"talk to type iphone\"],[],{\"google:suggestsubtypes\":[[512],[512,948],[512],[512],[512],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 88,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=talk+to+type"
+    },
+    {
+      "attempts": [
+        "http: 200 (48ms) OK"
+      ],
+      "chars": 491,
+      "content": "[\"how to talk to type\",[\"how to talk to type on mac\",\"how to talk to type in word\",\"how to talk to type on google docs\",\"how to talk to type on windows\",\"how to talk to type on computer\",\"how to talk to type on chromebook\",\"how to talk to type on macbook\",\"how to talk to type on samsung\",\"how to talk to type on macbook pro\",\"how to talk to type on iphone\"],[],{\"google:suggestsubtypes\":[[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512,948],[512,948]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 123,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+talk+to+type"
+    },
+    {
+      "attempts": [
+        "http: 200 (61ms) OK"
+      ],
+      "chars": 402,
+      "content": "[\"talk to type for\",[\"talk to type for computer\",\"talk to type for windows\",\"talk to type for word\",\"talk to type for mac\",\"talk to text for computer\",\"talk to text for hearing impaired\",\"talk to text for laptop\",\"speak to type for computer\",\"talk to text for android\",\"talk to text for pc\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 101,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=talk+to+type+for"
+    },
+    {
+      "attempts": [
+        "http: 200 (47ms) OK"
+      ],
+      "chars": 492,
+      "content": "[\"dictation not working\",[\"dictation not working on iphone\",\"dictation not working on mac\",\"dictation not working on apple watch\",\"dictation not working\",\"dictation not working in word\",\"dictation not working on macbook air\",\"dictation not working on ipad\",\"dictation not working on microsoft word\",\"dictation not working on iphone 17\",\"dictation not working on iphone messages\"],[],{\"google:suggestsubtypes\":[[512],[512],[512,948],[512],[512],[512,948],[512],[512,948],[512,948],[512,948]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 123,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+not+working"
+    },
+    {
+      "attempts": [
+        "http: 200 (73ms) OK"
+      ],
+      "chars": 220,
+      "content": "[\"how to dictation not working\",[\"how to fix dictation not working on iphone\",\"why is my dictation not working\",\"why is my word dictation not working\"],[],{\"google:suggestsubtypes\":[[22,30],[512,650,390],[512,650,390]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 55,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=how+to+dictation+not+working"
+    },
+    {
+      "attempts": [
+        "http: 200 (59ms) OK"
+      ],
+      "chars": 493,
+      "content": "[\"dictation not working for\",[\"dictation not working on iphone\",\"dictation not working on mac\",\"dictation not working on ipad\",\"dictation not working on apple watch\",\"dictation not working in word\",\"dictation not working on macbook\",\"dictation not working on iphone 16\",\"dictation not working on mac word\",\"dictation not working on macbook air\",\"dictation not working on chatgpt\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 124,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&ie=utf-8&oe=utf-8&q=dictation+not+working+for"
+    }
+  ]
+}

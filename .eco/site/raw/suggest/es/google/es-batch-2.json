@@ -1,0 +1,699 @@
+{
+  "corroboration": {
+    "independent": 40,
+    "largest_group": 2
+  },
+  "count": 41,
+  "results": [
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 108,
+      "content": "[\"dictado por voz mac para\",[\"comando para dictado por voz en mac\"],[],{\"google:suggestsubtypes\":[[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 27,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+mac+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 29,
+      "content": "[\"dictado por voz mac vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 8,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+mac+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 445,
+      "content": "[\"voz a texto pc\",[\"voz a texto pc\",\"voz a texto capcut pc\",\"descargar voz a texto para pc\",\"convertidor de voz a texto para pc gratis\",\"dictado de voz a texto para pc\",\"descargar speechnotes voz a texto para pc\",\"traductor de voz a texto para pc\",\"como poner voz a texto en capcut pc\",\"texto a voz tiktok pc\",\"texto a voz gratis pc\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 112,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto+pc"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 439,
+      "content": "[\"voz a texto pc para\",[\"voz a texto para pc\",\"descargar voz a texto para pc\",\"convertidor de voz a texto para pc gratis\",\"dictado de voz a texto para pc\",\"descargar speechnotes voz a texto para pc\",\"traductor de voz a texto para pc\",\"texto a voz gratis para pc\",\"lector de texto a voz para pc gratis\",\"lector de texto a voz para pc\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 110,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto+pc+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 24,
+      "content": "[\"voz a texto pc vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 6,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=voz+a+texto+pc+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 373,
+      "content": "[\"dictado windows\",[\"dictado windows\",\"dictado windows 11\",\"dictado windows 10\",\"windows dictado por voz\",\"activar dictado windows 11\",\"activar dictado windows\",\"modo dictado windows\",\"dictado voz windows 11\",\"activar dictado windows 10\",\"dictado para windows\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30,10],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 94,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+windows"
+    },
+    {
+      "attempts": [
+        "http: 200 (51ms) OK"
+      ],
+      "chars": 212,
+      "content": "[\"dictado windows para\",[\"dictado para windows\",\"dictado por voz para windows\",\"dictado por voz para windows 11\",\"dictado por voz para windows 10\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 53,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+windows+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 25,
+      "content": "[\"dictado windows vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 7,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+windows+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (47ms) OK"
+      ],
+      "chars": 406,
+      "content": "[\"dictado por voz\",[\"dictado por voz\",\"dictado por voz word\",\"dictado por voz word windows 10\",\"dictado por voz en google docs\",\"dictado por voz online\",\"dictado por voz en whatsapp\",\"dictado por voz word windows 11\",\"dictado por voz de google\",\"dictado por voz en excel\",\"dictado por voz en windows\"],[],{\"google:suggestsubtypes\":[[512],[512],[512,948],[512,948],[512],[512],[512,948],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 102,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 533,
+      "content": "[\"cómo dictado por voz\",[\"como dictado por voz en word\",\"como activar dictado por voz en whatsapp\",\"como activar dictado por voz en word\",\"como habilitar dictado por voz\",\"como desactivar dictado por voz de google\",\"como quitar dictado por voz de google\",\"como hacer dictado por voz en whatsapp\",\"como activar dictado por voz en android\",\"como activar dictado por voz en mac\",\"como desactivar dictado por voz en iphone\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 134,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=c%C3%B3mo+dictado+por+voz"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 443,
+      "content": "[\"dictado por voz para\",[\"dictado por voz para pc\",\"dictado por voz para whatsapp\",\"dictado por voz para word\",\"dictado por voz para niños\",\"dictado por voz para escribir\",\"dictado por voz para windows\",\"dictado por voz para escribir en whatsapp\",\"dictado por voz para excel\",\"dictado por voz para laptop\",\"dictado por voz para copiar\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 111,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+para"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 171,
+      "content": "[\"mejor dictado por voz\",[\"mejor dictado por voz\",\"mejor app dictado por voz\",\"mejor programa de dictado por voz\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 43,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=mejor+dictado+por+voz"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 29,
+      "content": "[\"gratis dictado por voz\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 8,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=gratis+dictado+por+voz"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 25,
+      "content": "[\"dictado por voz vs\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 7,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+vs"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 34,
+      "content": "[\"dictado por voz alternativa\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 9,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+alternativa"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 404,
+      "content": "[\"dictado por voz a\",[\"dictado por voz android\",\"dictado por voz a texto\",\"dictado por voz a word\",\"dictado por voz a texto online\",\"dictado por voz app\",\"dictado por voz a texto gratis\",\"dictado por voz activar\",\"dictado por voz apple\",\"dictado por voz android whatsapp\",\"dictado por voz activar whatsapp\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512],[512],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 101,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+a"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 256,
+      "content": "[\"dictado por voz b\",[\"dictado por voz brave\",\"dictado por voz en bloc de notas\",\"buscar dictado por voz\",\"borrar dictado por voz\",\"como activar dictado por voz en whatsapp business\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 64,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+b"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 404,
+      "content": "[\"dictado por voz c\",[\"dictado por voz canva\",\"dictado por voz comando\",\"dictado por voz como activar\",\"dictado por voz con ia\",\"dictado por voz chatgpt\",\"dictado por voz chrome\",\"dictado por voz computadora\",\"dictado por voz celular\",\"dictado por voz extension chrome\",\"dictado por voz sin conexión\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 101,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+c",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (46ms) OK"
+      ],
+      "chars": 442,
+      "content": "[\"dictado por voz d\",[\"dictado por voz de google\",\"dictado por voz de google desactivar\",\"dictado por voz de google docs\",\"dictado por voz de google no funciona\",\"dictado por voz de google en whatsapp\",\"dictado por voz de google activar\",\"dictado por voz de windows\",\"dictado por voz drive\",\"dictado por voz docs\",\"dictado por voz de texto\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512,948],[512,948],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 111,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+d",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (51ms) OK"
+      ],
+      "chars": 422,
+      "content": "[\"dictado por voz e\",[\"dictado por voz en google docs\",\"dictado por voz en word\",\"dictado por voz en whatsapp\",\"dictado por voz en excel\",\"dictado por voz en windows\",\"dictado por voz en word 2016\",\"dictado por voz en laptop\",\"dictado por voz en teclado samsung\",\"dictado por voz en mac\",\"dictado por voz en samsung\"],[],{\"google:suggestsubtypes\":[[512,948],[512],[512],[512],[512],[512,948],[512],[512,948],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 106,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+e",
+      "visit_budget": {
+        "left": 0,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 502,
+      "content": "[\"dictado por voz f\",[\"dictado por voz firefox\",\"dictado por voz no funciona\",\"dictado por voz no funciona iphone\",\"dictado por voz online free\",\"dictado por voz no funciona en el teclado google\",\"dictado por voz no funciona android\",\"dictado por voz word no funciona\",\"dictado por voz whatsapp no funciona\",\"dictado por voz de google no funciona\",\"dictado por voz windows 10 no funciona\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 126,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+f",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      },
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 27s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 27
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 423,
+      "content": "[\"dictado por voz g\",[\"dictado por voz google docs\",\"dictado por voz google\",\"dictado por voz gratis\",\"dictado por voz gratis online\",\"dictado por voz gmail\",\"dictado por voz google drive\",\"dictado por voz google docs android\",\"dictado por voz google docs celular\",\"dictado por voz gboard\",\"dictado por voz google sheets\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[512],[512,948],[512],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 106,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+g",
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 26s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 26
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 473,
+      "content": "[\"dictado por voz h\",[\"dictado por voz habilitar\",\"dictado por voz honor\",\"dictado por voz hp\",\"dictado por voz hoja de calculo google\",\"dictado por voz huawei\",\"dictado por voz whatsapp habilitar\",\"activar dictado por voz huawei\",\"dictado por voz es herramienta de google docs\",\"dictado por voz en laptop hp\",\"dictado por voz es una herramienta de google slides\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 119,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+h",
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 26s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 26
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 416,
+      "content": "[\"dictado por voz i\",[\"dictado por voz iphone\",\"dictado por voz ingles\",\"dictado por voz ipad\",\"dictado por voz ia\",\"dictado por voz iphone no funciona\",\"dictado por voz ios\",\"dictado por voz inhabilitado\",\"desactivar dictado por voz iphone\",\"dictado por voz whatsapp iphone\",\"activar dictado por voz iphone\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 104,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+i",
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 26s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 26
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (52ms) OK"
+      ],
+      "chars": 24,
+      "content": "[\"dictado por voz j\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 6,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+j"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 24,
+      "content": "[\"dictado por voz k\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 6,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+k"
+    },
+    {
+      "attempts": [
+        "http: 200 (56ms) OK"
+      ],
+      "chars": 429,
+      "content": "[\"dictado por voz l\",[\"dictado por voz libreoffice writer\",\"dictado por voz laptop\",\"dictado por voz linux\",\"dictado por voz libreoffice\",\"dictado por voz libreoffice windows 10\",\"dictado por voz lento\",\"dictado por voz lenovo\",\"dictado por voz linux mint\",\"dictado por voz en linea\",\"dictado por voz en linea gratis\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 108,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+l"
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 402,
+      "content": "[\"dictado por voz m\",[\"dictado por voz mac\",\"dictado por voz macbook\",\"dictado por voz motorola\",\"dictado por voz microsoft\",\"dictado por voz macbook air\",\"dictado por voz microsoft word\",\"dictado por voz meta quest 3\",\"dictado por voz movil\",\"dictado por voz medico\",\"dictado por voz mac word\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 101,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+m",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (58ms) OK"
+      ],
+      "chars": 513,
+      "content": "[\"dictado por voz n\",[\"dictado por voz no funciona\",\"dictado por voz no esta disponible en el idioma actual\",\"dictado por voz notas\",\"dictado por voz no funciona iphone\",\"dictado por voz no funciona en el teclado google\",\"dictado por voz no funciona android\",\"dictado por voz word no funciona\",\"dictado por voz para niños\",\"el dictado por voz no esta disponible\",\"dictado por voz whatsapp no funciona\"],[],{\"google:suggestsubtypes\":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 129,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+n",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 409,
+      "content": "[\"dictado por voz o\",[\"dictado por voz online\",\"dictado por voz online google\",\"dictado por voz online gratis\",\"dictado por voz ordenador\",\"dictado por voz outlook\",\"dictado por voz office 2016\",\"dictado por voz office 2021\",\"dictado por voz onenote\",\"dictado por voz office\",\"dictado por voz offline\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 103,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+o",
+      "visit_budget": {
+        "left": 0,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 419,
+      "content": "[\"dictado por voz p\",[\"dictado por voz pc\",\"dictado por voz powerpoint\",\"dictado por voz para pc\",\"dictado por voz para whatsapp\",\"dictado por voz para word\",\"dictado por voz para niños\",\"dictado por voz para escribir\",\"dictado por voz para windows\",\"dictado por voz pdf\",\"dictado por voz para escribir en whatsapp\"],[],{\"google:suggestsubtypes\":[[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 105,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+p",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      },
+      "waited": {
+        "for": "visit_limit",
+        "note": "waited 1s for a free slot: the visit budget for this site is shared by every session on this machine",
+        "seconds": 1
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 454,
+      "content": "[\"dictado por voz q\",[\"dictado por voz que es\",\"dictado por voz meta quest 3\",\"dictado por voz de google que es\",\"quitar dictado por voz\",\"quitar dictado por voz de google\",\"quitar dictado por voz iphone\",\"quitar dictado por voz android\",\"quitar dictado por voz samsung\",\"quitar dictado por voz tv samsung\",\"quitar dictado por voz whatsapp\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 114,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+q"
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 540,
+      "content": "[\"dictado por voz r\",[\"dictado por voz redmi\",\"habilitar dictado por voz redmi\",\"habilitar dictado por voz whatsapp redmi\",\"recibir dictado por voz\",\"redactar dictado por voz\",\"sin permiso para habilitar dictado por voz redmi\",\"como realizar dictado por voz en word\",\"whatsapp sin permiso para habilitar dictado por voz redmi\",\"como restablecer el dictado por voz en whatsapp\",\"se puede realizar dictado por voz en documentos\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 135,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+r",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (57ms) OK"
+      ],
+      "chars": 477,
+      "content": "[\"dictado por voz s\",[\"dictado por voz sin permiso para habilitar\",\"dictado por voz samsung\",\"dictado por voz speechnotes\",\"dictado por voz samsung notes\",\"dictado por voz samsung s23 ultra\",\"dictado por voz samsung s25 ultra\",\"dictado por voz sin conexión\",\"dictado por voz samsung galaxy\",\"dictado por voz signos de puntuación\",\"dictado por voz samsung s24 ultra\"],[],{\"google:suggestsubtypes\":[[512,948],[512],[512],[512],[512,948],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 120,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+s",
+      "visit_budget": {
+        "left": 0,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (54ms) OK"
+      ],
+      "chars": 438,
+      "content": "[\"dictado por voz t\",[\"dictado por voz teclado\",\"dictado por voz teclado samsung\",\"dictado por voz transcribir\",\"dictado por voz texto\",\"dictado por voz teclado google\",\"dictado por voz teclado android\",\"dictado por voz teclado gboard\",\"dictado por voz teclado xiaomi\",\"dictado por voz tablet samsung\",\"dictado por voz telefono\"],[],{\"google:suggestsubtypes\":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 110,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+t"
+    },
+    {
+      "attempts": [
+        "http: 200 (55ms) OK"
+      ],
+      "chars": 492,
+      "content": "[\"dictado por voz u\",[\"dictado por voz ubuntu\",\"dictado por voz es una herramienta de google docs\",\"dictado por voz es una herramienta de google slides\",\"dictado por voz en una laptop\",\"dictado por voz samsung s25 ultra\",\"dictado por voz samsung s24 ultra\",\"dictado por voz samsung s23 ultra\",\"usar dictado por voz\",\"usar dictado por voz en word\",\"usar dictado por voz whatsapp\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 123,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+u",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 135,
+      "content": "[\"dictado por voz v\",[\"dictado por voz texto a voz\",\"dictado por voz dictado por voz\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 34,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+v",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (46ms) OK"
+      ],
+      "chars": 440,
+      "content": "[\"dictado por voz w\",[\"dictado por voz word\",\"dictado por voz word windows 10\",\"dictado por voz word windows 11\",\"dictado por voz whatsapp android\",\"dictado por voz windows 10 no funciona\",\"dictado por voz whatsapp\",\"dictado por voz windows\",\"dictado por voz windows 11\",\"dictado por voz word en el celular\",\"dictado por voz word mac\"],[],{\"google:suggestsubtypes\":[[512],[512,948],[512,948],[512],[512,948],[512],[512],[512],[512],[512]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 110,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+w",
+      "visit_budget": {
+        "left": 0,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 462,
+      "content": "[\"dictado por voz x\",[\"dictado por voz xiaomi\",\"habilitar dictado por voz xiaomi\",\"dictado por voz whatsapp xiaomi\",\"permiso dictado por voz xiaomi\",\"dictado por voz teclado xiaomi\",\"desactivar dictado por voz xiaomi\",\"habilitar permiso dictado por voz xiaomi\",\"habilitar dictado por voz whatsapp xiaomi\",\"sin permiso para habilitar dictado por voz xiaomi\"],[],{\"google:suggestsubtypes\":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 116,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+x"
+    },
+    {
+      "attempts": [
+        "http: 200 (53ms) OK"
+      ],
+      "chars": 24,
+      "content": "[\"dictado por voz y\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 6,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+y",
+      "visit_budget": {
+        "left": 2,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    },
+    {
+      "attempts": [
+        "http: 200 (51ms) OK"
+      ],
+      "chars": 24,
+      "content": "[\"dictado por voz z\",[]]",
+      "identity_used": "emulated",
+      "optimization": "ordinary",
+      "quality": "full",
+      "same_text_as": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+j",
+      "status": 200,
+      "tier_used": "http",
+      "tokens_estimated": 6,
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&ie=utf-8&oe=utf-8&q=dictado+por+voz+z",
+      "visit_budget": {
+        "left": 1,
+        "limit": 60,
+        "scope": "shared by every session on this machine",
+        "window_seconds": 60
+      }
+    }
+  ]
+}

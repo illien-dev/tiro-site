@@ -1,0 +1,280 @@
+{
+  "version": "0.2.2",
+  "steps": {
+    "init": {
+      "at": "2026-12-04T00:19:51",
+      "branch": "main"
+    },
+    "brief": {
+      "at": "2026-12-04T00:20:20",
+      "originals": {
+        "dist/index.html": "3b86b170faabd4c1",
+        "dist/es/index.html": "3a21dbc1ff2ce503"
+      }
+    },
+    "lighthouse-baseline": {
+      "at": "2026-12-04T00:20:47",
+      "routes": 2,
+      "where": "local build"
+    },
+    "suggest": {
+      "at": "2026-12-04T00:25:27",
+      "responses": 229
+    },
+    "competitors": {
+      "at": "2026-12-04T00:26:02",
+      "pages": 14
+    },
+    "research": {
+      "at": "2026-12-04T00:26:05"
+    },
+    "serp": {
+      "at": "2026-12-04T00:28:00",
+      "queries": 8
+    },
+    "map": {
+      "at": "2026-12-04T00:32:18",
+      "hash": "346e8357fb4f49d5"
+    },
+    "audit-baseline": {
+      "at": "2026-12-04T00:30:46",
+      "placements": "21/65",
+      "flags": 3,
+      "surfaces": {
+        "dist/index.html": "3b86b170faabd4c1",
+        "dist/es/index.html": "3a21dbc1ff2ce503"
+      }
+    },
+    "audit-pre-quiron": {
+      "at": "2026-12-04T00:32:52",
+      "placements": "45/54",
+      "flags": 0,
+      "surfaces": {
+        "dist/index.html": "a72212269a78f3b2",
+        "dist/es/index.html": "e0d13ad6d803fb32"
+      }
+    },
+    "quiron-detect": {
+      "at": "2026-12-04T00:32:52",
+      "installed": true
+    },
+    "quiron": {
+      "at": "2026-12-04T00:34:35",
+      "status": "used",
+      "result": "18/23 en, 17/23 es features in the human band; 0 FAIL; converged; cold read 60/62: one keyword-stuffed FAQ phrase reverted in both languages",
+      "pre": {
+        "dist/index.html": "a72212269a78f3b2",
+        "dist/es/index.html": "e0d13ad6d803fb32"
+      }
+    },
+    "audit-final": {
+      "at": "2026-12-04T00:40:04",
+      "placements": "45/54",
+      "flags": 0,
+      "surfaces": {
+        "dist/index.html": "f261918f42c48013",
+        "dist/es/index.html": "33d4bbfc9faa4f06"
+      }
+    },
+    "compare-pre-quiron-final": {
+      "at": "2026-12-04T00:34:50",
+      "lost": 0
+    },
+    "lighthouse-final": {
+      "at": "2026-12-04T00:40:04",
+      "routes": 2,
+      "where": "local build"
+    },
+    "report": {
+      "at": "2026-12-04T00:40:51",
+      "hash": "beb2a325bdf8e9da"
+    }
+  },
+  "pending": [
+    "La web aún no está desplegada (tiro.illien.dev no resuelve): todo se midió sobre el build local. El seguimiento de posiciones (paso 9: eco.py track y Search Console) se hace después de desplegar.",
+    "Contraste (accesibilidad 97 → 100 en / y /es/): decisión del dueño. Los tres textos marcados pasan en reposo; fallan solo a mitad de animación: la frase que se teclea en la tarjeta 'funciona en cualquier aplicación' (se desvanece al final del bucle), las palabras que entran en el widget del hero y la etiqueta 'enviado' de la tarjeta de teclas (invisible el 46% del bucle). Arreglarlo exige cambiar esas animaciones.",
+    "En este equipo Kaspersky inyecta su script y su CSS en cada página y quita la compresión del HTML. La línea base incluye esa inyección (de ahí el rendimiento 62/80); la medición final bloquea su dominio con unlighthouse.config.ts. Comprobar compresión, caché y HTTPS en producción tras desplegar.",
+    "El parser de resultados de eco descarta los de microsoft.com como enlaces del buscador; en 'voice typing for windows' y 'dictado por voz para windows/pc' las páginas de soporte de Microsoft son resultados reales y no se cuentan."
+  ],
+  "log": [
+    {
+      "at": "2026-12-04T00:19:51",
+      "step": "init",
+      "branch": "main"
+    },
+    {
+      "at": "2026-12-04T00:20:20",
+      "step": "brief",
+      "originals": {
+        "dist/index.html": "3b86b170faabd4c1",
+        "dist/es/index.html": "3a21dbc1ff2ce503"
+      }
+    },
+    {
+      "at": "2026-12-04T00:20:47",
+      "step": "lighthouse-baseline",
+      "routes": 2,
+      "where": "local build"
+    },
+    {
+      "at": "2026-12-04T00:21:23",
+      "step": "suggest",
+      "responses": 12
+    },
+    {
+      "at": "2026-12-04T00:21:55",
+      "step": "suggest",
+      "responses": 51
+    },
+    {
+      "at": "2026-12-04T00:23:27",
+      "step": "suggest",
+      "responses": 128
+    },
+    {
+      "at": "2026-12-04T00:25:02",
+      "step": "suggest",
+      "responses": 209
+    },
+    {
+      "at": "2026-12-04T00:25:27",
+      "step": "suggest",
+      "responses": 229
+    },
+    {
+      "at": "2026-12-04T00:26:02",
+      "step": "competitors",
+      "pages": 14
+    },
+    {
+      "at": "2026-12-04T00:26:05",
+      "step": "research"
+    },
+    {
+      "at": "2026-12-04T00:28:00",
+      "step": "serp",
+      "queries": 8
+    },
+    {
+      "at": "2026-12-04T00:28:06",
+      "step": "map",
+      "hash": "4aa381c53c44bcb9"
+    },
+    {
+      "at": "2026-12-04T00:30:46",
+      "step": "audit-baseline",
+      "placements": "21/65",
+      "flags": 3,
+      "surfaces": {
+        "dist/index.html": "3b86b170faabd4c1",
+        "dist/es/index.html": "3a21dbc1ff2ce503"
+      }
+    },
+    {
+      "at": "2026-12-04T00:32:18",
+      "step": "map",
+      "hash": "346e8357fb4f49d5"
+    },
+    {
+      "at": "2026-12-04T00:32:52",
+      "step": "audit-pre-quiron",
+      "placements": "45/54",
+      "flags": 0,
+      "surfaces": {
+        "dist/index.html": "a72212269a78f3b2",
+        "dist/es/index.html": "e0d13ad6d803fb32"
+      }
+    },
+    {
+      "at": "2026-12-04T00:32:52",
+      "step": "quiron-detect",
+      "installed": true
+    },
+    {
+      "at": "2026-12-04T00:34:35",
+      "step": "quiron",
+      "status": "used",
+      "result": "18/23 en, 17/23 es features in the human band; 0 FAIL; converged; cold read 60/62: one keyword-stuffed FAQ phrase reverted in both languages",
+      "pre": {
+        "dist/index.html": "a72212269a78f3b2",
+        "dist/es/index.html": "e0d13ad6d803fb32"
+      }
+    },
+    {
+      "at": "2026-12-04T00:34:36",
+      "step": "audit-final",
+      "placements": "42/54",
+      "flags": 0,
+      "surfaces": {
+        "dist/index.html": "f39cadfd9e98ba7c",
+        "dist/es/index.html": "8a8bf6a212518517"
+      }
+    },
+    {
+      "at": "2026-12-04T00:34:49",
+      "step": "audit-final",
+      "placements": "45/54",
+      "flags": 0,
+      "surfaces": {
+        "dist/index.html": "e49fbcf3c1fcd185",
+        "dist/es/index.html": "c9c583a5601e486b"
+      }
+    },
+    {
+      "at": "2026-12-04T00:34:50",
+      "step": "compare-pre-quiron-final",
+      "lost": 0
+    },
+    {
+      "at": "2026-12-04T00:38:11",
+      "step": "audit-final",
+      "placements": "45/54",
+      "flags": 0,
+      "surfaces": {
+        "dist/index.html": "f261918f42c48013",
+        "dist/es/index.html": "33d4bbfc9faa4f06"
+      }
+    },
+    {
+      "at": "2026-12-04T00:38:11",
+      "step": "lighthouse-final",
+      "routes": 2,
+      "where": "local build"
+    },
+    {
+      "at": "2026-12-04T00:40:04",
+      "step": "audit-final",
+      "placements": "45/54",
+      "flags": 0,
+      "surfaces": {
+        "dist/index.html": "f261918f42c48013",
+        "dist/es/index.html": "33d4bbfc9faa4f06"
+      }
+    },
+    {
+      "at": "2026-12-04T00:40:04",
+      "step": "lighthouse-final",
+      "routes": 2,
+      "where": "local build"
+    },
+    {
+      "at": "2026-12-04T00:40:51",
+      "step": "report",
+      "hash": "beb2a325bdf8e9da"
+    }
+  ],
+  "waivers": [
+    {
+      "audit": "color-contrast",
+      "path": null,
+      "kind": "ceiling",
+      "reason": "Every flagged text passes at rest (typed line 10.7:1, live words 6.7:1, 'sent' label about 8:1); axe samples it mid-animation (fade in or out), so no colour change fixes it, and changing those animations is the owner's call, listed in Pending."
+    },
+    {
+      "audit": "first-contentful-paint",
+      "path": null,
+      "kind": "ceiling",
+      "reason": "1.5 s on simulated slow 4G, inside the good range (under 1.8 s); the one render-blocking request left is the 52 KB stylesheet, and inlining it measured slower here because the local antivirus strips compression from the HTML."
+    }
+  ]
+}
