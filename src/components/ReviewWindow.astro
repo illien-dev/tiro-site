@@ -1,0 +1,33 @@
+---
+/* The review window as ui/review.rs draws it: title, mode, Esc and close; the text with
+   "Change by voice" inside it; where it goes; Insert, Copy, Unpolished, undo and redo; the hint.
+   The text box, the line under it and the hint take slots so the demos can drive them. */
+import type { Dict } from '../i18n';
+
+interface Props { t: Dict; id?: string; class?: string; textId?: string; insId?: string; insClass?: string }
+const { t, id, class: cls, textId, insId, insClass } = Astro.props;
+const a = t.app;
+const ic = (d: string, s: number) => `<svg class="aic" width="${s}" height="${s}" viewBox="0 0 24 24"><path d="${d}"/></svg>`;
+const MIC = 'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3';
+const CLOSE = 'M7 7l10 10M17 7L7 17';
+const UNDO = 'M8 8h7.5a4.5 4.5 0 0 1 0 9H11M11 5L8 8l3 3';
+const REDO = 'M16 8H8.5a4.5 4.5 0 0 0 0 9H13M13 5l3 3-3 3';
+---
+
+<div class:list={['rvw app', cls]} id={id}>
+  <div class="top"><b>{a.yourDictation}</b><span class="alabel">{a.clean}</span><span class="rclose"><span class="akey r-esc">Esc</span><Fragment set:html={ic(CLOSE, 16)} /></span></div>
+  <div class="tbox">
+    <div class="ta" id={textId}><slot /></div>
+    <span class="vbtn"><Fragment set:html={ic(MIC, 15)} /><span>{a.changeByVoice}</span><span class="akey">{a.voiceKeys}</span></span>
+  </div>
+  <div class="dest"><slot name="dest">{a.insertIn}</slot></div>
+  <div class="acts">
+    <span class:list={['abtn pri k', insClass]} id={insId}>{a.insert}<span class="akey">Ctrl ↵</span></span>
+    <span class="abtn out k">{a.copy}<span class="akey">Ctrl ⇧ C</span></span>
+    <span class="abtn gh">{a.unpolished}</span>
+    <span class="sp"></span>
+    <span class="ibtn off r-undo"><Fragment set:html={ic(UNDO, 18)} /></span>
+    <span class="ibtn off"><Fragment set:html={ic(REDO, 18)} /></span>
+  </div>
+  <div class="alabel"><slot name="hint">{a.hint}</slot></div>
+</div>

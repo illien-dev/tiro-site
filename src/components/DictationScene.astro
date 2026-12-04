@@ -1,6 +1,7 @@
 ---
 /* The hero scene: a desktop with an email being written, one dictation start to finish. */
 import type { Dict } from '../i18n';
+import ReviewWindow from './ReviewWindow.astro';
 
 interface Props { t: Dict }
 const { t } = Astro.props;
@@ -20,13 +21,7 @@ const a = t.app;
         <div class="wl" id="wl"><div class="wl-clip" id="wlClip"><div class="wl-flow" id="wlFlow"></div><div class="wl-fade"></div></div></div>
         <div class="pill" id="pill"><svg class="amk" width="20" height="20"><use href="#amark"/></svg><canvas width="93" height="21" data-mx="hero"></canvas><span class="pt" id="pillTxt">00:00</span><span class="stop"><i></i></span></div>
       </div>
-      <div class="rvw app" id="rv">
-        <div class="top"><b>{a.yourDictation}</b><span class="abtn">{a.changeByVoice}</span><span class="alabel">{a.clean}</span></div>
-        <div class="ta" id="rvText"></div>
-        <div class="dest">{a.insertIn}</div>
-        <div class="acts"><span class="abtn pri wide" id="rvIns">{a.insert}</span><span class="abtn out">{a.copy}</span><span class="abtn">{a.discard}</span></div>
-        <div class="alabel">{a.hint}</div>
-      </div>
+      <ReviewWindow t={t} id="rv" textId="rvText" insId="rvIns" />
     </div>
   </div>
   <p class="sr">{t.hero.sceneSr}</p>
@@ -48,22 +43,22 @@ const a = t.app;
   #mailTxt{border-radius:3px;transition:background 1.2s,color 1.2s}
   #mailTxt.land{background:var(--lime);color:var(--ink);transition:none}
   .caret2{display:inline-block;width:1.5px;height:1.2em;background:var(--m-fg);vertical-align:-.22em;margin-left:1px;animation:blink 1.06s steps(1) infinite}
-  .scene .wg,.scene .rvw{opacity:0;transform:translateY(10px);transition:opacity .35s var(--ease),transform .45s var(--ease)}
-  .scene .wg.on,.scene .rvw.on{opacity:1;transform:none}
-  .scene .rvw{position:absolute;left:480px;top:34px}
+  .scene .wg,.scene :global(.rvw){opacity:0;transform:translateY(10px);transition:opacity .35s var(--ease),transform .45s var(--ease)}
+  .scene .wg.on,.scene :global(.rvw.on){opacity:1;transform:none}
+  .scene :global(.rvw){position:absolute;left:440px;top:34px}
   #mailTxt.out{opacity:0;transition:opacity .6s var(--ease)}
   :global(html.seek) .scene :global(*){transition:none!important}
   @media (max-width:1000px){
     .scene{aspect-ratio:760/440}
     .desk{width:760px;height:440px}
     .mail{left:36px;top:22px;width:560px;height:300px}
-    .scene .rvw{left:150px;top:52px}
+    .scene :global(.rvw){left:150px;top:52px}
   }
   @media (max-width:700px){
-    .scene{aspect-ratio:460/560}
-    .desk{width:460px;height:560px}
-    .mail{left:14px;top:14px;width:432px;height:300px}
-    .scene .rvw{left:0;top:120px}
+    .scene{aspect-ratio:540/600}
+    .desk{width:540px;height:600px}
+    .mail{left:14px;top:14px;width:512px;height:300px}
+    .scene :global(.rvw){left:10px;top:130px}
   }
 </style>
 

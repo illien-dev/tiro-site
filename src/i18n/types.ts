@@ -34,6 +34,8 @@ export interface Dict {
     toDark: string;
     transcribing: string;
     polishing: string;
+    /** the pill while a spoken change is made */
+    applying: string;
     keys: { win: string[]; mac: string[] };
     baTag: [string, string];
     baSr: [string, string];
@@ -62,8 +64,15 @@ export interface Dict {
     insertIn: string;
     insert: string;
     copy: string;
-    discard: string;
+    /** the review's ghost button that shows the text as heard */
+    unpolished: string;
+    /** the main shortcut as the review's key cap shows it */
+    voiceKeys: string;
     hint: string;
+    /** the review's hint while a change is dictated */
+    editHint: string;
+    /** under the pill while a change is dictated */
+    applyHint: string;
     allDictations: string;
     history: string;
     searchHistory: string;

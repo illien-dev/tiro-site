@@ -1,12 +1,12 @@
 /* The app's own UI, drawn in the hero scene and in the feature crops.
    Tokens from crates/tiro/theme.json; the widget wears the opposite theme. */
-[data-theme=light]{--a-bg:#f8fafd;--a-fg:#14161a;--a-card:#ffffff;--a-pop:#ffffff;--a-pri:#cfe05a;--a-prifg:#14161a;--a-sec:#e9edf3;--a-mut:#f0f3f8;--a-mfg:#565d68;--a-acc:#dfe5ee;--a-bor:#dde2ea;--a-inp:#b9c1cd;--a-ok:#17722f;--a-hov:#eef1f6;--a-prih:#c0d343;--a-mb:#14161a;--a-mi:#f8fafd;
-  --w-bg:#161616;--w-bor:#2e2e2e;--w-fg:#f2f2f2;--w-mut:#a3a3a3;--w-btn:#262626;
+[data-theme=light]{--a-bg:#f8fafd;--a-fg:#14161a;--a-card:#ffffff;--a-pop:#ffffff;--a-pri:#cfe05a;--a-prifg:#14161a;--a-sec:#e9edf3;--a-mut:#f0f3f8;--a-mfg:#565d68;--a-acc:#dfe5ee;--a-bor:#dde2ea;--a-inp:#b9c1cd;--a-ok:#17722f;--a-hov:#eef1f6;--a-prih:#c0d343;--a-mb:#14161a;--a-mi:#f8fafd;--a-edit:#2563eb;--a-esel:#c7d7fb;--a-eadd:#e3ebfd;
+  --w-bg:#161616;--w-bor:#2e2e2e;--w-fg:#f2f2f2;--w-mut:#a3a3a3;--w-btn:#262626;--w-glow:#cfe05a;--w-edit:#6ea8ff;
   --desk:#e3e8f0;--desk-dot:#ccd4e0;--tag-bg:#dfe5ee;
   --m-bg:#ffffff;--m-bar:#f2f4f7;--m-bor:#dde1e8;--m-fg:#1d2025;--m-mut:#6a7280;
   --win-shadow:0 22px 44px -20px rgba(20,22,26,.45),0 2px 6px rgba(20,22,26,.08)}
-[data-theme=dark]{--a-bg:#141414;--a-fg:#f2f2f2;--a-card:#1a1a1a;--a-pop:#161616;--a-pri:#e6ef9a;--a-prifg:#14161a;--a-sec:#262626;--a-mut:#1c1c1c;--a-mfg:#a3a3a3;--a-acc:#2a2a2a;--a-bor:#262626;--a-inp:#3a3a3a;--a-ok:#7ee787;--a-hov:#1f1f1f;--a-prih:#f0f6ba;--a-mb:#141414;--a-mi:#f2f2f2;
-  --w-bg:#ffffff;--w-bor:#d5dae2;--w-fg:#14161a;--w-mut:#565d68;--w-btn:#e9edf3;
+[data-theme=dark]{--a-bg:#141414;--a-fg:#f2f2f2;--a-card:#1a1a1a;--a-pop:#161616;--a-pri:#e6ef9a;--a-prifg:#14161a;--a-sec:#262626;--a-mut:#1c1c1c;--a-mfg:#a3a3a3;--a-acc:#2a2a2a;--a-bor:#262626;--a-inp:#3a3a3a;--a-ok:#7ee787;--a-hov:#1f1f1f;--a-prih:#f0f6ba;--a-mb:#141414;--a-mi:#f2f2f2;--a-edit:#6ea8ff;--a-esel:#1f4590;--a-eadd:#1c2c4d;
+  --w-bg:#ffffff;--w-bor:#d5dae2;--w-fg:#14161a;--w-mut:#565d68;--w-btn:#e9edf3;--w-glow:#6f7d12;--w-edit:#2563eb;
   --desk:#22262c;--desk-dot:#30353d;--tag-bg:#2e333b;
   --m-bg:#1f2227;--m-bar:#191b1f;--m-bor:#30343b;--m-fg:#e8ebef;--m-mut:#9aa1ab;
   --win-shadow:0 22px 44px -18px rgba(0,0,0,.8),0 2px 6px rgba(0,0,0,.35)}
@@ -21,15 +21,27 @@
 .abtn.pri.prs{background:var(--a-prih);transform:scale(.96)}
 .alabel{font:11px/1.3 Consolas,Menlo,"JetBrains Mono",ui-monospace,monospace;color:var(--a-mfg);white-space:nowrap}
 .anote{font-size:13px;line-height:19px;color:var(--a-mfg)}
+.aic{display:block;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.akey{padding:2px 5px;border-radius:6px;background:var(--a-sec);font:10.5px/1.3 Consolas,Menlo,"JetBrains Mono",ui-monospace,monospace;color:var(--a-mfg);white-space:nowrap}
+.abtn.k{gap:8px;padding:0 7px 0 16px}
+.abtn.pri .akey{background:rgba(20,22,26,.12);color:var(--a-prifg)}
+.abtn.gh{color:var(--a-mfg)}
+.ibtn{width:36px;height:36px;border-radius:18px;display:grid;place-items:center;flex:none;color:var(--a-fg);transition:opacity .15s}
+.ibtn.off{opacity:.35}
 
-/* the review window (ui/review.rs, 460x330) */
-.rvw{width:460px;height:330px;background:var(--a-pop);border:1px solid var(--a-bor);border-radius:10px;box-shadow:var(--win-shadow);padding:20px;display:flex;flex-direction:column;gap:14px}
-.rvw .top{display:flex;align-items:center;height:40px}
+/* the review window (ui/review.rs, 520x330) */
+.rvw{width:520px;height:330px;background:var(--a-pop);border:1px solid var(--a-bor);border-radius:10px;box-shadow:var(--win-shadow);padding:20px;display:flex;flex-direction:column;gap:14px}
+.rvw .top{display:flex;align-items:center;gap:6px;height:28px}
 .rvw .top b{font-size:14px;font-weight:600;flex:1}
-.rvw .ta{flex:1;padding:12px;font-size:15px;line-height:1.45;border-radius:14px;background:var(--a-mut);border:1px solid var(--a-bor);color:var(--a-fg);overflow:hidden;cursor:text}
+.rclose{display:flex;align-items:center;gap:4px;height:28px;margin:0 -6px 0 4px;padding:0 6px 0 5px;border-radius:14px;color:var(--a-mfg)}
+.rvw .tbox{flex:1;position:relative;display:flex;min-height:0}
+.rvw .ta{flex:1;padding:12px 12px 46px;font-size:15px;line-height:1.45;border-radius:14px;background:var(--a-mut);border:1px solid var(--a-bor);color:var(--a-fg);overflow:hidden;cursor:text;transition:border-color .2s,opacity .2s}
 .rvw .ta *{cursor:text}
+.vbtn{position:absolute;right:8px;bottom:8px;display:flex;align-items:center;gap:6px;height:30px;padding:0 5px 0 10px;border-radius:15px;background:var(--a-sec);border:1px solid var(--a-inp);font-size:12.5px;font-weight:500;color:var(--a-fg);white-space:nowrap}
 .rvw .dest{font-size:12.5px;line-height:1.3;color:var(--a-mfg);min-height:16px}
 .rvw .acts{display:flex;align-items:center;gap:8px}
+.rvw .acts .sp{flex:1}
+.rvw .acts .abtn{transition:background .15s,transform .15s,border-color .15s,opacity .2s}
 
 /* the floating widget (ui/overlay.rs) */
 .wg{position:absolute;left:50%;bottom:16px;width:380px;margin-left:-190px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;pointer-events:none}
@@ -42,12 +54,20 @@
 @keyframes wword{from{opacity:0;transform:translateY(5px)}}
 .wl-fade{position:absolute;left:0;right:0;top:0;height:14px;background:linear-gradient(var(--w-bg),rgba(0,0,0,0));opacity:0;transition:opacity .2s}
 .wl.more .wl-fade{opacity:1}
-.pill{display:flex;align-items:center;gap:10px;height:32px;padding:0 4px 0 6px;border-radius:16px;background:var(--w-bg);border:1px solid var(--w-bor);box-shadow:0 10px 15px -3px rgba(0,0,0,.22),0 4px 6px -4px rgba(0,0,0,.18);transition:padding .2s}
+@property --lap{syntax:'<angle>';inherits:false;initial-value:0deg}
+.pill{position:relative;display:flex;align-items:center;gap:10px;width:216px;height:32px;padding:0 4px 0 6px;border-radius:16px;background:var(--w-bg);border:1px solid var(--w-bor);box-shadow:0 10px 15px -3px rgba(0,0,0,.22),0 4px 6px -4px rgba(0,0,0,.18);transition:padding .2s}
 .pill.fin{padding-right:14px}
+.pill::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--lap),transparent 0 50%,var(--glow,var(--w-glow)) 92%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:lap 2.4s linear infinite;pointer-events:none}
+.pill:not(.fin)::after{content:"";position:absolute;inset:-5px;border-radius:21px;background:conic-gradient(from var(--lap),transparent 0 50%,var(--glow,var(--w-glow)) 92%,transparent);filter:blur(3px);opacity:.35;z-index:-1;animation:lap 2.4s linear infinite;pointer-events:none}
+@keyframes lap{to{--lap:360deg}}
+.pill.edit{--glow:var(--w-edit);width:239px}
+.pill .pen{width:13px;height:13px;color:var(--w-edit)}
 .pill canvas{width:92.5px;height:20.5px;display:block}
-.pill .pt{font:11px/1 Consolas,Menlo,"JetBrains Mono",ui-monospace,monospace;color:var(--w-mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pill .pt{flex:1;font:11px/1 Consolas,Menlo,"JetBrains Mono",ui-monospace,monospace;color:var(--w-mut);white-space:nowrap;font-variant-numeric:tabular-nums}
 .pill.fin .pt{color:var(--w-fg);animation:wpulse 1.6s cubic-bezier(.4,0,.6,1) infinite}
 @keyframes wpulse{50%{opacity:.5}}
 .pill .stop{width:24px;height:24px;border-radius:12px;background:var(--w-btn);display:grid;place-items:center;flex:none}
 .pill .stop i{width:7px;height:7px;border-radius:1.75px;background:var(--w-fg)}
-.pill.fin .stop{display:none}
+.pill.fin .stop,.pill.fin canvas{display:none}
+/* still motion: the whole edge lit, as the app does */
+@media (prefers-reduced-motion:reduce){.pill::before,.pill::after{background:var(--glow,var(--w-glow))}}
