@@ -17,7 +17,7 @@ OWN-WORLD: One canvas dot grid is the ground of the whole page (graphite ink in 
 
 STORY: In one viewport the visitor sees Tiro do its job inside a real-looking desktop: the pill listens, words rise, the review window offers Insert, the clean sentence lands in an email. They read that it is free, local and has no account, compare it, and download for their system.
 
-FIRST VIEWPORT: Left, the headline "voice typing for windows and mac" in Space Grotesk lowercase at display scale; right, the one-line promise, the OS-detected download button (system icon, version) with "All downloads" as a text link, the shortcut as keycaps and the mono "free · no account · no word limit · runs offline" line. Below, full content width, the live desktop scene (email window, Tiro pill with dot matrix and clock, live text card, review window) looping the three README examples.
+FIRST VIEWPORT: Left, the headline "Voice typing for Windows and Mac" in Space Grotesk sentence case at display scale; right, the one-line promise, the OS-detected download button (system icon, version) with "All downloads" as a text link, the shortcut as keycaps and the mono "Free · No account · No word limit · Runs offline" line. Below, full content width, the live desktop scene (email window, Tiro pill with dot matrix and clock, live text card, review window) looping the three README examples.
 
 FORM: Dot-matrix field, grounded candidate 1 (impeccable's pick, chosen by the owner over the assigned living-tile grid and the cutting-bench rail); seed:93cfc6bfc3040d7e. Signature interactions: the live dictation scene, and the before/after sentence that cleans itself in place under three autoplaying tabs.
 
