@@ -1,0 +1,309 @@
+---
+/* Before/after: one sentence that cleans itself in place, under three autoplaying tabs. */
+import type { Dict } from '../i18n';
+import SectionTitle from './SectionTitle.astro';
+
+interface Props { t: Dict }
+const { t } = Astro.props;
+---
+
+<section class="s wrap" id="before-after" aria-labelledby="h-ba">
+  <SectionTitle id="h-ba" text={t.ba.title} />
+  <p class="intro rv" set:html={t.ba.introHtml} />
+
+  <div class="ba" id="ba">
+    <div class="ba-tabs" role="tablist" aria-labelledby="h-ba">
+      {t.ba.tabs.map((label, i) => (
+        <button type="button" class="ba-tab" role="tab" id={`baTab${i}`} aria-controls="baPanel" aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}><i class="ba-dot" aria-hidden="true"></i><span>{label}</span><i class="ba-bar" aria-hidden="true"></i></button>
+      ))}
+    </div>
+    <div class="ba-stage" id="baPanel" role="tabpanel" aria-labelledby="baTab0" tabindex="0">
+      <p class="ba-line" id="baLine" aria-hidden="true"></p>
+      <p class="sr" id="baSr"></p>
+    </div>
+    <ul class="ba-list" id="baList">
+      {t.ba.list.map((it) => (
+        <li><span class="ba-k">{it.k}</span><p><span class="ba-say"><span class="sr">{t.ba.youSay}</span><Fragment set:html={it.sayHtml} /></span><svg class="ba-arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h10M9 4.5L12.5 8 9 11.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ba-got"><span class="sr">{t.ba.tiroWrites}</span><Fragment set:html={it.gotHtml} /></span></p></li>
+      ))}
+    </ul>
+    <p class="note-line">{t.ba.note}</p>
+  </div>
+</section>
+
+<style>
+  .ba{position:relative;isolation:isolate;margin-top:clamp(40px,5vw,72px)}
+  .ba::before{content:"";position:absolute;z-index:-1;inset:-64px calc(-1 * var(--pad));background:var(--bg);opacity:.45;pointer-events:none;transition:opacity 1.6s var(--ease);
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(transparent,#000 64px,#000 calc(100% - 64px),transparent);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(transparent,#000 64px,#000 calc(100% - 64px),transparent);mask-composite:intersect}
+  .ba.calm::before,:global(html.still) .ba::before{opacity:.92}
+  .ba-tabs{display:flex;flex-wrap:wrap;gap:2px 30px;margin-bottom:clamp(14px,1.6vw,22px)}
+  .ba-tab{position:relative;display:inline-flex;align-items:center;gap:9px;border:0;background:none;padding:10px 0 13px;font:500 .8rem/1.2 var(--f-mono);letter-spacing:.01em;color:var(--muted);cursor:pointer;transition:color .2s}
+  .ba-tab:hover,.ba-tab[aria-selected=true]{color:var(--fg)}
+  .ba-tab .ba-dot{width:7px;height:7px;border-radius:50%;box-shadow:inset 0 0 0 1.5px currentColor;flex:none;transition:transform .35s var(--ease)}
+  .ba-tab:hover .ba-dot{transform:scale(1.25)}
+  .ba-tab[aria-selected=true] .ba-dot{background:var(--ba-prog);box-shadow:none}
+  .ba-tab::after,.ba-bar{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px}
+  .ba-tab::after{background:var(--line);opacity:0;transition:opacity .2s}
+  .ba-tab:hover::after,.ba-tab[aria-selected=true]::after{opacity:1}
+  .ba-bar{background:var(--ba-prog);transform-origin:left;transform:scaleX(0);z-index:1}
+  .ba-tab:focus-visible{outline-offset:2px}
+  .ba-stage{position:relative;border-block:1px solid var(--line-2);padding:clamp(30px,4vw,56px) 0}
+  .ba-stage:focus-visible{outline-offset:6px}
+  .ba-line{position:relative;margin:0;max-width:26em;font:500 clamp(1.5rem,1rem + 2.1vw,2.6rem)/1.26 var(--f-display);letter-spacing:-.025em;color:var(--fg);text-transform:none;text-wrap:pretty;cursor:default}
+  /* the words and the tag are built by the script */
+  :global(.bw){display:inline-block;position:relative;margin-right:.26em;transform-origin:50% 55%}
+  :global(.bw)::after{content:"";position:absolute;left:-.07em;right:-.07em;top:56%;height:max(2px,.075em);border-radius:2px;background:var(--ba-mark);transform:scaleX(var(--s,0));transform-origin:left}
+  :global(.bw.dim){color:var(--soft);transition:color .35s}
+  :global(.bw.ghost){position:absolute;margin:0;pointer-events:none}
+  :global(.bw.sus){text-decoration:underline dotted var(--ba-mark);text-decoration-thickness:max(2px,.07em);text-underline-offset:.2em}
+  :global(.bw.hi){border-radius:.14em;background:rgb(207 224 90 / var(--h,1));box-shadow:0 0 0 .09em rgb(207 224 90 / var(--h,1));color:color-mix(in srgb,var(--ink) calc(var(--h,1) * 100%),var(--fg))}
+  :global(.ba-tag){display:inline-flex;align-items:center;gap:7px;position:relative;top:-.22em;vertical-align:middle;margin-right:.8em;padding:5px 10px;border-radius:9px;background:var(--tag-bg);color:var(--fg);font:500 12px/1.2 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+  :global(.ba-tag i){width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+  :global(.ba-tag svg){width:13px;height:13px;flex:none}
+  :global(.ba-tag.lit){background:var(--lime);color:var(--ink)}
+  :global(html.seek .ba *){transition:none!important}
+  /* the same three examples as plain lines: shown without motion, read by screen readers and search engines */
+  .ba-list{list-style:none;margin:0;padding:0;background:var(--bg)}
+  .ba-list li{display:grid;gap:6px;padding-block:18px;border-top:1px solid var(--line)}
+  .ba-list li:first-child{border-top:0;padding-top:0}
+  .ba-k{font:500 .78rem/1.3 var(--f-mono);color:var(--muted)}
+  .ba-list p{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0}
+  .ba-say{color:var(--muted);font-size:1.02rem}
+  .ba-say :global(s){color:var(--soft);text-decoration-color:var(--ba-mark);text-decoration-thickness:2px}
+  .ba-say :global(u){text-decoration:underline dotted var(--ba-mark);text-decoration-thickness:2px;text-underline-offset:.2em}
+  .ba-arr{width:16px;height:16px;align-self:center;color:var(--soft);flex:none}
+  .ba-got{font:500 clamp(1.15rem,1.6vw,1.4rem)/1.3 var(--f-display);letter-spacing:-.02em;color:var(--fg)}
+  .ba-got :global(mark){background:var(--hi-bg);color:var(--hi-fg);border-radius:.14em;padding:0 .1em}
+  :global(html.js:not(.still)) .ba-list{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  :global(html:not(.js)) .ba-tabs,:global(html:not(.js)) .ba-stage,:global(html.still) .ba-tabs,:global(html.still) .ba-stage{display:none}
+  .ba .note-line{font-size:.9rem;margin-top:clamp(18px,2vw,26px)}
+  @media (max-width:700px){
+    .ba-tabs{gap:0 22px}
+    .ba-tab{font-size:.75rem}
+    :global(.ba-tag){font-size:11px;padding:4px 8px}
+    .ba-line{font-size:1.625rem;text-wrap:pretty}
+  }
+</style>
+
+<script>
+  import { $, $$, R, addPart, advance, canOK, cl, copy, dev, ease, easeC, fall, kick, onBoot, onFrame, onPause, onResize, parts, sampleEl, setParts, st } from '../scripts/engine';
+  import { parseRaw } from '../scripts/examples';
+  import { revealAll } from '../scripts/titles';
+
+  /* every style is derived from ba.t, which only moves on the page clock while the stage is on screen */
+  const EX = copy.examples;
+  const BA = $('#ba'), baLine = $('#baLine'), baSr = $('#baSr'), baPanel = $('#baPanel'), baList = $('#baList');
+  const baTabs = $$<HTMLButtonElement>('.ba-tab');
+  const BA_CHECK = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4l2.8 2.8 6.2-6.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  interface Flight { dx: number; dy: number; t0: number; d: number; fade?: boolean }
+  interface BaItem { el: HTMLElement; fl?: Flight | null; in?: number }
+  interface BaWord extends BaItem {
+    t: 'f' | 'x' | 'k'; to?: string; in: number; st?: number; sus?: number; flip?: number;
+    g?: HTMLElement | null; g0?: number; gone?: boolean;
+  }
+  const ba = {
+    i: 0, t: 0, E: 1, on: false, vis: false, ff: false,
+    ev: [] as { at: number; fn: () => void }[], ws: [] as BaWord[], kept: [] as BaWord[], tag: null as BaItem | null, key: '', fs: 40,
+  };
+
+  function escapeHtml(s: string) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function baBuild(i: number) {
+    const line = baLine!, ex = EX[i]!, raw = parseRaw(ex.raw), clean = ex.clean.split(' ');
+    line.textContent = '';
+    const tg = document.createElement('span');
+    tg.className = 'ba-tag'; tg.innerHTML = '<i></i><b>' + escapeHtml(copy.baTag[0]) + '</b>'; line.appendChild(tg);
+    const ws: BaWord[] = raw.map((r) => {
+      const el = document.createElement('span');
+      el.className = 'bw' + (r.t === 'f' ? ' f' : ''); el.textContent = r.w; line.appendChild(el);
+      return { el, t: r.t, in: 0 };
+    });
+    const kept = ws.filter((w) => w.t !== 'f');
+    if (kept.length !== clean.length) console.warn(`before/after: example ${i} keeps ${kept.length} words for ${clean.length}`);
+    kept.forEach((w, j) => { w.to = clean[j] || ''; });
+    return { tag: { el: tg } as BaItem, ws, kept };
+  }
+  /* the stage keeps the height of the longest raw line, so nothing below it moves */
+  function baLock() {
+    const line = baLine!, k = String(line.clientWidth);
+    if (ba.key === k) return;
+    ba.key = k;
+    line.style.minHeight = '';
+    let h = 0;
+    for (let i = 0; i < 3; i++) { baBuild(i); h = Math.max(h, line.offsetHeight); }
+    line.style.minHeight = h + 'px';
+    ba.fs = parseFloat(getComputedStyle(line).fontSize) || 40;
+  }
+  function baSelect(i: number) {
+    baTabs.forEach((b, k) => {
+      const on = k === i;
+      b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1;
+      const bar = $('.ba-bar', b); if (bar) bar.style.transform = 'scaleX(0)';
+    });
+    baPanel!.setAttribute('aria-labelledby', baTabs[i]!.id);
+    const ex = EX[i]!;
+    baSr!.textContent = '';
+    for (const x of [copy.baSr[0] + parseRaw(ex.raw).map((w) => w.w).join(' '), copy.baSr[1] + ex.clean]) {
+      const s = document.createElement('span'); s.style.display = 'block'; s.textContent = x; baSr!.appendChild(s);
+    }
+  }
+  function baStart(i: number) {
+    if (!baLine) return;
+    baLock(); ba.i = i; ba.t = 0;
+    const b = baBuild(i);
+    ba.tag = b.tag; ba.ws = b.ws; ba.kept = b.kept;
+    setParts(parts.filter((p) => p.o !== 'ba'));
+    const N = b.ws.length, f = b.ws.filter((w) => w.t === 'f'), ev: { at: number; fn: () => void }[] = [];
+    b.ws.forEach((w, k) => { w.in = 220 + k * 165; });
+    let t = 220 + N * 165 + 380;
+    if (f.length) { f.forEach((w, j) => { w.st = t + j * 85; }); t += f.length * 85 + 340 + 700; ev.push({ at: t, fn: baCollapse }); t += 850; }
+    else { b.ws.forEach((w) => { if (w.t === 'x') w.sus = t; }); t += 850; }
+    ev.push({ at: t, fn: baSnap }); t += 750;
+    ev.push({ at: t, fn: baDone }); ba.E = t + 3000; ba.ev = ev;
+    baSelect(i); baPaint();
+  }
+  /* layout positions, plus whatever slide is still in flight */
+  function baPos(o: BaItem): [number, number] {
+    let x = o.el.offsetLeft, y = o.el.offsetTop;
+    if (o.fl) { const e = 1 - ease(cl((ba.t - o.fl.t0) / o.fl.d)); x += o.fl.dx * e; y += o.fl.dy * e; }
+    return [x, y];
+  }
+  function baFlip(mut: () => void, d: number) {
+    const os: (BaItem & { gone?: boolean })[] = [ba.tag!, ...ba.ws.filter((w) => !w.gone)], p0 = os.map(baPos);
+    mut();
+    /* a word that changes line would cut through the others: it fades in at its new place instead */
+    os.forEach((o, k) => {
+      if (o.gone) return;
+      const dx = p0[k]![0] - o.el.offsetLeft, dy = p0[k]![1] - o.el.offsetTop;
+      if (Math.abs(dy) > ba.fs * 0.4) o.fl = { dx: ba.fs * 0.5 * (dx > 0 ? 1 : -1), dy: 0, t0: ba.t, d, fade: true };
+      else o.fl = Math.abs(dx) > 0.5 ? { dx, dy, t0: ba.t, d } : null;
+    });
+  }
+  function baCollapse() {
+    const f = ba.ws.filter((w) => w.t === 'f');
+    if (canOK && !ba.ff && st.fontOK)
+      for (const w of f)
+        for (const pt of sampleEl(w.el, st.vw < 700 ? 2.3 : 2.8)) {
+          const p = addPart({ x: pt[0], y: pt[1], r: st.vw < 700 ? 0.9 : 1.1, a: 1, o: 'ba' });
+          fall(p); p.c = 0; p.vx = (Math.random() - 0.5) * 50; p.vy = -15 - Math.random() * 60; p.dk = 1.15;
+        }
+    baFlip(() => {
+      for (const w of f) {
+        const g = w.el.cloneNode(true) as HTMLElement;
+        g.style.opacity = ''; g.classList.add('ghost', 'dim');
+        g.style.left = w.el.offsetLeft + 'px'; g.style.top = w.el.offsetTop + 'px'; g.style.setProperty('--s', '1'); g.style.transform = '';
+        baLine!.appendChild(g); w.g = g; w.g0 = ba.t; w.el.style.display = 'none'; w.gone = true;
+      }
+    }, 720);
+  }
+  function baSnap() { baFlip(() => { for (const w of ba.kept) { if (w.t === 'x') { w.flip = ba.t; continue; } if (w.el.textContent !== w.to) w.el.textContent = w.to ?? ''; } }, 480); }
+  function baDone() {
+    baFlip(() => { const el = ba.tag!.el; el.className = 'ba-tag lit'; el.innerHTML = BA_CHECK + '<b>' + escapeHtml(copy.baTag[1]) + '</b>'; }, 520);
+    ba.tag!.in = ba.t;
+  }
+  function baTr(o: BaItem, ty: number, extra = '') {
+    let x = 0, y = ty;
+    if (o.fl) { const e = 1 - ease(cl((ba.t - o.fl.t0) / o.fl.d)); x = o.fl.dx * e; y += o.fl.dy * e; if (e < 0.001) o.fl = null; }
+    return (x || y ? `translate(${x.toFixed(2)}px,${y.toFixed(2)}px)` : '') + extra;
+  }
+  function baPaint() {
+    const t = ba.t, fs = ba.fs;
+    for (const w of ba.ws) {
+      if (w.g) {
+        const q = cl((t - w.g0!) / 520);
+        if (q >= 1) { w.g.remove(); w.g = null; }
+        else { w.g.style.opacity = (1 - q).toFixed(3); w.g.style.transform = `translateY(${(q * fs * 0.22).toFixed(2)}px) scaleX(${(1 - easeC(q)).toFixed(3)})`; }
+      }
+      if (w.gone) continue;
+      const a = cl((t - w.in) / 260), el = w.el;
+      let ex = '';
+      const fo = w.fl && w.fl.fade ? ease(cl((t - w.fl.t0 - w.fl.d * 0.2) / (w.fl.d * 0.8))) : 1;
+      el.style.opacity = (ease(a) * fo).toFixed(3);
+      if (w.st != null) { const sp = cl((t - w.st) / 340); el.style.setProperty('--s', easeC(sp).toFixed(3)); el.classList.toggle('dim', sp > 0.25); }
+      if (w.sus != null) el.classList.toggle('sus', t >= w.sus && !(w.flip != null && t >= w.flip + 170));
+      if (w.flip != null) {
+        const q2 = t - w.flip;
+        if (q2 < 170) ex = ` scaleY(${(1 - easeC(q2 / 170)).toFixed(3)})`;
+        else {
+          if (el.textContent !== w.to) { el.textContent = w.to ?? ''; el.classList.add('hi'); }
+          if (q2 < 340) ex = ` scaleY(${easeC((q2 - 170) / 170).toFixed(3)})`;
+          const h = q2 < 1500 ? 1 : 1 - cl((q2 - 1500) / 600);
+          el.style.setProperty('--h', h.toFixed(3));
+          if (h <= 0) el.classList.remove('hi');
+        }
+      }
+      el.style.transform = baTr(w, (1 - ease(a)) * fs * 0.28, ex);
+    }
+    const tg = ba.tag;
+    if (tg) {
+      tg.el.style.transform = baTr(tg, 0, tg.in != null ? ` scale(${(0.9 + 0.1 * ease(cl((t - tg.in) / 320))).toFixed(3)})` : '');
+      tg.el.style.opacity = tg.in != null ? ease(cl((t - tg.in) / 260)).toFixed(3) : '';
+    }
+    const bar = baTabs[ba.i] && $('.ba-bar', baTabs[ba.i]);
+    if (bar) bar.style.transform = `scaleX(${cl(t / ba.E).toFixed(4)})`;
+  }
+  function baTick(dt: number) {
+    if (!ba.on || !baLine) return;
+    ba.t += dt;
+    while (ba.ev.length && ba.ev[0]!.at <= ba.t) ba.ev.shift()!.fn();
+    if (ba.t >= ba.E) { baStart((ba.i + 1) % 3); return; }
+    baPaint();
+  }
+  /* the clean sentence, already written: the state the stage shows before it plays */
+  function baStatic(i: number) {
+    if (!baLine) return;
+    baStart(i); ba.ff = true;
+    while (ba.ev.length) { ba.t = ba.ev[0]!.at; ba.ev.shift()!.fn(); }
+    ba.t = ba.E - 1; baPaint(); ba.ff = false;
+    const bar = $('.ba-bar', baTabs[i]); if (bar) bar.style.transform = 'scaleX(0)';
+  }
+  function baGo(i: number, focus?: boolean) {
+    if (st.paused || !baLine) return;
+    ba.on = true; baStart(i);
+    if (focus) baTabs[i]!.focus();
+    kick();
+  }
+  baTabs.forEach((b, k) => {
+    b.addEventListener('click', () => baGo(k));
+    b.addEventListener('keydown', (e) => {
+      const n = e.key === 'ArrowRight' ? (k + 1) % 3 : e.key === 'ArrowLeft' ? (k + 2) % 3 : e.key === 'Home' ? 0 : e.key === 'End' ? 2 : -1;
+      if (n < 0) return;
+      e.preventDefault(); baGo(n, true);
+    });
+  });
+  function baStill() { if (baList) { baList.removeAttribute('aria-hidden'); if (!st.paused) baList.setAttribute('aria-hidden', 'true'); } }
+
+  if (BA) {
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver((es) => {
+        for (const e of es) {
+          ba.vis = e.isIntersecting; BA.classList.toggle('calm', e.isIntersecting);
+          if (e.isIntersecting && !ba.on && !st.paused && dev.bat == null) { ba.on = true; baStart(0); }
+          kick();
+        }
+      }, { rootMargin: '0px 0px -12% 0px' }).observe(BA);
+    } else ba.vis = true;
+  }
+
+  onFrame((dt, running) => { if (running && ba.vis) baTick(dt); });
+  onPause((p) => {
+    if (p) { ba.on = false; baStatic(ba.i); }
+    else if (ba.vis) { ba.on = true; baStart(ba.i); }
+    baStill();
+  });
+  onResize((changed) => { if (!changed) return; ba.key = ''; if (ba.on && !st.paused) baStart(ba.i); else baStatic(ba.i); });
+
+  baStatic(0);
+  baStill();
+  onBoot(() => {
+    ba.key = '';
+    if (dev.bat != null && baLine && BA) {
+      st.paused = false; R.classList.remove('still'); R.classList.add('motion', 'seek'); baStill();
+      BA.scrollIntoView({ block: 'center', behavior: 'instant' }); st.sy = window.scrollY;
+      ba.vis = ba.on = true; baStart(dev.bex);
+      advance(dev.bat); revealAll();
+      return;
+    }
+    if (ba.on && !st.paused) baStart(ba.i); else baStatic(ba.i);
+  });
+</script>

@@ -1,0 +1,29 @@
+{
+  "name": "tiro-site",
+  "private": true,
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "astro": "astro",
+    "serve:dist": "npx --yes serve@14 dist -l 4321",
+    "measure": "unlighthouse-ci --site http://localhost:4321 --reporter jsonExpanded --no-cache --throttle --urls /,/es/"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.14",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@unlighthouse/cli": "^0.20.0",
+    "typescript": "^6.0.3"
+  }
+}

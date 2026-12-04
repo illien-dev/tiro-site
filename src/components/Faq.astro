@@ -1,0 +1,35 @@
+---
+import type { Dict } from '../i18n';
+import SectionTitle from './SectionTitle.astro';
+
+interface Props { t: Dict }
+const { t } = Astro.props;
+---
+
+<section class="s wrap" id="faq" aria-labelledby="h-q">
+  <SectionTitle id="h-q" text={t.faq.title} />
+  <div class="faq rv">
+    {t.faq.items.map((it) => (
+      <details><summary>{it.q}<span class="pm" aria-hidden="true"></span></summary><div class="a" set:html={it.aHtml} /></details>
+    ))}
+  </div>
+</section>
+
+<style>
+  .faq{margin-top:clamp(28px,4vw,48px);border-top:1px solid var(--line);max-width:920px;background:var(--bg)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;display:flex;gap:18px;align-items:center;justify-content:space-between;padding:22px 4px;font:600 clamp(1.02rem,1.4vw,1.15rem)/1.35 var(--f-text);transition:color .2s,padding .35s var(--ease)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary:hover{padding-left:12px}
+  .faq summary:hover .pm{border-color:var(--fg)}
+  .faq details[open] .pm{transform:rotate(45deg);background:var(--hi-bg);border-color:var(--hi-bg)}
+  .faq details[open] .pm::before,.faq details[open] .pm::after{background:var(--hi-fg);box-shadow:0 -6px 0 var(--hi-fg),0 6px 0 var(--hi-fg),-6px 0 0 var(--hi-fg),6px 0 0 var(--hi-fg)}
+  .faq details[open] .pm::after{box-shadow:none}
+  .faq .a{padding:0 4px 24px;color:var(--muted);max-width:68ch}
+  .faq .a :global(p + p){margin-top:10px}
+  @supports (interpolate-size:allow-keywords){
+    .faq{interpolate-size:allow-keywords}
+    .faq details::details-content{block-size:0;overflow:hidden;transition:block-size .45s var(--ease),content-visibility .45s allow-discrete}
+    .faq details[open]::details-content{block-size:auto}
+  }
+</style>

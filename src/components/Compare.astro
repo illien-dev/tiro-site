@@ -1,0 +1,75 @@
+---
+import type { Dict } from '../i18n';
+import SectionTitle from './SectionTitle.astro';
+
+interface Props { t: Dict }
+const { t } = Astro.props;
+const c = t.compare;
+---
+
+<section class="s wrap" id="compare" aria-labelledby="h-c">
+  <SectionTitle id="h-c" text={c.title} />
+  <div class="cmpwrap rv" tabindex="0" role="region" aria-label={c.tableLabel}>
+    <table class="cmp">
+      <thead><tr><th scope="col"><span class="sr">{c.question}</span></th>{c.cols.map((col, i) => <th scope="col" class:list={{ t: i === 0 }}>{col}</th>)}</tr></thead>
+      <tbody>
+        {c.rows.map((r) => <tr><th scope="row">{r.h}</th>{r.cells.map((cell, i) => <td class:list={{ t: i === 0 }}>{cell}</td>)}</tr>)}
+      </tbody>
+    </table>
+  </div>
+  <div class="legend-row"><span aria-hidden="true">{c.drag}</span></div>
+  <div class="alt">
+    <h3 class="rv">{c.altTitle}</h3>
+    <div class="rv">
+      <p>{c.altP}</p>
+      <p class="checked" set:html={c.checkedHtml} />
+    </div>
+  </div>
+</section>
+
+<style>
+  .cmpwrap{margin-top:clamp(32px,4vw,52px);overflow-x:auto;background:var(--bg);border-radius:var(--r-tile);overscroll-behavior-x:contain}
+  .cmpwrap.can-drag{cursor:grab}
+  .cmpwrap.dragging{cursor:grabbing;user-select:none}
+  .cmp{border-collapse:separate;border-spacing:0;width:100%;min-width:920px;font-size:.95rem;font-variant-numeric:tabular-nums}
+  .cmp th,.cmp td{padding:16px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  .cmp thead th{font:700 1.1rem/1.1 var(--f-display);letter-spacing:-.03em;border-bottom:1px solid var(--line-2);padding-top:20px}
+  .cmp tbody th{font:500 .76rem/1.5 var(--f-mono);color:var(--soft);text-transform:uppercase;letter-spacing:.05em;width:15%;position:sticky;left:0;background:var(--bg);z-index:1}
+  .cmp thead th:first-child{position:sticky;left:0;background:var(--bg);z-index:1}
+  .cmp td{color:var(--muted)}
+  .cmp .t{background:var(--tiro-col);color:var(--tiro-fg);font-weight:500}
+  .cmp thead .t{border-radius:18px 18px 0 0;color:var(--tiro-fg)}
+  .cmp tbody tr:last-child .t{border-radius:0 0 18px 18px}
+  .cmp .t{border-bottom-color:rgba(248,250,253,.12)}
+  .legend-row{display:none;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font:500 .78rem var(--f-mono);color:var(--muted)}
+  .legend-row.can-drag{display:flex}
+  .alt{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);margin-top:clamp(40px,5vw,64px)}
+  .alt h3{font-size:clamp(1.6rem,2.6vw,2.3rem)}
+  .alt p{color:var(--muted);max-width:62ch}
+  .checked{margin-top:16px;font-size:.92rem;color:var(--muted)}
+  @media (max-width:900px){
+    .alt{grid-template-columns:1fr}
+  }
+</style>
+
+<script>
+  import { $ } from '../scripts/engine';
+
+  /* comparison: drag to scroll when the table is wider than its room */
+  const sc = $('.cmpwrap'), lg = $('.legend-row');
+  if (sc) {
+    let down = false, x0 = 0, l0 = 0;
+    const chk = () => { const o = sc.scrollWidth > sc.clientWidth + 12; sc.classList.toggle('can-drag', o); lg?.classList.toggle('can-drag', o); };
+    window.addEventListener('resize', chk);
+    chk();
+    document.fonts?.ready.then(chk);
+    sc.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse' || !sc.classList.contains('can-drag')) return;
+      down = true; x0 = e.clientX; l0 = sc.scrollLeft; sc.classList.add('dragging'); sc.setPointerCapture(e.pointerId);
+    });
+    sc.addEventListener('pointermove', (e) => { if (down) sc.scrollLeft = l0 - (e.clientX - x0); });
+    const up = () => { down = false; sc.classList.remove('dragging'); };
+    sc.addEventListener('pointerup', up);
+    sc.addEventListener('pointercancel', up);
+  }
+</script>

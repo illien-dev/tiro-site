@@ -1,0 +1,41 @@
+---
+/* The home page, rendered once per language from its dictionary. */
+import type { Lang } from '../i18n';
+import { dicts } from '../i18n';
+import Base from '../layouts/Base.astro';
+import { getRelease } from '../lib/release';
+import BeforeAfter from './BeforeAfter.astro';
+import Compare from './Compare.astro';
+import DotField from './DotField.astro';
+import Faq from './Faq.astro';
+import Features from './Features.astro';
+import Footer from './Footer.astro';
+import Hero from './Hero.astro';
+import HowItWorks from './HowItWorks.astro';
+import Install from './Install.astro';
+import MobileBar from './MobileBar.astro';
+import Nav from './Nav.astro';
+
+interface Props { lang: Lang }
+const t = dicts[Astro.props.lang];
+const release = await getRelease();
+---
+
+<Base t={t} release={release}>
+  <a class="skip" href="#main">{t.skip}</a>
+  <DotField />
+  <Nav t={t} />
+  <main id="main">
+    <Hero t={t} release={release} />
+    <BeforeAfter t={t} />
+    <Features t={t} />
+    <HowItWorks t={t} />
+    <Install t={t} release={release} />
+    <Compare t={t} />
+    <Faq t={t} />
+  </main>
+  <Footer t={t} release={release} />
+  <MobileBar t={t} release={release} />
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="amark" viewBox="0 0 256 256"><rect width="256" height="256" rx="56" fill="var(--a-mb)"/><g transform="translate(25.6 25.6) scale(.8)"><path fill="var(--a-mi)" d="M63 46H211L201.5 82H175.5L141.8 210H104.6L138.3 82H63A18 18 0 0 1 63 46Z"/><circle cx="69" cy="186" r="24" fill="var(--a-pri)"/></g></symbol><path id="wmpath" fill="currentColor" d="M80 0L52 0Q42.20 0 36.10-6.10Q30-12.20 30-22.40L30-78.40L5.20-78.40L5.20-99.20L30-99.20L30-130L55.20-130L55.20-99.20L82.40-99.20L82.40-78.40L55.20-78.40L55.20-26.80Q55.20-20.80 60.80-20.80L80-20.80L80 0ZM121.40 0L96.20 0L96.20-99.20L121.40-99.20L121.40 0ZM108.80-110.80Q102-110.80 97.30-115.20Q92.60-119.60 92.60-126.80Q92.60-134 97.30-138.40Q102-142.80 108.80-142.80Q115.80-142.80 120.40-138.40Q125-134 125-126.80Q125-119.60 120.40-115.20Q115.80-110.80 108.80-110.80ZM165.60 0L140.40 0L140.40-99.20L165.20-99.20L165.20-88L168.80-88Q171-94 176.10-96.80Q181.20-99.60 188-99.60L200-99.60L200-77.20L187.60-77.20Q178-77.20 171.80-72.10Q165.60-67 165.60-56.40L165.60 0ZM254.20 2.80Q239.40 2.80 227.60-3.20Q215.80-9.20 209.00-20.60Q202.20-32 202.20-48L202.20-51.20Q202.20-67.20 209.00-78.60Q215.80-90 227.60-96Q239.40-102 254.20-102Q269-102 280.80-96Q292.60-90 299.40-78.60Q306.20-67.20 306.20-51.20L306.20-48Q306.20-32 299.40-20.60Q292.60-9.20 280.80-3.20Q269 2.80 254.20 2.80ZM254.20-19.60Q265.80-19.60 273.40-27.10Q281-34.60 281-48.60L281-50.60Q281-64.60 273.50-72.10Q266-79.60 254.20-79.60Q242.60-79.60 235.00-72.10Q227.40-64.60 227.40-50.60L227.40-48.60Q227.40-34.60 235.00-27.10Q242.60-19.60 254.20-19.60Z"/></defs></svg>
+</Base>

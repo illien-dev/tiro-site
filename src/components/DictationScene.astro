@@ -1,0 +1,156 @@
+---
+/* The hero scene: a desktop with an email being written, one dictation start to finish. */
+import type { Dict } from '../i18n';
+
+interface Props { t: Dict }
+const { t } = Astro.props;
+const a = t.app;
+---
+
+<div class="stage" id="display">
+  <div class="scene" id="scene" aria-hidden="true">
+    <div class="desk" id="desk">
+      <div class="mail">
+        <div class="bar"><span>{a.newMessage}</span><span class="ctl"><svg viewBox="0 0 132 34"><path d="M17 17h10M61 12h10v10H61zM105 12l10 10M115 12l-10 10" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></span></div>
+        <div class="row"><span>{a.to}</span><span>{a.address}</span></div>
+        <div class="row"><span>{a.subject}</span><span>{a.meeting}</span></div>
+        <div class="body"><p>{a.greeting}</p><p><span id="mailTxt"></span><i class="caret2"></i></p></div>
+      </div>
+      <div class="wg app" id="wg">
+        <div class="wl" id="wl"><div class="wl-clip" id="wlClip"><div class="wl-flow" id="wlFlow"></div><div class="wl-fade"></div></div></div>
+        <div class="pill" id="pill"><svg class="amk" width="20" height="20"><use href="#amark"/></svg><canvas width="93" height="21" data-mx="hero"></canvas><span class="pt" id="pillTxt">00:00</span><span class="stop"><i></i></span></div>
+      </div>
+      <div class="rvw app" id="rv">
+        <div class="top"><b>{a.yourDictation}</b><span class="abtn">{a.changeByVoice}</span><span class="alabel">{a.clean}</span></div>
+        <div class="ta" id="rvText"></div>
+        <div class="dest">{a.insertIn}</div>
+        <div class="acts"><span class="abtn pri wide" id="rvIns">{a.insert}</span><span class="abtn out">{a.copy}</span><span class="abtn">{a.discard}</span></div>
+        <div class="alabel">{a.hint}</div>
+      </div>
+    </div>
+  </div>
+  <p class="sr">{t.hero.sceneSr}</p>
+</div>
+
+<style>
+  .stage{margin-top:clamp(24px,2.6vw,36px);position:relative}
+  .stage .scene{border-radius:var(--r-tile);border:1px solid var(--line-2)}
+  .scene{position:relative;border-radius:16px;overflow:hidden;background-color:var(--desk);background-image:radial-gradient(circle,var(--desk-dot) 1.3px,transparent 1.6px);background-size:18px 18px;background-position:9px 9px;aspect-ratio:1000/400;min-width:0}
+  .desk{position:absolute;left:0;top:0;width:1000px;height:400px;transform-origin:0 0;transform:scale(var(--k,1))}
+  .mail{position:absolute;left:60px;top:22px;width:700px;height:270px;background:var(--m-bg);border:1px solid var(--m-bor);border-radius:10px;box-shadow:var(--win-shadow);color:var(--m-fg);overflow:hidden;font-family:"Segoe UI",-apple-system,system-ui,Inter,sans-serif;letter-spacing:0}
+  .mail .bar{height:34px;display:flex;align-items:center;padding-left:14px;font-size:12px;background:var(--m-bar);border-bottom:1px solid var(--m-bor)}
+  .mail .ctl{margin-left:auto;display:flex}
+  .mail .ctl svg{width:44px;height:34px;color:var(--m-mut)}
+  .mail .row{display:flex;gap:12px;padding:9px 16px;border-bottom:1px solid var(--m-bor);font-size:13px}
+  .mail .row span:first-child{color:var(--m-mut);width:54px}
+  .mail .body{padding:14px 16px;font-size:14.5px;line-height:1.6;cursor:text}
+  .mail .body p{margin:0 0 10px}
+  #mailTxt{border-radius:3px;transition:background 1.2s,color 1.2s}
+  #mailTxt.land{background:var(--lime);color:var(--ink);transition:none}
+  .caret2{display:inline-block;width:1.5px;height:1.2em;background:var(--m-fg);vertical-align:-.22em;margin-left:1px;animation:blink 1.06s steps(1) infinite}
+  .scene .wg,.scene .rvw{opacity:0;transform:translateY(10px);transition:opacity .35s var(--ease),transform .45s var(--ease)}
+  .scene .wg.on,.scene .rvw.on{opacity:1;transform:none}
+  .scene .rvw{position:absolute;left:480px;top:34px}
+  #mailTxt.out{opacity:0;transition:opacity .6s var(--ease)}
+  :global(html.seek) .scene :global(*){transition:none!important}
+  @media (max-width:1000px){
+    .scene{aspect-ratio:760/440}
+    .desk{width:760px;height:440px}
+    .mail{left:36px;top:22px;width:560px;height:300px}
+    .scene .rvw{left:150px;top:52px}
+  }
+  @media (max-width:700px){
+    .scene{aspect-ratio:460/560}
+    .desk{width:460px;height:560px}
+    .mail{left:14px;top:14px;width:432px;height:300px}
+    .scene .rvw{left:0;top:120px}
+  }
+</style>
+
+<script>
+  import { $, $$, R, advance, after, copy, dev, fmtClock, onBoot, onFrame, onPause, onResize, st } from '../scripts/engine';
+  import { parseRaw, type Word } from '../scripts/examples';
+  import { fitScene } from '../scripts/fit';
+  import { addMatrix } from '../scripts/matrix';
+
+  const EX = copy.examples;
+  const WD = 210;
+  const hero = { i: 0, t: 0, step: 0, spoken: 0, gen: 0, words: [] as Word[], speaking: false, vis: true };
+  const stage = $('#display')!, scene = $('#scene')!, desk = $('#desk')!;
+  const wg = $('#wg')!, pillEl = $('#pill')!, pillTxt = $('#pillTxt')!, wl = $('#wl')!, wlFlow = $('#wlFlow')!, wlClip = $('#wlClip')!;
+  const rvw = $('#rv')!, rvText = $('#rvText')!, rvIns = $('#rvIns')!, mailTxt = $('#mailTxt')!;
+
+  function heroTimes() { const N = hero.words.length, T0 = 500, tS = T0 + 450; return { T0, tS, tE: tS + N * WD + 300 }; }
+  function heroWords() { hero.words = parseRaw(EX[hero.i]!.raw); }
+  function setPill(n: number) {
+    pillEl.classList.toggle('fin', n > 0);
+    pillTxt.textContent = n === 0 ? '00:00' : n === 1 ? copy.transcribing : copy.polishing;
+  }
+  function liveLines() {
+    const n = Math.max(1, Math.round(wlFlow.offsetHeight / 20));
+    wlClip.style.height = Math.min(3, n) * 20 + 'px';
+    wlFlow.style.transform = `translateY(${-Math.max(0, n - 3) * 20}px)`;
+    wl.classList.toggle('more', n > 3);
+  }
+  function sceneReset() {
+    wg.classList.remove('on'); rvw.classList.remove('on'); rvIns.classList.remove('hov', 'prs');
+    wlFlow.innerHTML = ''; wlFlow.style.transform = ''; wlClip.style.height = '20px'; wl.classList.remove('more');
+    setPill(0); mailTxt.textContent = ''; mailTxt.classList.remove('land', 'out');
+  }
+  function heroStart(i: number) { hero.gen++; hero.i = i; hero.t = 0; hero.step = 0; hero.spoken = 0; hero.speaking = false; sceneReset(); heroWords(); }
+  /* the review window with the clean text: what the scene shows without motion */
+  function heroStatic() {
+    hero.gen++; sceneReset(); heroWords();
+    rvText.textContent = EX[hero.i]!.clean; rvw.classList.add('on'); hero.step = 99;
+  }
+  /* the live card: each word comes in unsettled, the ones before it settle */
+  function heroSpeak(k: number) {
+    const s = document.createElement('span');
+    s.className = 'in'; s.textContent = hero.words[k]!.w; wlFlow.appendChild(s);
+    const sp = wlFlow.children;
+    for (let q = 0; q < sp.length - 2; q++) sp[q]!.classList.add('st');
+    liveLines();
+  }
+  function heroTick(dt: number) {
+    if (hero.step === 99) return;
+    hero.t += dt;
+    const t = hero.t, N = hero.words.length, q = heroTimes(), tE = q.tE, gen = hero.gen, clean = EX[hero.i]!.clean;
+    if (hero.step === 0 && t >= q.T0) { wg.classList.add('on'); setPill(0); hero.step = 1; }
+    while (hero.step === 1 && hero.spoken < N && t >= q.tS + hero.spoken * WD) heroSpeak(hero.spoken++);
+    if (hero.step === 1) pillTxt.textContent = fmtClock(t - q.T0);
+    hero.speaking = hero.step === 1 && t >= q.tS - 100 && t < tE - 150;
+    if (hero.step === 1 && t >= tE) { setPill(1); for (const s of $$('span', wlFlow)) s.classList.add('st'); hero.step = 2; }
+    if (hero.step === 2 && t >= tE + 650) { setPill(2); hero.step = 3; }
+    if (hero.step === 3 && t >= tE + 1700) { wg.classList.remove('on'); rvText.textContent = clean; rvw.classList.add('on'); hero.step = 5; }
+    if (hero.step === 5 && t >= tE + 3550) { rvIns.classList.add('hov'); hero.step = 6; }
+    if (hero.step === 6 && t >= tE + 4000) { rvIns.classList.add('prs'); hero.step = 7; }
+    if (hero.step === 7 && t >= tE + 4200) {
+      rvw.classList.remove('on'); rvIns.classList.remove('hov', 'prs');
+      mailTxt.textContent = clean; mailTxt.classList.add('land');
+      after(80, () => { if (hero.gen === gen) mailTxt.classList.remove('land'); });
+      hero.step = 8;
+    }
+    if (hero.step === 8 && t >= tE + 4200 + 3400) { mailTxt.classList.add('out'); hero.step = 9; }
+    if (hero.step === 9 && t >= tE + 4200 + 3400 + 700) heroStart((hero.i + 1) % 3);
+  }
+
+  const mx = $<HTMLCanvasElement>('canvas[data-mx=hero]', scene);
+  if (mx) addMatrix(mx, () => hero.speaking, () => wg.classList.contains('on'));
+
+  /* the scene only plays while it is on screen */
+  if ('IntersectionObserver' in window) new IntersectionObserver((es) => { for (const e of es) hero.vis = e.isIntersecting; }).observe(stage);
+  onFrame((dt, running) => { if (running && hero.vis) heroTick(dt); });
+  onPause((p) => { if (p) heroStatic(); else heroStart(hero.i); });
+  onResize((changed) => { fitScene(scene, desk); if (changed) { if (st.paused) heroStatic(); else heroStart(hero.i); } });
+
+  fitScene(scene, desk);
+  heroStatic();
+  onBoot(() => {
+    fitScene(scene, desk);
+    if (dev.at != null) {
+      st.paused = false; R.classList.remove('still'); R.classList.add('motion', 'seek');
+      heroStart(dev.ex); advance(dev.at);
+    } else if (st.paused) heroStatic();
+    else { heroStart(0); hero.t = 300; }
+  });
+</script>

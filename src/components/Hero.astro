@@ -1,0 +1,60 @@
+---
+import type { Dict } from '../i18n';
+import { capsHtml, RELEASES_LATEST } from '../i18n/html';
+import type { Release } from '../lib/release';
+import DictationScene from './DictationScene.astro';
+import DownloadButton from './DownloadButton.astro';
+
+interface Props { t: Dict; release: Release }
+const { t, release } = Astro.props;
+/* before the system is known, both shortcuts are shown */
+const keys = capsHtml(t.client.keys.win) + '<span class="or">Mac</span>' + capsHtml(t.client.keys.mac);
+---
+
+<section class="hero wrap" id="top" aria-labelledby="h1">
+  <div class="hero-grid">
+    <h1 id="h1">{t.hero.h1}</h1>
+    <div class="hero-side">
+      <p class="lead">{t.hero.lead}</p>
+      <div class="cta" id="heroCta">
+        <DownloadButton t={t} release={release} />
+        <a class="sublink" href={RELEASES_LATEST}>{t.allDownloads} <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      <div class="keys-row">{t.hero.press} <span class="keys" data-keys set:html={keys} /> {t.hero.andTalk}</div>
+      <p class="mono facts" set:html={t.hero.facts.join('<i></i>')} />
+    </div>
+  </div>
+  <DictationScene t={t} />
+</section>
+
+<style>
+  .hero{padding-top:clamp(92px,11vh,116px);padding-bottom:clamp(40px,6vw,80px)}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:end}
+  .hero h1{font-size:clamp(2.6rem,4.6vw,4.3rem);line-height:.92}
+  .lead{font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--fg);max-width:40ch;margin-bottom:22px}
+  .sublink{font-weight:600;font-size:.95rem;white-space:nowrap}
+  .sublink .arr{display:inline-block;transition:transform .35s var(--ease)}
+  .sublink:hover .arr{transform:translateX(4px)}
+  .keys-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;color:var(--muted);font-size:.95rem}
+  .facts{margin-top:18px;color:var(--muted)}
+  .facts :global(i){display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;margin:0 9px 2px;font-style:normal}
+  .hero-side{position:relative;isolation:isolate}
+  .hero-side::before{content:"";position:absolute;inset:-18px -22px;background:var(--bg);border-radius:24px;z-index:-1}
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;align-items:start}
+  }
+  @media (max-width:700px){
+    .hero{padding-top:88px}
+  }
+</style>
+
+<script>
+  import { $$, copy } from '../scripts/engine';
+  import { OS } from '../scripts/os';
+
+  /* the shortcut, for the visitor's system */
+  if (OS !== 'other') {
+    const html = copy.keys[OS].map((k) => `<kbd>${k}</kbd>`).join('<span class="plus" aria-hidden="true">+</span>');
+    for (const k of $$('[data-keys]')) k.innerHTML = html;
+  }
+</script>

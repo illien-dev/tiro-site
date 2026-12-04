@@ -1,0 +1,135 @@
+/* Tailwind without preflight: b4 carries its own reset, and preflight would shift it. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "./app-ui.css";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+/* brand tokens (brand/tokens.json) */
+@theme {
+  --color-lime: #cfe05a;
+  --color-lime-ui: #e6ef9a;
+  --color-ink: #14161a;
+  --color-paper: #f8fafd;
+  --color-lime-dark: #6f7d12;
+}
+/* the families Astro's Fonts API registers (astro.config.mjs) */
+@theme inline {
+  --font-display: var(--astro-font-grotesk);
+  --font-text: var(--astro-font-inter);
+  --font-mono: var(--astro-font-mono);
+}
+
+:root{
+  --lime:var(--color-lime);--lime-ui:var(--color-lime-ui);--ink:var(--color-ink);--paper:var(--color-paper);--lime-dark:var(--color-lime-dark);
+  --f-display:var(--astro-font-grotesk,"Space Grotesk",ui-sans-serif,sans-serif);
+  --f-text:var(--astro-font-inter,Inter,ui-sans-serif,system-ui,sans-serif);
+  --f-mono:var(--astro-font-mono,"JetBrains Mono",ui-monospace,monospace);
+  --r-tile:22px;--r-sm:12px;
+  --wrap:1240px;--pad:clamp(20px,4vw,48px);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#14161a;--fg:#f8fafd;--muted:#aab1bc;--soft:#7f8794;
+  --tile:#1b1e23;--tile-2:#23272e;--line:#2e333b;--line-2:#3b414a;
+  --accent-text:#e6ef9a;--strike:#e6ef9a;--soft:#8b939f;
+  --hi-bg:#cfe05a;--hi-fg:#14161a;
+  --tiro-col:#22262c;--tiro-fg:#f8fafd;
+  --kbd-bg:#23272e;--kbd-line:#3b414a;--kbd-fg:#f8fafd;
+  --shadow:0 14px 30px -14px rgba(0,0,0,.7);
+  --ba-mark:#e6ef9a;--ba-prog:#e6ef9a;
+}
+[data-theme=light]{
+  color-scheme:light;
+  --bg:#f8fafd;--fg:#14161a;--muted:#495160;--soft:#646d7c;
+  --tile:#ffffff;--tile-2:#eef2f8;--line:#dce2eb;--line-2:#c7cfdb;
+  --accent-text:#14161a;--strike:#14161a;
+  --hi-bg:#cfe05a;--hi-fg:#14161a;
+  --tiro-col:#14161a;--tiro-fg:#f8fafd;
+  --kbd-bg:#ffffff;--kbd-line:#c7cfdb;--kbd-fg:#14161a;
+  --shadow:0 14px 30px -16px rgba(20,22,26,.35);
+  --ba-mark:#6f7d12;--ba-prog:#14161a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--f-text);overflow-x:hidden;caret-color:var(--lime);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+[data-theme=light] body{caret-color:var(--ink)}
+::selection{background:var(--lime);color:var(--ink)}
+html{scrollbar-color:var(--line-2) var(--bg)}
+::-webkit-scrollbar{width:12px;height:10px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--line-2);border-radius:99px;border:3px solid var(--bg)}
+:focus-visible{outline:2px solid var(--fg);outline-offset:3px;border-radius:6px}
+[data-theme=dark] :focus-visible{outline-color:var(--lime-ui)}
+a{color:inherit;text-decoration-line:underline;text-decoration-style:dotted;text-decoration-thickness:2px;text-underline-offset:.28em;transition:text-underline-offset .3s var(--ease),color .2s}
+a:hover{text-underline-offset:.42em;color:var(--accent-text)}
+[data-theme=light] a:hover{text-decoration-style:solid}
+button{font:inherit;color:inherit;cursor:pointer}
+summary,label,[role=button]{cursor:pointer}
+img,svg{display:block}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--lime);color:var(--ink);padding:10px 16px;border-radius:10px;font-weight:600;transition:top .2s}
+.skip:focus{top:12px}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
+.mono{font-family:var(--f-mono);font-size:.8125rem;letter-spacing:0;font-variant-numeric:tabular-nums}
+.display,h1,h2,h3{font-family:var(--f-display);font-weight:700;letter-spacing:-.045em;line-height:1;text-transform:lowercase;margin:0;text-wrap:balance}
+p{margin:0}
+main,footer{position:relative}
+main{z-index:2}
+
+/* buttons (DownloadButton, and the ghost links beside it) */
+.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;border-radius:16px;padding:16px 22px;font-weight:600;font-size:1rem;line-height:1.1;border:1px solid transparent;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .2s,color .2s;position:relative}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn:active{transform:translateY(0)}
+.btn.primary{background:var(--lime);color:var(--ink)}
+.btn.primary:hover{color:var(--ink);box-shadow:0 14px 26px -12px rgba(207,224,90,.0),var(--shadow)}
+.btn .os{display:grid;place-items:center;width:20px;height:20px;flex:none;transition:transform .45s var(--ease)}
+.btn .os svg{width:100%;height:100%}
+.btn.primary:hover .os{transform:translateY(-1px) scale(1.08)}
+.btn .meta{font:500 .75rem/1 var(--f-mono);opacity:.78;margin-left:2px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.btn .meta:empty{display:none}
+.btn.ghost{border-color:var(--line-2);color:var(--fg);background:var(--bg)}
+.btn.ghost:hover{background:var(--tile-2);color:var(--fg)}
+.btn.ghost .arr{transition:transform .35s var(--ease)}
+.btn.ghost:hover .arr{transform:translateX(4px)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-bottom:20px}
+
+/* the dotted plus that turns into a lit cross: FAQ answers and "More shortcuts" */
+.pm{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line-2);position:relative;transition:transform .45s var(--ease),background .2s,border-color .2s}
+.pm::before,.pm::after{content:"";position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px;border-radius:50%;background:var(--fg);box-shadow:0 -6px 0 var(--fg),0 6px 0 var(--fg),-6px 0 0 var(--fg),6px 0 0 var(--fg)}
+.pm::after{box-shadow:none}
+
+/* keycaps: in the hero (redrawn per OS), install and the FAQ */
+kbd{font:500 .78rem/1 var(--f-mono);display:inline-flex;align-items:center;justify-content:center;min-width:2.3em;padding:7px 9px;border-radius:9px;background:var(--kbd-bg);border:1px solid var(--kbd-line);color:var(--kbd-fg);box-shadow:0 2px 4px -1px rgba(0,0,0,.25);transition:transform .2s var(--ease)}
+.keys{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px}
+.keys .plus{color:var(--soft);font:500 .75rem var(--f-mono)}
+.keys:hover kbd{transform:translateY(1px)}
+.keys .or{color:var(--soft);font:500 .75rem var(--f-mono);margin:0 6px}
+code{font:500 .85em var(--f-mono);background:var(--tile-2);padding:2px 6px;border-radius:6px}
+
+/* sections */
+section.s{padding-block:clamp(72px,10vw,140px)}
+.s h2{font-size:clamp(2.3rem,5.4vw,4.75rem);line-height:.96;max-width:18ch;margin-bottom:clamp(20px,2.6vw,32px)}
+.s h2 .w{display:inline-block;transition:opacity .55s var(--ease)}
+.s h2.pending .w{opacity:0;transition:none}
+.intro{font-size:clamp(1.05rem,1.3vw,1.18rem);max-width:62ch;color:var(--muted)}
+.intro strong{color:var(--fg);font-weight:600}
+.rv{transition:opacity .8s var(--ease),transform .9s var(--ease)}
+html.motion .rv.pre{opacity:0;transform:translateY(26px)}
+.note-line{margin-top:22px;color:var(--muted);max-width:62ch}
+@keyframes blink{50%{opacity:0}}
+
+/* text blocks are cut out of the dot field so the scan never runs under words */
+.intro,.note-line,.stay>*,.olist,.alt>*,.legend-row,.lead,.keys-row,.facts,.settings-line{background:var(--bg)}
+.first .olist,.first .settings-line{background:transparent}
+
+@media (max-width:700px){
+  body{font-size:16px}
+  .cta .btn{flex:1 1 auto;justify-content:center}
+}
+html.still *,html.still *::before,html.still *::after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}

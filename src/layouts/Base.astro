@@ -1,0 +1,88 @@
+---
+import { Font } from 'astro:assets';
+import '../styles/global.css';
+import type { Dict } from '../i18n';
+import { dicts } from '../i18n';
+import { REPO } from '../i18n/html';
+import type { Release } from '../lib/release';
+
+interface Props {
+  t: Dict;
+  release: Release;
+}
+const { t, release } = Astro.props;
+const site = Astro.site ?? new URL('https://tiro.illien.dev');
+const abs = (path: string) => new URL(path, site).href;
+const canonical = abs(t.path);
+const ogImage = abs('/og-image.png');
+/** JSON safe inside a script element. */
+const json = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Tiro',
+  description: t.meta.description,
+  url: canonical,
+  inLanguage: t.lang,
+  operatingSystem: 'Windows 10, Windows 11, macOS 14',
+  applicationCategory: 'UtilitiesApplication',
+  softwareVersion: release.version,
+  downloadUrl: release.latest,
+  license: 'https://www.gnu.org/licenses/agpl-3.0.html',
+  codeRepository: REPO,
+  image: ogImage,
+  offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+};
+
+/* Theme before first paint: the saved choice, else the system's. Dev builds also read ?theme=. */
+const themeScript = `(function(){var d=document.documentElement,t=${import.meta.env.DEV ? "new URLSearchParams(location.search).get('theme')" : 'null'};if(!t){try{t=localStorage.getItem('tiro-theme')}catch(e){}}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.setAttribute('data-theme',t);d.classList.add('js')})()`;
+---
+
+<!doctype html>
+<html lang={t.lang} data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline set:html={themeScript} />
+    <title>{t.meta.title}</title>
+    <meta name="description" content={t.meta.description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={abs(dicts.en.path)} />
+    <link rel="alternate" hreflang="es" href={abs(dicts.es.path)} />
+    <link rel="alternate" hreflang="x-default" href={abs('/')} />
+
+    <Font cssVariable="--astro-font-grotesk" preload={[{ weight: 700 }]} />
+    <Font cssVariable="--astro-font-inter" />
+    <Font cssVariable="--astro-font-mono" />
+
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#f8fafd" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tiro" />
+    <meta property="og:title" content={t.meta.title} />
+    <meta property="og:description" content={t.meta.description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={t.ogLocale} />
+    <meta property="og:locale:alternate" content={t.lang === 'en' ? dicts.es.ogLocale : dicts.en.ogLocale} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t.meta.title} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={t.meta.title} />
+    <meta name="twitter:description" content={t.meta.description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <script type="application/ld+json" set:html={json(jsonLd)} />
+  </head>
+  <body>
+    <slot />
+    <script type="application/json" id="tiro-copy" set:html={json(t.client)} />
+  </body>
+</html>

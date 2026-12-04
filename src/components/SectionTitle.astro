@@ -1,0 +1,13 @@
+---
+/* A section title, split into words that assemble from field dots as it enters the viewport. */
+interface Props { id: string; text: string }
+const { id, text } = Astro.props;
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const html = text.trim().split(/\s+/).map((w) => `<span class="w">${esc(w)}</span>`).join(' ');
+---
+
+<h2 id={id} class="dt" set:html={html} />
+
+<script>
+  import '../scripts/titles';
+</script>

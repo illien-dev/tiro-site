@@ -1,0 +1,47 @@
+---
+import type { Dict } from '../i18n';
+import { REPO } from '../i18n/html';
+import type { Release } from '../lib/release';
+import DownloadButton from './DownloadButton.astro';
+
+interface Props { t: Dict; release: Release }
+const { t, release } = Astro.props;
+---
+
+<footer id="foot">
+  <div class="wrap">
+    <svg class="dock" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M63 46H211L201.5 82H175.5L141.8 210H104.6L138.3 82H63A18 18 0 0 1 63 46Z"/><circle cx="69" cy="186" r="24" fill="#cfe05a"/></svg>
+    <div>
+      <svg class="wmbig" viewBox="5.2 -142.8 301.0 145.6" role="img" aria-label="tiro"><use href="#wmpath"/></svg>
+      <p set:html={t.footer.licenseHtml} />
+      <div class="flinks">
+        <DownloadButton t={t} release={release} />
+        <a class="btn ghost" href={REPO}>{t.footer.source} <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="fbottom mono"><span>{t.footer.tagline}</span><a href={REPO}>github.com/illien-dev/tiro</a></div>
+  </div>
+</footer>
+
+<style>
+  footer{background:var(--ink);color:var(--paper);z-index:2;margin-top:clamp(40px,6vw,80px)}
+  :global([data-theme=dark]) footer{border-top:1px solid var(--line)}
+  footer .wrap{padding-block:clamp(56px,7vw,96px) 40px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+  .dock{width:clamp(120px,16vw,200px);height:auto;color:var(--paper)}
+  footer .wmbig{width:clamp(150px,18vw,240px);height:auto;color:var(--paper);margin-bottom:24px}
+  footer p{color:#b9c0ca;max-width:62ch;font-size:.95rem}
+  footer p+p{margin-top:12px}
+  footer :global(a){color:var(--paper)}
+  footer :global(a:hover){color:var(--lime-ui)}
+  footer .btn.ghost{background:#23272e;border-color:#3b414a;color:var(--paper)}
+  footer .btn.ghost:hover{background:#2e333b;border-color:#6b7380;color:var(--paper)}
+  footer :global(:focus-visible){outline-color:var(--lime-ui)}
+  .flinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .fbottom{grid-column:1/-1;border-top:1px solid #2e333b;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#8f97a3}
+  @media (max-width:900px){
+    footer .wrap{grid-template-columns:1fr}
+  }
+  @media (max-width:700px){
+    footer .wrap{padding-bottom:110px}
+  }
+</style>

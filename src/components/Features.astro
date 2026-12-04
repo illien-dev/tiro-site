@@ -1,0 +1,312 @@
+---
+/* What you get: six tiles, four of them with crops of the real app UI drawn at the app's own size. */
+import type { Dict } from '../i18n';
+import SectionTitle from './SectionTitle.astro';
+
+interface Props { t: Dict }
+const { t } = Astro.props;
+const f = t.features, a = t.app;
+const winCtl = '<svg viewBox="0 0 132 32"><path d="M17 16h10M61 11h10v10H61zM105 11l10 10M115 11l-10 10" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>';
+const history = [
+  { text: a.historyItems[0], when: '3/12 10:42 UTC', len: '0:05', state: a.inserted, acts: true },
+  { text: a.historyItems[1], when: '3/12 10:39 UTC', len: '0:02', state: a.discarded, acts: true },
+  { text: a.historyItems[2], when: '3/12 10:31 UTC', len: '0:07', state: a.inserted, acts: false },
+];
+const vocab = [
+  { word: 'Kubernetes', hears: a.hears[0] },
+  { word: 'NSH', hears: a.hears[1] },
+];
+---
+
+<section class="s wrap" id="features" aria-labelledby="h-f">
+  <SectionTitle id="h-f" text={f.title} />
+  <p class="intro rv">{f.intro}</p>
+  <div class="bento">
+    <article class="tile lime t1 rv">
+      <h3>{f.anyApp.h}</h3>
+      <p>{f.anyApp.p}</p>
+      <div class="demo" aria-hidden="true">
+        <div class="apps">{f.anyApp.apps.map((app, i) => <span style={`--i:${i}`}>{app}</span>)}</div>
+        <div class="field-line"><span class="typer">{f.anyApp.typed}</span><span class="caret"></span></div>
+      </div>
+    </article>
+    <article class="tile t2 rv">
+      <h3>{f.live.h}</h3>
+      <p>{f.live.p}</p>
+      <div class="demo" aria-hidden="true">
+        <div class="fit" data-w="380" data-h="112"><div class="fit-in">
+          <div class="wg app wg-static">
+            <div class="wl"><div class="wl-clip" style="height:40px"><div class="wl-flow wl-loop">{f.live.words.map((w, i) => <span style={`--i:${i}`}>{w}</span>)}</div></div></div>
+            <div class="pill"><svg class="amk" width="20" height="20"><use href="#amark"/></svg><canvas width="93" height="21" data-mx="talk"></canvas><span class="pt" data-clock="talk">00:03</span><span class="stop"><i></i></span></div>
+          </div>
+        </div></div>
+      </div>
+    </article>
+    <article class="tile t3 wide rv">
+      <div class="tcopy">
+        <h3>{f.review.h}</h3>
+        <p>{f.review.p}</p>
+      </div>
+      <div class="demo" aria-hidden="true">
+        <div class="fit" data-w="840" data-h="500" data-min=".52" data-align="right"><div class="fit-in">
+          <div class="compo">
+            <div class="dwin app hist">
+              <div class="wbar"><span>Tiro</span><Fragment set:html={winCtl} /></div>
+              <div class="dmain">
+                <div class="dtitle"><span class="alabel">{a.allDictations}</span><b>{a.history}</b></div>
+                <div class="hsearch">{a.searchHistory}</div>
+                <div class="anote">{a.historyNote}</div>
+                {history.map((h) => (
+                  <div class="hent"><p>{h.text}</p><div class="arow"><span class="alabel">{h.when}</span><span class="alabel">{h.len}</span><span class="alabel">{h.state}</span>{h.acts && <><span class="sp"></span><span class="abtn">{a.copyUnpolished}</span><span class="abtn out">{a.copy}</span><span class="abtn">{a.delete}</span></>}</div></div>
+                ))}
+              </div>
+            </div>
+            <div class="rvw app front">
+              <div class="top"><b>{a.yourDictation}</b><span class="abtn">{a.changeByVoice}</span><span class="alabel">{a.clean}</span></div>
+              <div class="ta">{a.historyItems[0]}</div>
+              <div class="dest">{a.insertIn}</div>
+              <div class="acts"><span class="abtn pri wide loophov">{a.insert}</span><span class="abtn out">{a.copy}</span><span class="abtn">{a.discard}</span></div>
+              <div class="alabel">{a.hint}</div>
+            </div>
+          </div>
+        </div></div>
+      </div>
+    </article>
+    <article class="tile ink t4 wide rv">
+      <div class="tcopy">
+        <h3>{f.words.h}</h3>
+        <p>{f.words.p}</p>
+      </div>
+      <div class="demo" aria-hidden="true">
+        <div class="fit" data-w="1000" data-h="970" data-min=".5"><div class="fit-in">
+          <div class="dwin app voc">
+            <div class="wbar"><span>Tiro</span><Fragment set:html={winCtl} /></div>
+            <div class="dbody">
+              <div class="side">
+                <div class="sbrand"><svg class="amk" width="32" height="32"><use href="#amark"/></svg><b>Tiro</b></div>
+                {a.nav.map((n, i) => <div class:list={['sit', { on: i === 2 }]}><i></i><span><b>{n.title}</b><small>{n.sub}</small></span></div>)}
+                <div class="sstat"><span class="alabel">{a.status}</span><div><i class="okdot"></i><span>{a.ready}</span></div><span class="anote">{a.polishes}</span></div>
+              </div>
+              <div class="dmain">
+                <div class="dtitle"><span class="alabel">{a.yourWords}</span><b>{a.vocabulary}</b></div>
+                <div class="acard"><b>{a.dictionary}</b>
+                  <div class="anote">{a.dictionaryNote}</div>
+                  <div class="arow"><span class="afield ph" style="flex:1">{a.searchWords}</span><span class="abtn pri">{a.addWord}</span></div>
+                  <div class="dtab">
+                    <div class="th"><span class="alabel c1">{a.writtenAs}</span><span class="alabel c2">{a.mightHear}</span><span class="alabel c3">{a.whatItDoes}</span><span class="c4"></span></div>
+                    {vocab.map((v) => (
+                      <div class="tr"><span class="c1">{v.word}</span><span class="c2">{v.hears.map((h) => <span class="chip">{h}</span>)}</span><span class="c3">{a.alwaysRight}</span><span class="c4"><span class="abtn">{a.edit}</span><span class="abtn">{a.delete}</span></span></div>
+                    ))}
+                  </div>
+                </div>
+                <div class="acard"><b>{a.savedTexts}</b>
+                  <div class="anote">{a.savedNote}</div>
+                  <div class="stx">
+                    <div class="stx-l"><div class="arow" style="gap:8px"><span class="afield ph" style="flex:1">{a.search}</span><span class="abtn out">{a.new}</span></div>
+                      <div class="sitem on"><b>{a.myEmail}</b><small>{a.address}</small></div></div>
+                    <div class="stx-r">
+                      <div class="fgrp"><span class="alabel">{a.whenYouSay}</span><span class="afield">{a.myEmailPhrase}</span></div>
+                      <div class="fgrp"><span class="alabel">{a.tiroWrites}</span><span class="atext">{a.address}</span><span class="anote">{a.asIs}</span></div>
+                      <div class="fgrp" style="gap:8px"><span class="alabel">{a.howItComesOut}</span><div class="arow" style="gap:8px"><span class="saypill"><i></i><span>{a.myEmail}</span></span><svg class="aarr" viewBox="0 0 16 16"><path d="M2.5 8h10M9 4.5L12.5 8 9 11.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="aout">{a.address}</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div></div>
+      </div>
+    </article>
+    <article class="tile t5 rv">
+      <h3>{f.fix.h}</h3>
+      <p>{f.fix.p}</p>
+      <div class="demo" aria-hidden="true">
+        <div class="fit" data-w="460" data-h="392" data-min=".6"><div class="fit-in">
+          <div class="edit-compo" id="editDemo">
+            <div class="rvw app">
+              <div class="top"><b>{a.yourDictation}</b><span class="abtn e-btn">{a.changeByVoice}</span><span class="alabel">{a.clean}</span></div>
+              <div class="ta"><span>{a.editBefore}</span><span class="e-word"><span class="e-old">{a.editOld}</span><span class="e-new">{a.editNew}</span></span><span>{a.editAfter}</span></div>
+              <div class="dest e-dest"><span class="e-d0">{a.insertIn}</span><span class="e-d1">{a.sayTheChange}</span><span class="e-d2">{a.applying}</span></div>
+              <div class="acts"><span class="abtn pri wide">{a.insert}</span><span class="abtn out">{a.copy}</span><span class="abtn">{a.discard}</span></div>
+              <div class="alabel">{a.hint}</div>
+            </div>
+            <div class="wg app wg-edit"><div class="pill"><svg class="amk" width="20" height="20"><use href="#amark"/></svg><canvas width="93" height="21" data-mx="edit"></canvas><span class="pt e-pt">00:02</span><span class="stop"><i></i></span></div></div>
+          </div>
+        </div></div>
+        <div class="cmd">{f.fix.cmd}</div>
+      </div>
+    </article>
+    <article class="tile t6 rv">
+      <h3>{f.keys.h}</h3>
+      <p>{f.keys.p}</p>
+      <div class="demo keyd" aria-hidden="true">
+        <span class="cmd" style="margin:0">{f.keys.cmd}</span>
+        <kbd class="big">Enter</kbd>
+        <span class="sent"><i></i><span>{f.keys.sent}</span></span>
+        <span class="app keyrev">{a.keyDest}</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+  .bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:clamp(32px,4vw,52px)}
+  .tile{background:var(--tile);border:1px solid var(--line);border-radius:var(--r-tile);padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;gap:14px;min-height:300px;transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .3s;position:relative;overflow:hidden}
+  .tile:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--line-2)}
+  .tile h3{font-size:clamp(1.45rem,2.1vw,1.9rem);line-height:1.02}
+  .tile p{color:var(--muted);max-width:44ch}
+  .tile .demo{margin-top:auto;padding-top:18px}
+  .tile.lime{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+  .tile.lime p{color:#2e3320}
+  .tile.ink{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  :global([data-theme=dark]) .tile.ink{background:var(--tile-2);border-color:var(--line-2)}
+  .tile.ink p{color:#b9c0ca}
+  /* demo: any app */
+  .apps{display:flex;flex-wrap:wrap;gap:8px}
+  .apps span{font:500 .8rem/1 var(--f-mono);padding:9px 12px;border-radius:10px;border:1.5px solid rgba(20,22,26,.35);animation:appcycle 10s infinite;animation-delay:calc(var(--i)*2s)}
+  @keyframes appcycle{0%,1%{background:transparent;color:var(--ink)}3%,18%{background:var(--ink);color:var(--lime)}21%,100%{background:transparent;color:var(--ink)}}
+  .field-line{margin-top:12px;background:rgba(20,22,26,.08);border-radius:12px;padding:14px 16px;font:500 1rem/1.4 var(--f-text);display:flex;align-items:center;min-height:52px;overflow:hidden}
+  .typer{display:inline-block;white-space:nowrap;clip-path:inset(0 100% 0 0);animation:type 5s steps(40,end) infinite}
+  @keyframes type{0%{clip-path:inset(0 100% 0 0)}45%,88%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 0);opacity:0}}
+  .caret{display:inline-block;width:2px;height:1.2em;background:var(--ink);margin-left:2px;animation:blink 1s steps(1) infinite}
+  .t1{grid-column:span 4}.t2{grid-column:span 2}.t3{grid-column:span 6}.t4{grid-column:span 6}.t5{grid-column:span 3}.t6{grid-column:span 3}
+  .tile.wide{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,3vw,44px);align-items:center}
+  .tile.wide .tcopy{display:flex;flex-direction:column;gap:14px;align-self:start}
+  .tile.wide .demo{margin:0;padding:0}
+  /* app crops, drawn at the app's own size and scaled to fit */
+  .fit{position:relative;overflow:hidden;width:100%}
+  .fit-in{position:absolute;left:0;top:0;transform-origin:0 0}
+  .compo{position:relative;width:840px;height:500px}
+  .compo .hist{position:absolute;left:0;top:0;width:640px;height:470px}
+  .compo .front{position:absolute;right:6px;bottom:14px}
+  .dwin{background:var(--a-bg);border:1px solid var(--a-bor);border-radius:10px;box-shadow:var(--win-shadow);overflow:hidden;display:flex;flex-direction:column}
+  .wbar{height:32px;flex:none;display:flex;align-items:center;padding-left:12px;font-size:12px;color:var(--a-mfg);border-bottom:1px solid var(--a-bor)}
+  .wbar :global(svg){margin-left:auto;width:132px;height:32px;display:block}
+  .dbody{flex:1;display:flex;min-height:0}
+  .side{width:232px;flex:none;padding:20px 14px;display:flex;flex-direction:column;gap:4px;border-right:1px solid var(--a-bor)}
+  .sbrand{display:flex;align-items:center;gap:10px;padding:0 8px 16px}
+  .sbrand b{font-size:19px;font-weight:700}
+  .sit{display:flex;gap:9px;padding:9px 12px;border-radius:14px;border:1px solid transparent}
+  .sit i{width:8px;height:8px;border-radius:4px;margin-top:6px;flex:none}
+  .sit b{display:block;font-size:14px;font-weight:600;color:var(--a-mfg)}
+  .sit small{display:block;font-size:12px;line-height:16px;color:var(--a-mfg)}
+  .sit.on{background:var(--a-sec);border-color:var(--a-bor)}
+  .sit.on i{background:var(--a-pri)}
+  .sit.on b{color:var(--a-fg)}
+  .sstat{margin-top:auto;padding:12px;border-radius:14px;border:1px solid var(--a-bor);display:flex;flex-direction:column;gap:7px}
+  .sstat div{display:flex;align-items:center;gap:8px;font-size:13px}
+  .okdot{width:7px;height:7px;border-radius:4px;background:var(--a-ok);flex:none;animation:wpulse 1.8s cubic-bezier(.4,0,.6,1) infinite}
+  .dmain{flex:1;min-width:0;padding:22px 24px 28px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+  .voc{width:1000px;height:970px}
+  .voc .dmain{gap:22px}
+  .dtitle{display:flex;flex-direction:column;gap:6px}
+  .dtitle b{font-size:30px;font-weight:600;line-height:1.15}
+  .acard{padding:22px;border-radius:22px;border:1px solid var(--a-bor);background:var(--a-card);display:flex;flex-direction:column;gap:14px;flex:none}
+  .acard>b{font-size:15px;font-weight:600}
+  .afield{height:40px;padding:0 14px;border-radius:20px;background:var(--a-mut);border:1px solid var(--a-bor);display:flex;align-items:center;font-size:14px;color:var(--a-fg);min-width:0}
+  .afield.ph{color:var(--a-mfg)}
+  .arow{display:flex;align-items:center;gap:10px}
+  .dtab .th,.dtab .tr{display:flex;align-items:center;gap:12px}
+  .dtab .th{padding-bottom:8px}
+  .dtab .tr{padding:8px 0;border-top:1px solid var(--a-bor)}
+  .c1{width:170px;flex:none}.c2{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:6px}.c3{width:150px;flex:none}.c4{width:170px;flex:none;display:flex;justify-content:flex-end;gap:2px}
+  .tr .c1{font-size:14.5px;font-weight:600}
+  .tr .c3{font-size:12.5px;font-weight:500;color:var(--a-ok)}
+  .chip{height:26px;padding:0 10px;border-radius:13px;background:var(--a-sec);display:inline-flex;align-items:center;font-size:12.5px}
+  .stx{display:flex;gap:18px}
+  .stx-l{width:250px;flex:none;display:flex;flex-direction:column;gap:8px}
+  .sitem{padding:9px 12px;border-radius:14px;display:flex;flex-direction:column;gap:2px}
+  .sitem.on{background:var(--a-sec)}
+  .sitem b{font-size:14px;font-weight:600}
+  .sitem small{font-size:12.5px;color:var(--a-mfg)}
+  .stx-r{flex:1;min-width:0;padding:16px;border-radius:16px;background:var(--a-mut);display:flex;flex-direction:column;gap:14px}
+  .fgrp{display:flex;flex-direction:column;gap:6px}
+  .atext{height:110px;padding:12px;font-size:14px;border-radius:14px;background:var(--a-card);border:1px solid var(--a-bor)}
+  .saypill{height:30px;padding:0 12px;border-radius:15px;background:var(--w-bg);color:var(--w-fg);display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600}
+  .saypill i{width:6px;height:6px;border-radius:3px;background:currentColor}
+  .aarr{width:16px;height:16px;color:var(--a-mfg)}
+  .aout{padding:12px;border-radius:14px;background:var(--a-card);border:1px solid var(--a-bor);font-size:14.5px;line-height:21px}
+  .hsearch{height:44px;padding:0 16px;border-radius:22px;background:var(--a-mut);border:1px solid var(--a-bor);display:flex;align-items:center;font-size:14px;color:var(--a-mfg);flex:none}
+  .hent{padding:16px;border-radius:18px;border:1px solid var(--a-bor);background:var(--a-card);display:flex;flex-direction:column;gap:10px;flex:none}
+  .hent p{margin:0;font-size:14px;line-height:21px;color:var(--a-fg)!important;max-width:none}
+  .hent .arow{gap:12px;flex-wrap:wrap}
+  .sp{flex:1}
+  .loophov{animation:loophov 5s infinite}
+  @keyframes loophov{0%,55%{background:var(--a-pri);transform:none}62%,74%{background:var(--a-prih);transform:translateY(-1px)}78%{background:var(--a-prih);transform:scale(.96)}84%,100%{background:var(--a-pri);transform:none}}
+  /* widget crops */
+  .wg-static,.wg-edit{position:relative;left:auto;bottom:auto;margin:0;width:380px;padding:6px 0 14px}
+  .wg-edit{position:absolute;left:0;bottom:0;padding:0}
+  .wl-loop span{opacity:0;animation:wloop 7s infinite;animation-delay:calc(var(--i)*.3s)}
+  @keyframes wloop{0%{opacity:0;transform:translateY(5px);color:var(--w-mut)}4%{opacity:1;transform:none;color:var(--w-mut)}12%,90%{opacity:1;transform:none;color:var(--w-fg)}96%,100%{opacity:0;color:var(--w-fg)}}
+  /* spoken edit */
+  .edit-compo{position:relative;width:460px;height:392px}
+  .e-word{display:inline}
+  .e-new{display:none;border-radius:4px;padding:0 2px;margin:0 -2px;transition:background 1.6s .9s,color 1.6s .9s}
+  .e-dest>span{display:none}
+  .edit-compo .e-d0{display:inline}
+  .edit-compo.st1 .e-d0,.edit-compo.st2 .e-d0{display:none}
+  .edit-compo.st1 .e-d1,.edit-compo.st2 .e-d2{display:inline}
+  .edit-compo.st1 .e-btn,.edit-compo.st2 .e-btn{visibility:hidden}
+  .edit-compo.st3 .e-old{display:none}
+  .edit-compo.st3 .e-new{display:inline;background:var(--a-pri);color:var(--a-prifg);animation:wword .3s var(--ease) both}
+  .edit-compo.st3.st3b .e-new{background:transparent;color:inherit}
+  .edit-compo .wg-edit{opacity:0;transform:translateY(10px);transition:opacity .3s var(--ease),transform .4s var(--ease)}
+  .edit-compo.st1 .wg-edit,.edit-compo.st2 .wg-edit{opacity:1;transform:none}
+  .keyrev{flex-basis:100%;font-size:12.5px;color:var(--a-mfg)!important;background:var(--a-pop);border:1px solid var(--a-bor);border-radius:12px;padding:10px 12px;margin-top:6px}
+  /* demo: keys */
+  .keyd{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .keyd .big{font-size:1rem;padding:14px 22px;border-radius:13px;animation:press 3.6s infinite}
+  @keyframes press{0%,40%{transform:none}46%{transform:translateY(3px) scale(.95)}54%,100%{transform:none}}
+  .sent{font:500 .8rem var(--f-mono);color:var(--muted);display:flex;align-items:center;gap:8px;opacity:0;animation:sent 3.6s infinite}
+  .sent i{width:8px;height:8px;border-radius:50%;background:var(--fg)}
+  @keyframes sent{0%,46%{opacity:0;transform:translateX(-8px)}56%,90%{opacity:1;transform:none}100%{opacity:0}}
+  @media (max-width:900px){
+    .t1,.t2,.t3,.t4,.t5,.t6{grid-column:span 6}
+    .tile.wide{grid-template-columns:1fr}
+    .tile{min-height:0}
+  }
+  @media (max-width:700px){
+    .side{display:none}
+  }
+  :global(html.still) .wl-loop span{opacity:1!important}
+  @media (prefers-reduced-motion:reduce){
+    .typer{clip-path:none}
+    .wl-loop span{opacity:1}
+    .sent{opacity:1}
+  }
+</style>
+
+<script>
+  import { $, fmtClock, onBoot, onFrame, onResize, st } from '../scripts/engine';
+  import { copy } from '../scripts/engine';
+  import { fitAll } from '../scripts/fit';
+  import { addMatrix } from '../scripts/matrix';
+
+  /* the spoken edit, on the clock: review, then the change is said, applied, and shown */
+  const editEl = $('#editDemo'), ePt = editEl && $('.e-pt', editEl), ePill = editEl && $('.pill', editEl), talkClock = $('[data-clock=talk]');
+  let editSt = -1;
+  function tickDemos() {
+    const ph = st.clock % 9600, s = ph < 2200 ? 0 : ph < 5200 ? 1 : ph < 6400 ? 2 : 3;
+    if (editEl && ePt && ePill) {
+      if (s !== editSt) {
+        editSt = s;
+        editEl.classList.remove('st0', 'st1', 'st2', 'st3', 'st3b');
+        editEl.classList.add('st' + s);
+        ePill.classList.toggle('fin', s === 2);
+        if (s === 2) ePt.textContent = copy.polishing;
+      }
+      if (s === 1) ePt.textContent = fmtClock(ph - 2200);
+      if (s === 3 && ph > 7000) editEl.classList.add('st3b');
+    }
+    if (talkClock) talkClock.textContent = fmtClock((st.clock % 7000) + 3000);
+  }
+
+  const talk = $<HTMLCanvasElement>('canvas[data-mx=talk]'), edit = $<HTMLCanvasElement>('canvas[data-mx=edit]');
+  if (talk) addMatrix(talk, () => st.clock % 7000 < 4200);
+  if (edit) addMatrix(edit, () => editSt === 1);
+  onFrame(tickDemos);
+
+  fitAll();
+  onResize(() => fitAll());
+  onBoot(fitAll);
+</script>

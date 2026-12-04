@@ -1,0 +1,13 @@
+# Tiro
+
+> Tiro is free, open source (AGPL-3.0) voice typing for Windows and Mac: press a shortcut, talk, and clean text is written where the cursor is, in any app, with everything running on your own computer.
+
+## Pages
+
+- [Tiro: voice typing for Windows and Mac](https://tiro.illien.dev/): what Tiro does, before/after examples, features, how it works, install, comparison and FAQ (English)
+- [Tiro: dictado por voz para Windows y Mac](https://tiro.illien.dev/es/): the same page in Spanish
+
+## Source
+
+- [illien-dev/tiro on GitHub](https://github.com/illien-dev/tiro): source code, issues and releases
+- [Latest release](https://github.com/illien-dev/tiro/releases/latest): the Windows installer (-setup.exe) and the macOS app (-macos.zip)

@@ -1,0 +1,30 @@
+---
+/* On phones, a download bar rises once the hero's button has scrolled away, until the footer arrives. */
+import type { Dict } from '../i18n';
+import type { Release } from '../lib/release';
+import DownloadButton from './DownloadButton.astro';
+
+interface Props { t: Dict; release: Release }
+const { t, release } = Astro.props;
+---
+
+<div class="mbar" id="mbar"><DownloadButton t={t} release={release} /></div>
+
+<style>
+  .mbar{display:none}
+  @media (max-width:700px){
+    .mbar{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:55;transform:translateY(140%);transition:transform .5s var(--ease)}
+    .mbar.show{transform:none}
+    .mbar :global(.btn){width:100%;justify-content:center;box-shadow:var(--shadow)}
+  }
+</style>
+
+<script>
+  const bar = document.getElementById('mbar'), cta = document.getElementById('heroCta'), foot = document.getElementById('foot');
+  if (bar && cta && foot) {
+    const upd = () => bar.classList.toggle('show', cta.getBoundingClientRect().bottom < 0 && foot.getBoundingClientRect().top > window.innerHeight);
+    window.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  }
+</script>

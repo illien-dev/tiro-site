@@ -1,0 +1,16 @@
+---
+/* The page's ground: one canvas dot grid, and above everything the particle layer the titles assemble on. */
+---
+
+<canvas id="field" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<style>
+  #field,#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+  #field{z-index:0}
+  #fx{z-index:30}
+</style>
+
+<script>
+  import '../scripts/engine';
+</script>
