@@ -1,0 +1,69 @@
+{
+  "name": "Tiro site",
+  "repo": "illien-dev/tiro-site",
+  "defaultBranch": "main",
+  "purpose": "is the product page of Tiro at tiro.illien.dev: it shows what Tiro does, why it is safe and how to install it, in English and Spanish.",
+  "shipped": [
+    "src/**",
+    "public/**",
+    "astro.config.mjs",
+    "package.json"
+  ],
+  "issueFirst": true,
+  "measured": {
+    "enabled": true,
+    "types": [
+      "feat",
+      "fix",
+      "perf"
+    ],
+    "methods": [
+      "A change to pages: `npm run build`, `npm run serve:dist` and `npm run measure` (Unlighthouse) on main and on your branch; give the four Lighthouse scores of / and /es/ for both.",
+      "A change to text meant for search: `eco.py audit` placements before and after, from the eco-site skill."
+    ]
+  },
+  "commands": [
+    "npm ci",
+    "npx astro check",
+    "npm run build"
+  ],
+  "ci": {
+    "requiredChecks": [
+      "Build"
+    ]
+  },
+  "release": {
+    "kind": "none",
+    "versionFiles": [],
+    "build": [],
+    "buildSecrets": [],
+    "npmPrepare": [],
+    "finish": []
+  },
+  "standard": 1,
+  "branch": {
+    "types": [
+      "feat",
+      "fix",
+      "perf",
+      "refactor",
+      "docs",
+      "test",
+      "build",
+      "ci",
+      "chore",
+      "style",
+      "revert"
+    ],
+    "maxWords": 5
+  },
+  "title": {
+    "max": 72
+  },
+  "releaseTypes": [
+    "feat",
+    "fix",
+    "perf",
+    "revert"
+  ]
+}

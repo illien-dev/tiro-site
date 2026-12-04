@@ -1,0 +1,9 @@
+- `CONTRIBUTING.md` - branches, PR format and limits; load the `uncontributing` skill before a branch, commit, issue or PR.
+- `PRODUCT.md` and `.impeccable/surfaces/` - product truth and the approved design contract; read before changing copy, look or motion.
+- Copy lives in `src/i18n/en.ts` and `src/i18n/es.ts` as paired translations: a change to one goes to the other.
+- Changes to look or motion are the owner's call: the design is approved.
+- Tiro only writes live dictation: never promise meetings, audio file transcription or an assistant.
+- `.eco/site/` holds the SEO research and keyword map; keep the primaries' placements when editing titles, headings or the lead (`eco.py audit`).
+- Measure Lighthouse with `npm run build`, `npm run serve:dist` in the background, then `npm run measure`; Kaspersky on the owner's machine injects scripts into local pages, which `unlighthouse.config.ts` blocks.
+- Cloudflare builds this repo alone on every push to `main`: never read files outside it at build time.
+- Start the dev server with `astro dev --background`; manage it with `astro dev stop`, `status` and `logs`.
