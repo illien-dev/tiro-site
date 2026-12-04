@@ -4,8 +4,8 @@
 
 ## Pages
 
-- [Tiro: voice typing for Windows and Mac](https://tiro.illien.dev/): what Tiro does, before/after examples, features, how it works, install, comparison and FAQ (English)
-- [Tiro: dictado por voz para Windows y Mac](https://tiro.illien.dev/es/): the same page in Spanish
+- [Free dictation software for Windows and Mac | Tiro](https://tiro.illien.dev/): what Tiro does, before/after examples, features, how it works, install, comparison and FAQ (English)
+- [Dictado por voz gratis para Windows y Mac | Tiro](https://tiro.illien.dev/es/): the same page in Spanish
 
 ## Source
 

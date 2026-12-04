@@ -12,7 +12,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "astro": "astro",
-    "serve:dist": "npx --yes serve@14 dist -l 4321",
+    "serve:dist": "npx --yes serve@14 dist -l 4321 -c ../serve.json",
     "measure": "unlighthouse-ci --site http://localhost:4321 --reporter jsonExpanded --no-cache --throttle --urls /,/es/"
   },
   "dependencies": {

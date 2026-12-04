@@ -6,8 +6,8 @@ export const es: Dict = {
   ogLocale: 'es_ES',
   path: '/es/',
   meta: {
-    title: 'Tiro: dictado por voz para Windows y Mac',
-    description: 'Escribir con la voz en Mac y en Windows, en cualquier aplicación, sin que nada salga de tu equipo. Gratis y de código abierto.',
+    title: 'Dictado por voz gratis para Windows y Mac | Tiro',
+    description: 'Habla y Tiro escribe texto limpio en cualquier aplicación, sin cuenta ni límite de palabras. Dictado por voz para Windows y Mac que funciona en tu equipo.',
   },
   skip: 'Saltar al contenido',
   nav: {
@@ -44,7 +44,7 @@ export const es: Dict = {
   allDownloads: 'Todas las descargas',
   hero: {
     h1: 'dictado por voz para windows y mac',
-    lead: 'Escribir con la voz en Mac y en Windows, en cualquier aplicación, sin que nada salga de tu equipo.',
+    lead: 'Programa de dictado por voz para PC y Mac, en cualquier aplicación. Lo que dices nunca sale de tu equipo.',
     press: 'Pulsa',
     andTalk: 'y habla.',
     facts: ['gratis', 'sin cuenta', 'sin límite de palabras', 'sin internet'],
@@ -119,7 +119,7 @@ export const es: Dict = {
   ba: {
     title: 'lo que hace con lo que dices',
     introHtml:
-      '<strong>Tiro es un programa para dictar por voz, gratuito y de código abierto.</strong> Es dictado por voz para Windows y Mac, y voz a texto para PC sin nube: pulsas un atajo, hablas, y lo que dijiste se escribe en la aplicación donde estabas, sea un correo, un chat o un documento. Nadie habla como escribe. Tú divagas y Tiro lo escribe limpio: antes de escribir un dictado, le hace tres cosas.',
+      '<strong>Tiro es un programa de dictado por voz gratuito para Mac y Windows.</strong> Es de código abierto y funciona en tu propio equipo: pulsas un atajo, hablas, y lo que dijiste se escribe en la aplicación donde estabas, sea un correo, un chat o un documento. Nadie habla como escribe. Tú divagas y Tiro lo escribe limpio: antes de escribir un dictado, le hace tres cosas.',
     tabs: ['muletillas y repeticiones', 'cambio de idea', 'palabra mal oída'],
     list: [
       { k: 'muletillas y repeticiones', sayHtml: '<s>eh bueno o sea</s> no puedo ir el martes <s>este</s> podemos pasarlo al jueves', gotHtml: 'No puedo ir el martes; ¿podemos pasarlo al jueves?' },
@@ -173,7 +173,7 @@ export const es: Dict = {
       { h: 'limpia el texto', p: 'Un modelo de lenguaje pequeño, también en tu equipo, quita las muletillas y corrige las palabras mal oídas. Nunca responde a lo que dictas: una pregunta sigue siendo una pregunta.' },
       { h: 'lo escribe', p: 'Tiro pega el texto en la aplicación donde estabas y deja tu portapapeles como estaba.' },
     ],
-    stayTitle: 'lo que se queda en tu equipo',
+    stayTitle: 'dictado por voz sin conexión: lo que se queda en tu equipo',
     stayLede:
       'Todo. Tu voz se escucha, se convierte en texto y se limpia con programas que corren en tu equipo. No hay cuenta que crear ni servidor nuestro al que enviar nada.',
     stayHtml: [
@@ -183,7 +183,7 @@ export const es: Dict = {
     ],
   },
   install: {
-    title: 'instalar tiro en windows y mac',
+    title: 'instala el programa de dictado por voz en windows y mac',
     stepsHtml: [
       `Descarga de la <a href="${RELEASES_LATEST}">última versión</a> el archivo <code>-setup.exe</code> para Windows o el <code>-macos.zip</code> para Mac.`,
       'En Windows, ejecuta el instalador; en Mac, abre el zip y arrastra Tiro a Aplicaciones.',
@@ -229,7 +229,7 @@ export const es: Dict = {
       { h: 'Funciona en', cells: ['Windows, Mac', 'Windows', 'Mac', 'Windows, Mac, móviles', 'Windows, Mac, móviles'] },
     ],
     drag: 'arrastra la tabla de lado para ver todas las columnas',
-    altTitle: 'una alternativa a wispr flow para windows y mac',
+    altTitle: 'una alternativa gratuita a wispr flow para windows y mac',
     altP:
       'El dictado de Windows y el Dictado de Mac ya vienen en tu equipo y sirven para una línea rápida. Wispr Flow y Superwhisper están muy pulidos y también funcionan en móviles. Si quieres que tu voz se quede en tu propio equipo y no pagar nada, Tiro es la alternativa a Wispr Flow para Windows y Mac que no necesita la nube.',
     checkedHtml:
@@ -239,16 +239,16 @@ export const es: Dict = {
     title: 'preguntas frecuentes',
     items: [
       { q: '¿Tiro es gratis de verdad?', aHtml: '<p>Sí. Es software de dictado por voz gratis: sin prueba, sin límite de palabras y sin plan de pago. Su código es público bajo la licencia AGPL-3.0.</p>' },
-      { q: '¿Sirve para pasar voz a texto sin internet?', aHtml: '<p>Sí. Con los modelos ya descargados, Tiro es un programa para pasar voz a texto que funciona con la red apagada. Nada de lo que dices se envía a ningún sitio.</p>' },
-      { q: '¿Puedo dictar en Word, Outlook, Gmail o WhatsApp?', aHtml: '<p>Tiro escribe donde se pueda pegar texto, así que sirve para dictar texto en Word igual que en el correo, el chat o el navegador. No instalas nada dentro de esas aplicaciones. Un límite: Windows no deja que Tiro escriba en una ventana abierta como administrador salvo que Tiro también se haya iniciado como administrador, que es una opción de Ajustes.</p>' },
+      { q: '¿Sirve para pasar voz a texto sin internet?', aHtml: '<p>Sí. Con los modelos ya descargados, Tiro es dictado por voz sin conexión: voz a texto para PC y Mac que funciona con la red apagada. Nada de lo que dices se envía a ningún sitio.</p>' },
+      { q: '¿Puedo dictar en Word, Outlook, Gmail o WhatsApp?', aHtml: '<p>Tiro escribe donde se pueda pegar texto, así que sirve como dictado por voz para Word igual que en el correo, el chat o el navegador. No instalas nada dentro de esas aplicaciones. Un límite: Windows no deja que Tiro escriba en una ventana abierta como administrador salvo que Tiro también se haya iniciado como administrador, que es una opción de Ajustes.</p>' },
       { q: '¿Cómo escribir hablando en el ordenador, o cómo dictar texto en Mac?', aHtml: `<p>Instala Tiro, pon el cursor donde quieres el texto, pulsa ${kbdHtml(['Ctrl', 'Alt', 'Espacio'])} (en Mac, ${kbdHtml(['Control', 'Opción', 'Comando', 'Espacio'])}) y habla. Es una app para dictar y que escriba por ti en cualquier programa de Windows o de Mac.</p>` },
       { q: '¿Usa Whisper?', aHtml: '<p>No. Tiro no usa Whisper. Escucha con NVIDIA Nemotron 3.5 ASR Streaming y Parakeet Ultra, y limpia con Google Gemma 4. En un PC con tarjeta gráfica dedicada de 12 GB o más ofrece una pareja de más calidad, Cohere Transcribe y un Gemma 4 mayor, como descarga extra de 8,5 GB.</p>' },
       { q: '¿Es Wispr Flow para Windows, o Superwhisper?', aHtml: '<p>No. Tiro es un proyecto independiente y no tiene relación con Wispr Flow ni con Superwhisper. Persigue lo mismo, hablar y obtener texto limpio, pero corre entero en tu PC con Windows o en tu Mac.</p>' },
       { q: 'El dictado por voz no funciona en mi Windows 11 o en mi Mac. ¿Funcionará Tiro?', aHtml: '<p>Sí. Tiro no depende del dictado por voz de Windows, del Dictado de Mac ni de sus servicios de voz, así que funciona aunque ellos no lo hagan. Necesita un micrófono que funcione y nada más.</p>' },
-      { q: '¿Graba reuniones o transcribe archivos de audio?', aHtml: '<p>No. Tiro no graba reuniones ni transcribe grabaciones o vídeos. Hace una sola cosa: escribir lo que dictas, en vivo.</p>' },
+      { q: '¿Graba reuniones o transcribe archivos de audio?', aHtml: '<p>No. Tiro no graba reuniones ni sirve para transcribir voz a texto de grabaciones o vídeos. Hace una sola cosa: escribir lo que dictas, en vivo.</p>' },
       { q: '¿Sirve para textos largos?', aHtml: '<p>Sí. No hay límite de tiempo ni de palabras, un dictado largo se separa en párrafos y listas si pides formato, y cada dictado queda en el historial.</p>' },
       { q: '¿Qué idiomas entiende?', aHtml: '<p>Tiro reconoce los 33 idiomas que declaran sus modelos de voz, sin que elijas ninguno. Su calidad se midió en español y en inglés. La aplicación está en español o en inglés.</p>' },
-      { q: '¿Tiro funciona en Mac?', aHtml: `<p>Sí. Tiro es dictado para Mac igual que para Windows: funciona en los Mac con Apple Silicon y macOS 14 o posterior. Descarga el archivo <code>-macos.zip</code> y dicta con ${kbdHtml(['Control', 'Opción', 'Comando', 'Espacio'])}. macOS pide una vez el micrófono, y Tiro necesita el permiso de Accesibilidad para escribir en otras aplicaciones; hasta que se lo des, el texto queda copiado para que lo pegues. Los Mac con Intel no son compatibles.</p>` },
+      { q: '¿Tiro funciona en Mac?', aHtml: `<p>Sí. Tiro es dictado por voz en Mac igual que en Windows: funciona en los Mac con Apple Silicon y macOS 14 o posterior. Descarga el archivo <code>-macos.zip</code> y dicta con ${kbdHtml(['Control', 'Opción', 'Comando', 'Espacio'])}. macOS pide una vez el micrófono, y Tiro necesita el permiso de Accesibilidad para escribir en otras aplicaciones; hasta que se lo des, el texto queda copiado para que lo pegues. Los Mac con Intel no son compatibles.</p>` },
       { q: '¿Limpia mis palabras sin la descarga de 5 GB?', aHtml: '<p>No. Quitar muletillas y cambiar un texto por voz necesitan el modelo de limpieza. Sin él, Tiro sigue escribiendo lo que dices, y tu diccionario y tus textos guardados siguen funcionando.</p>' },
     ],
   },
