@@ -33,7 +33,7 @@ export const es: Dict = {
     transcribing: 'Transcribiendo…',
     polishing: 'Puliendo…',
     keys: { win: ['Ctrl', 'Alt', 'Espacio'], mac: ['Control', 'Opción', 'Comando', 'Espacio'] },
-    baTag: ['tú dices', 'tiro escribe'],
+    baTag: ['Tú dices', 'Tiro escribe'],
     baSr: ['Tú dices: ', 'Tiro escribe: '],
     examples: [
       { raw: '~eh ~bueno ~o ~sea no puedo ir el martes ~este podemos pasarlo al jueves', clean: 'No puedo ir el martes; ¿podemos pasarlo al jueves?' },
@@ -43,11 +43,11 @@ export const es: Dict = {
   },
   allDownloads: 'Todas las descargas',
   hero: {
-    h1: 'dictado por voz para windows y mac',
+    h1: 'Dictado por voz para Windows y Mac',
     lead: 'Programa de dictado por voz para PC y Mac, en cualquier aplicación. Lo que dices nunca sale de tu equipo.',
     press: 'Pulsa',
     andTalk: 'y habla.',
-    facts: ['gratis', 'sin cuenta', 'sin límite de palabras', 'sin internet'],
+    facts: ['Gratis', 'Sin cuenta', 'Sin límite de palabras', 'Sin internet'],
     sceneSr:
       'En la animación, alguien dicta en un correo. La pequeña barra flotante de Tiro muestra el nivel del micrófono, el tiempo y las palabras según se oyen, muletillas incluidas; después las pule, enseña el texto limpio en su ventana de revisión con el botón Insertar, y el texto se escribe donde estaba el cursor.',
   },
@@ -117,63 +117,63 @@ export const es: Dict = {
     keyDest: 'Se insertará en: Chat · después, Enter',
   },
   ba: {
-    title: 'lo que hace con lo que dices',
+    title: 'Lo que hace con lo que dices',
     introHtml:
       '<strong>Tiro es un programa de dictado por voz gratuito para Mac y Windows.</strong> Es de código abierto y funciona en tu propio equipo: pulsas un atajo, hablas, y lo que dijiste se escribe en la aplicación donde estabas, sea un correo, un chat o un documento. Nadie habla como escribe. Tú divagas y Tiro lo escribe limpio: antes de escribir un dictado, le hace tres cosas.',
-    tabs: ['muletillas y repeticiones', 'cambio de idea', 'palabra mal oída'],
+    tabs: ['Muletillas y repeticiones', 'Cambio de idea', 'Palabra mal oída'],
     list: [
-      { k: 'muletillas y repeticiones', sayHtml: '<s>eh bueno o sea</s> no puedo ir el martes <s>este</s> podemos pasarlo al jueves', gotHtml: 'No puedo ir el martes; ¿podemos pasarlo al jueves?' },
-      { k: 'cambio de idea', sayHtml: 'creo que nos vemos <s>el lunes, no, espera,</s> el miércoles a las diez', gotHtml: 'Creo que nos vemos el miércoles a las diez.' },
-      { k: 'palabra mal oída', sayHtml: 'un jarabe para la <u>toz</u>', gotHtml: 'un jarabe para la <mark>tos</mark>' },
+      { k: 'Muletillas y repeticiones', sayHtml: '<s>eh bueno o sea</s> no puedo ir el martes <s>este</s> podemos pasarlo al jueves', gotHtml: 'No puedo ir el martes; ¿podemos pasarlo al jueves?' },
+      { k: 'Cambio de idea', sayHtml: 'creo que nos vemos <s>el lunes, no, espera,</s> el miércoles a las diez', gotHtml: 'Creo que nos vemos el miércoles a las diez.' },
+      { k: 'Palabra mal oída', sayHtml: 'un jarabe para la <u>toz</u>', gotHtml: 'un jarabe para la <mark>tos</mark>' },
     ],
     youSay: 'Tú dices: ',
     tiroWrites: 'Tiro escribe: ',
     note: 'Cada ejemplo es un resultado real de Tiro. La limpieza es opcional: tus palabras también se pueden escribir tal como las dijiste.',
   },
   features: {
-    title: 'lo que obtienes',
+    title: 'Lo que obtienes',
     intro:
       'Está hecho para quien escribe todo el día y preferiría hablar. Tiro quita las muletillas, las repeticiones y los cambios de idea, y no pide cuenta, suscripción ni límite de palabras.',
     anyApp: {
-      h: 'funciona en cualquier aplicación',
+      h: 'Funciona en cualquier aplicación',
       p: 'El texto aparece donde estaba el cursor: correo, chat, documentos, el navegador y hasta una terminal.',
-      apps: ['correo', 'chat', 'documentos', 'navegador', 'terminal'],
+      apps: ['Correo', 'Chat', 'Documentos', 'Navegador', 'Terminal'],
       typed: 'Creo que nos vemos el miércoles a las diez.',
     },
     live: {
-      h: 'ves las palabras mientras hablas',
+      h: 'Ves las palabras mientras hablas',
       p: 'El texto en vivo sigue tu voz, y una segunda pasada lo ordena al terminar.',
       words: ['eh', 'bueno', 'o', 'sea', 'no', 'puedo', 'ir', 'el', 'martes', 'este', 'podemos'],
     },
     review: {
-      h: 'revisas antes de que escriba',
+      h: 'Revisas antes de que escriba',
       p: 'Insertas el texto o lo descartas. Todo queda en un historial, también lo descartado.',
     },
     words: {
-      h: 'le enseñas tus palabras',
+      h: 'Le enseñas tus palabras',
       p: 'Añade nombres que debe escribir bien y textos guardados: di «mi correo» y escribe tu dirección.',
     },
     fix: {
-      h: 'corriges hablando',
+      h: 'Corriges hablando',
       p: '«Cambia martes por jueves», «hazlo más corto», «ponlo más formal».',
       cmd: '«cambia martes por jueves»',
     },
     keys: {
-      h: 'puedes decir las teclas',
+      h: 'Puedes decir las teclas',
       p: 'Termina un dictado con «pulsa enter» y se envía.',
       cmd: '«pulsa enter»',
-      sent: 'enviado',
+      sent: 'Enviado',
     },
   },
   how: {
-    title: 'cómo funciona',
-    legend: 'tu equipo',
+    title: 'Cómo funciona',
+    legend: 'Tu equipo',
     steps: [
-      { h: 'te escucha', p: 'Un modelo de voz en tu equipo convierte tu voz en texto mientras hablas. Otro, más cuidadoso, repasa después ese mismo audio.' },
-      { h: 'limpia el texto', p: 'Un modelo de lenguaje pequeño, también en tu equipo, quita las muletillas y corrige las palabras mal oídas. Nunca responde a lo que dictas: una pregunta sigue siendo una pregunta.' },
-      { h: 'lo escribe', p: 'Tiro pega el texto en la aplicación donde estabas y deja tu portapapeles como estaba.' },
+      { h: 'Te escucha', p: 'Un modelo de voz en tu equipo convierte tu voz en texto mientras hablas. Otro, más cuidadoso, repasa después ese mismo audio.' },
+      { h: 'Limpia el texto', p: 'Un modelo de lenguaje pequeño, también en tu equipo, quita las muletillas y corrige las palabras mal oídas. Nunca responde a lo que dictas: una pregunta sigue siendo una pregunta.' },
+      { h: 'Lo escribe', p: 'Tiro pega el texto en la aplicación donde estabas y deja tu portapapeles como estaba.' },
     ],
-    stayTitle: 'dictado por voz sin conexión: lo que se queda en tu equipo',
+    stayTitle: 'Dictado por voz sin conexión: lo que se queda en tu equipo',
     stayLede:
       'Todo. Tu voz se escucha, se convierte en texto y se limpia con programas que corren en tu equipo. No hay cuenta que crear ni servidor nuestro al que enviar nada.',
     stayHtml: [
@@ -183,13 +183,13 @@ export const es: Dict = {
     ],
   },
   install: {
-    title: 'instala el programa de dictado por voz en windows y mac',
+    title: 'Instala el programa de dictado por voz en Windows y Mac',
     stepsHtml: [
       `Descarga de la <a href="${RELEASES_LATEST}">última versión</a> el archivo <code>-setup.exe</code> para Windows o el <code>-macos.zip</code> para Mac.`,
       'En Windows, ejecuta el instalador; en Mac, abre el zip y arrastra Tiro a Aplicaciones.',
       'Abre Tiro y responde ocho preguntas cortas (el idioma de la aplicación, tu micrófono, el atajo) mientras se descargan los modelos.',
     ],
-    needTitle: 'necesitas',
+    needTitle: 'Necesitas',
     need: [
       { dt: 'Sistema', dd: 'Windows 10 (versión 1809 o posterior) u 11, de 64 bits; macOS 14 o posterior en Apple Silicon' },
       { dt: 'Disco', dd: '1,3 GB para los modelos de voz. 5 GB más para el modelo de limpieza, que es el que quita las muletillas y es opcional' },
@@ -198,7 +198,7 @@ export const es: Dict = {
     ],
     unsigned:
       'Tiro todavía no está firmado con un certificado de pago. Si Windows te avisa, elige «Más información» y luego «Ejecutar de todas formas». En Mac, permítelo en Ajustes del Sistema, en Privacidad y seguridad, con «Abrir igualmente».',
-    firstTitle: 'cómo usar tiro para dictar por voz',
+    firstTitle: 'Cómo usar Tiro para dictar por voz',
     firstHtml: [
       'Pon el cursor donde quieres el texto.',
       `Pulsa el atajo y habla.<br>${keysHtml(['Ctrl', 'Alt', 'Espacio'])}<br>${keysHtml(['Control', 'Opción', 'Comando', 'Espacio'], 'Mac')}`,
@@ -216,7 +216,7 @@ export const es: Dict = {
     settings: 'Puedes cambiar el atajo y saltarte la revisión en Ajustes.',
   },
   compare: {
-    title: 'tiro, el dictado de windows y wispr flow',
+    title: 'Tiro, el dictado de Windows y Wispr Flow',
     tableLabel: 'Tabla comparativa',
     question: 'Pregunta',
     cols: ['Tiro', 'Dictado de Windows', 'Dictado de Mac', 'Wispr Flow', 'Superwhisper'],
@@ -228,15 +228,15 @@ export const es: Dict = {
       { h: 'Código abierto', cells: ['Sí', 'No', 'No', 'No', 'No'] },
       { h: 'Funciona en', cells: ['Windows, Mac', 'Windows', 'Mac', 'Windows, Mac, móviles', 'Windows, Mac, móviles'] },
     ],
-    drag: 'arrastra la tabla de lado para ver todas las columnas',
-    altTitle: 'una alternativa gratuita a wispr flow para windows y mac',
+    drag: 'Arrastra la tabla de lado para ver todas las columnas',
+    altTitle: 'Una alternativa gratuita a Wispr Flow para Windows y Mac',
     altP:
       'El dictado de Windows y el Dictado de Mac ya vienen en tu equipo y sirven para una línea rápida. Wispr Flow y Superwhisper están muy pulidos y también funcionan en móviles. Si quieres que tu voz se quede en tu propio equipo y no pagar nada, Tiro es la alternativa a Wispr Flow para Windows y Mac que no necesita la nube.',
     checkedHtml:
       'Comprobado en diciembre de 2026 con la <a href="https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc">página de Microsoft sobre el dictado por voz</a>, la <a href="https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac">página de Apple sobre Dictado</a> y los <a href="https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included">planes de Wispr Flow</a>. Los precios cambian.',
   },
   faq: {
-    title: 'preguntas frecuentes',
+    title: 'Preguntas frecuentes',
     items: [
       { q: '¿Tiro es gratis de verdad?', aHtml: '<p>Sí. Es software de dictado por voz gratis: sin prueba, sin límite de palabras y sin plan de pago. Su código es público bajo la licencia AGPL-3.0.</p>' },
       { q: '¿Sirve para pasar voz a texto sin internet?', aHtml: '<p>Sí. Con los modelos ya descargados, Tiro es dictado por voz sin conexión: voz a texto para PC y Mac que funciona con la red apagada. Nada de lo que dices se envía a ningún sitio.</p>' },
@@ -255,6 +255,6 @@ export const es: Dict = {
   footer: {
     licenseHtml: `<a href="${REPO}/blob/main/LICENSE">AGPL-3.0</a>: libre de usar, estudiar, cambiar y compartir. Quien distribuya una versión cambiada, o la ofrezca como servicio, debe publicar su código bajo la misma licencia y mantener el crédito a este proyecto. El nombre Tiro y su logo no forman parte de la licencia.`,
     source: 'Código en GitHub',
-    tagline: 'tiro · dictado por voz para windows y mac',
+    tagline: 'Tiro · dictado por voz para Windows y Mac',
   },
 };

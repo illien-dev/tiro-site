@@ -33,7 +33,7 @@ export const en: Dict = {
     transcribing: 'Transcribing…',
     polishing: 'Polishing…',
     keys: { win: ['Ctrl', 'Alt', 'Space'], mac: ['Control', 'Option', 'Command', 'Space'] },
-    baTag: ['you say', 'tiro writes'],
+    baTag: ['You say', 'Tiro writes'],
     baSr: ['You say: ', 'Tiro writes: '],
     examples: [
       { raw: "~um ~so ~like I can't make it on Tuesday ~you ~know can we move it to Thursday", clean: "I can't make it on Tuesday. Can we move it to Thursday?" },
@@ -43,11 +43,11 @@ export const en: Dict = {
   },
   allDownloads: 'All downloads',
   hero: {
-    h1: 'voice typing for windows and mac',
+    h1: 'Voice typing for Windows and Mac',
     lead: 'Voice typing and dictation software for Mac and Windows, in any app. What you say never leaves your computer.',
     press: 'Press',
     andTalk: 'and talk.',
-    facts: ['free', 'no account', 'no word limit', 'runs offline'],
+    facts: ['Free', 'No account', 'No word limit', 'Runs offline'],
     sceneSr:
       "In the animation, a person dictates into an email. Tiro's small floating bar shows the microphone level, the time and the words as they are heard, ums included; then it polishes them, shows the clean text in its review window with the Insert button, and the text is typed where the cursor was.",
   },
@@ -117,63 +117,63 @@ export const en: Dict = {
     keyDest: 'It will be inserted in: Chat · then, Enter',
   },
   ba: {
-    title: 'what it does to what you say',
+    title: 'What it does to what you say',
     introHtml:
       '<strong>Tiro is free dictation software for Mac and Windows.</strong> It is open source and runs on your own computer: press a shortcut, talk, and what you said is typed into the app you were writing in, be it an email, a chat or a document. Nobody talks the way they write. Before Tiro types a dictation, it does three things to it.',
-    tabs: ['fillers and repeats', 'change of mind', 'misheard word'],
+    tabs: ['Fillers and repeats', 'Change of mind', 'Misheard word'],
     list: [
-      { k: 'fillers and repeats', sayHtml: "<s>um so like</s> I can't make it on Tuesday <s>you know</s> can we move it to Thursday", gotHtml: "I can't make it on Tuesday. Can we move it to Thursday?" },
-      { k: 'change of mind', sayHtml: 'we should meet <s>on Monday, no wait,</s> on Wednesday at ten', gotHtml: 'We should meet on Wednesday at ten.' },
-      { k: 'misheard word', sayHtml: 'the restaurant by the <u>see</u>', gotHtml: 'the restaurant by the <mark>sea</mark>' },
+      { k: 'Fillers and repeats', sayHtml: "<s>um so like</s> I can't make it on Tuesday <s>you know</s> can we move it to Thursday", gotHtml: "I can't make it on Tuesday. Can we move it to Thursday?" },
+      { k: 'Change of mind', sayHtml: 'we should meet <s>on Monday, no wait,</s> on Wednesday at ten', gotHtml: 'We should meet on Wednesday at ten.' },
+      { k: 'Misheard word', sayHtml: 'the restaurant by the <u>see</u>', gotHtml: 'the restaurant by the <mark>sea</mark>' },
     ],
     youSay: 'You say: ',
     tiroWrites: 'Tiro writes: ',
     note: 'Each example is a real result from Tiro. Cleanup is optional: your words can also be typed exactly as you said them.',
   },
   features: {
-    title: 'what you get',
+    title: 'What you get',
     intro:
       'It is made for people who write all day and would rather talk. Tiro takes out the ums, the repeats and the changes of mind, and it asks for no account, no subscription and no word limit.',
     anyApp: {
-      h: 'it works in any app',
+      h: 'It works in any app',
       p: 'The text lands wherever your cursor was: mail, chat, documents, the browser, even a terminal.',
-      apps: ['mail', 'chat', 'documents', 'browser', 'terminal'],
+      apps: ['Mail', 'Chat', 'Documents', 'Browser', 'Terminal'],
       typed: 'We should meet on Wednesday at ten.',
     },
     live: {
-      h: 'you see the words as you talk',
+      h: 'You see the words as you talk',
       p: 'Live text follows your voice, and a second pass tidies it when you stop.',
       words: ['um', 'so', 'like', 'I', "can't", 'make', 'it', 'on', 'Tuesday', 'you', 'know'],
     },
     review: {
-      h: 'you review before it types',
+      h: 'You review before it types',
       p: 'Insert the text or discard it. Everything stays in a history, also what you discarded.',
     },
     words: {
-      h: 'you teach it your words',
+      h: 'You teach it your words',
       p: 'Add names it should spell right, and saved texts: say “my email” and your address is typed.',
     },
     fix: {
-      h: 'you fix things by talking',
+      h: 'You fix things by talking',
       p: '“Change Tuesday to Thursday”, “make it shorter”, “make it more formal”.',
       cmd: '“change Tuesday to Thursday”',
     },
     keys: {
-      h: 'you can say the keys',
+      h: 'You can say the keys',
       p: 'End a dictation with “press enter” and it is sent.',
       cmd: '“press enter”',
-      sent: 'sent',
+      sent: 'Sent',
     },
   },
   how: {
-    title: 'how it works',
-    legend: 'your computer',
+    title: 'How it works',
+    legend: 'Your computer',
     steps: [
-      { h: 'it hears you', p: 'A speech model on your computer turns your voice into text while you talk. A second, more careful one then goes over the same audio.' },
-      { h: 'it cleans the text up', p: 'A small language model, also on your computer, removes the fillers and fixes misheard words. It never answers what you dictate: a question stays a question.' },
-      { h: 'it types it', p: 'Tiro pastes the text into the app you were in, then puts your clipboard back as it was.' },
+      { h: 'It hears you', p: 'A speech model on your computer turns your voice into text while you talk. A second, more careful one then goes over the same audio.' },
+      { h: 'It cleans the text up', p: 'A small language model, also on your computer, removes the fillers and fixes misheard words. It never answers what you dictate: a question stays a question.' },
+      { h: 'It types it', p: 'Tiro pastes the text into the app you were in, then puts your clipboard back as it was.' },
     ],
-    stayTitle: 'offline speech to text: what stays on your computer',
+    stayTitle: 'Offline speech to text: what stays on your computer',
     stayLede:
       'Everything. Your voice is heard, turned into text and cleaned up by programs running on your computer. There is no account to create and no server of ours to send anything to.',
     stayHtml: [
@@ -183,13 +183,13 @@ export const en: Dict = {
     ],
   },
   install: {
-    title: 'install the dictation software for windows and mac',
+    title: 'Install the dictation software for Windows and Mac',
     stepsHtml: [
       `Download from the <a href="${RELEASES_LATEST}">latest release</a>: the <code>-setup.exe</code> file for Windows, the <code>-macos.zip</code> file for a Mac.`,
       'Run the installer on Windows; on a Mac, open the zip and drag Tiro to Applications.',
       'Open Tiro and answer eight short questions (the language of the app, your microphone, the shortcut) while the models download.',
     ],
-    needTitle: 'you need',
+    needTitle: 'You need',
     need: [
       { dt: 'System', dd: 'Windows 10 (version 1809 or later) or 11, 64-bit; macOS 14 or later on Apple Silicon' },
       { dt: 'Disk', dd: '1.3 GB for the voice models. 5 GB more for the cleanup model, which is what takes out fillers and is optional' },
@@ -198,7 +198,7 @@ export const en: Dict = {
     ],
     unsigned:
       'Tiro is not signed with a paid certificate yet. If Windows warns you, choose “More info” and then “Run anyway”. On a Mac, allow it in System Settings, under Privacy & Security, with Open Anyway.',
-    firstTitle: 'your first dictation',
+    firstTitle: 'Your first dictation',
     firstHtml: [
       'Put the cursor where you want the text.',
       `Press the shortcut and talk.<br>${keysHtml(['Ctrl', 'Alt', 'Space'])}<br>${keysHtml(['Control', 'Option', 'Command', 'Space'], 'Mac')}`,
@@ -216,7 +216,7 @@ export const en: Dict = {
     settings: 'You can change the shortcut and skip the review in Settings.',
   },
   compare: {
-    title: 'tiro vs windows voice typing vs wispr flow',
+    title: 'Tiro vs Windows voice typing vs Wispr Flow',
     tableLabel: 'Comparison table',
     question: 'Question',
     cols: ['Tiro', 'Windows voice typing', 'Mac Dictation', 'Wispr Flow', 'Superwhisper'],
@@ -228,15 +228,15 @@ export const en: Dict = {
       { h: 'Open source', cells: ['Yes', 'No', 'No', 'No', 'No'] },
       { h: 'Runs on', cells: ['Windows, Mac', 'Windows', 'Mac', 'Windows, Mac, phones', 'Windows, Mac, phones'] },
     ],
-    drag: 'drag the table sideways to see every column',
-    altTitle: 'a free wispr flow alternative for windows and mac',
+    drag: 'Drag the table sideways to see every column',
+    altTitle: 'A free Wispr Flow alternative for Windows and Mac',
     altP:
       'Windows voice typing and Mac Dictation come with your computer and are fine for a quick line. Wispr Flow and Superwhisper are polished and also run on phones. To keep your voice on your own computer and pay nothing, Tiro is a Windows voice typing alternative that takes out your fillers, and a Wispr Flow alternative for Mac and Windows that needs no cloud.',
     checkedHtml:
       'Checked in December 2026 against <a href="https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc">Microsoft\'s page on voice typing</a>, <a href="https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac">Apple\'s page on Dictation</a> and <a href="https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included">Wispr Flow\'s plans</a>. Prices change.',
   },
   faq: {
-    title: 'questions people ask',
+    title: 'Questions people ask',
     items: [
       { q: 'Is Tiro really free?', aHtml: '<p>Yes. It is free voice dictation software with no trial, no word limit and no paid tier. Its code is public under the AGPL-3.0 licence.</p>' },
       { q: 'Is there offline speech to text for Windows and Mac?', aHtml: '<p>Yes, this is it. Once the models are downloaded, Tiro works with the network off, as voice to text for PC and as a voice typing Mac app: nothing you say is sent anywhere.</p>' },
@@ -254,6 +254,6 @@ export const en: Dict = {
   footer: {
     licenseHtml: `<a href="${REPO}/blob/main/LICENSE">AGPL-3.0</a>: free to use, study, change and share. Whoever distributes a changed version, or offers one as a service, must publish its source under the same licence and keep the credit to this project. The name Tiro and its logo are not part of the licence.`,
     source: 'Source on GitHub',
-    tagline: 'tiro · voice typing for windows and mac',
+    tagline: 'Tiro · voice typing for Windows and Mac',
   },
 };
